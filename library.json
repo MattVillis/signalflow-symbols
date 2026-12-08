@@ -1,7 +1,7 @@
 {
   "version": 1,
   "kind": "signalflow-library",
-  "updated": "2026-12-08T11:24:38.465Z",
+  "updated": "2026-12-08T11:25:24.444Z",
   "library": [
     {
       "id": "symmu6koddrg",
@@ -5298,6 +5298,106 @@
           ]
         },
         "poe": 120
+      }
+    },
+    {
+      "id": "symmvtiyljy1c",
+      "rev": 1,
+      "name": "EXTRON DTP2 T211",
+      "category": "Extenders",
+      "width": 160,
+      "ports": [
+        {
+          "id": "p0",
+          "label": "HDMI IN",
+          "side": "left",
+          "dir": "in",
+          "signal": "video",
+          "conn": "HDMI"
+        },
+        {
+          "id": "p1",
+          "label": "AUDIO IN",
+          "side": "left",
+          "dir": "in",
+          "signal": "audio",
+          "conn": "TRS"
+        },
+        {
+          "id": "p2",
+          "label": "RS-232/IR",
+          "side": "left",
+          "dir": "bi",
+          "signal": "control",
+          "conn": ""
+        },
+        {
+          "id": "p3",
+          "label": "USB CONFIG",
+          "side": "left",
+          "dir": "bi",
+          "signal": "control",
+          "conn": ""
+        },
+        {
+          "id": "p4",
+          "label": "DTP2 OUT HDBASET",
+          "side": "right",
+          "dir": "out",
+          "signal": "network",
+          "conn": "RJ45"
+        },
+        {
+          "id": "p5",
+          "label": "POWER",
+          "side": "right",
+          "dir": "in",
+          "signal": "power",
+          "conn": "DC"
+        }
+      ],
+      "phys": {
+        "mount": "shelf",
+        "mm": {
+          "w": 109,
+          "h": 25,
+          "d": 152
+        },
+        "kg": 0.3,
+        "watts": 6,
+        "btu": 21,
+        "at": {
+          "p0": [
+            "r",
+            31,
+            50
+          ],
+          "p1": [
+            "r",
+            19,
+            47
+          ],
+          "p2": [
+            "r",
+            82,
+            57
+          ],
+          "p3": [
+            "f",
+            30,
+            68
+          ],
+          "p4": [
+            "r",
+            63,
+            44
+          ],
+          "p5": [
+            "r",
+            10,
+            47
+          ]
+        }
       }
     }
   ],
