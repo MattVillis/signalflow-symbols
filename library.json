@@ -1,7 +1,7 @@
 {
   "version": 1,
   "kind": "signalflow-library",
-  "updated": "2026-12-08T11:24:33.437Z",
+  "updated": "2026-12-08T11:24:38.465Z",
   "library": [
     {
       "id": "symmu6koddrg",
@@ -5157,6 +5157,148 @@
           "conn": ""
         }
       ]
+    },
+    {
+      "id": "symmvtik4owr",
+      "rev": 1,
+      "name": "NETGEAR GS110TPP",
+      "category": "Network",
+      "width": 160,
+      "ports": [
+        {
+          "id": "p0",
+          "label": "POE+ RJ45 1",
+          "side": "left",
+          "dir": "bi",
+          "signal": "network",
+          "conn": "RJ45"
+        },
+        {
+          "id": "p1",
+          "label": "POE+ RJ45 2",
+          "side": "left",
+          "dir": "bi",
+          "signal": "network",
+          "conn": "RJ45"
+        },
+        {
+          "id": "p2",
+          "label": "POE+ RJ45 3",
+          "side": "left",
+          "dir": "bi",
+          "signal": "network",
+          "conn": "RJ45"
+        },
+        {
+          "id": "p3",
+          "label": "POE+ RJ45 4",
+          "side": "left",
+          "dir": "bi",
+          "signal": "network",
+          "conn": "RJ45"
+        },
+        {
+          "id": "p4",
+          "label": "POE+ RJ45 5",
+          "side": "left",
+          "dir": "bi",
+          "signal": "network",
+          "conn": "RJ45"
+        },
+        {
+          "id": "p5",
+          "label": "POE+ RJ45 6",
+          "side": "left",
+          "dir": "bi",
+          "signal": "network",
+          "conn": "RJ45"
+        },
+        {
+          "id": "p6",
+          "label": "POE+ RJ45 7",
+          "side": "left",
+          "dir": "bi",
+          "signal": "network",
+          "conn": "RJ45"
+        },
+        {
+          "id": "p7",
+          "label": "POE+ RJ45 8",
+          "side": "left",
+          "dir": "bi",
+          "signal": "network",
+          "conn": "RJ45"
+        },
+        {
+          "id": "p8",
+          "label": "UPLINK RJ45 1",
+          "side": "left",
+          "dir": "bi",
+          "signal": "network",
+          "conn": "RJ45"
+        },
+        {
+          "id": "p9",
+          "label": "UPLINK RJ45 2",
+          "side": "left",
+          "dir": "bi",
+          "signal": "network",
+          "conn": "RJ45"
+        },
+        {
+          "id": "p10",
+          "label": "DC POWER",
+          "side": "right",
+          "dir": "in",
+          "signal": "power",
+          "conn": "DC"
+        }
+      ],
+      "phys": {
+        "mount": "shelf",
+        "mm": {
+          "w": 236,
+          "h": 27,
+          "d": 101
+        },
+        "kg": 0.6,
+        "at": {
+          "p0": [
+            "f"
+          ],
+          "p1": [
+            "f"
+          ],
+          "p2": [
+            "f"
+          ],
+          "p3": [
+            "f"
+          ],
+          "p4": [
+            "f"
+          ],
+          "p5": [
+            "f"
+          ],
+          "p6": [
+            "f"
+          ],
+          "p7": [
+            "f"
+          ],
+          "p8": [
+            "f"
+          ],
+          "p9": [
+            "f"
+          ],
+          "p10": [
+            "r"
+          ]
+        },
+        "poe": 120
+      }
     }
   ],
   "catalog": {
