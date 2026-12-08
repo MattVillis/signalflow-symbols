@@ -1,7 +1,7 @@
 {
   "version": 1,
   "kind": "signalflow-library",
-  "updated": "2026-11-16T12:12:56.641Z",
+  "updated": "2026-12-08T11:20:17.202Z",
   "library": [
     {
       "id": "symmu6koddrg",
@@ -3814,6 +3814,510 @@
           ]
         }
       ]
+    },
+    {
+      "id": "symmvgu5rlwx",
+      "rev": 1,
+      "name": "AVPRO EDGE AC-MX-88X",
+      "category": "Processing",
+      "width": 170,
+      "ports": [
+        {
+          "id": "p0",
+          "label": "HDMI IN 1",
+          "side": "left",
+          "dir": "in",
+          "signal": "video",
+          "conn": "HDMI"
+        },
+        {
+          "id": "p1",
+          "label": "HDMI IN 2",
+          "side": "left",
+          "dir": "in",
+          "signal": "video",
+          "conn": "HDMI"
+        },
+        {
+          "id": "p2",
+          "label": "HDMI IN 3",
+          "side": "left",
+          "dir": "in",
+          "signal": "video",
+          "conn": "HDMI"
+        },
+        {
+          "id": "p3",
+          "label": "HDMI IN 4",
+          "side": "left",
+          "dir": "in",
+          "signal": "video",
+          "conn": "HDMI"
+        },
+        {
+          "id": "p4",
+          "label": "HDMI IN 5",
+          "side": "left",
+          "dir": "in",
+          "signal": "video",
+          "conn": "HDMI"
+        },
+        {
+          "id": "p5",
+          "label": "HDMI IN 6",
+          "side": "left",
+          "dir": "in",
+          "signal": "video",
+          "conn": "HDMI"
+        },
+        {
+          "id": "p6",
+          "label": "HDMI IN 7",
+          "side": "left",
+          "dir": "in",
+          "signal": "video",
+          "conn": "HDMI"
+        },
+        {
+          "id": "p7",
+          "label": "HDMI IN 8",
+          "side": "left",
+          "dir": "in",
+          "signal": "video",
+          "conn": "HDMI"
+        },
+        {
+          "id": "p8",
+          "label": "HDMI OUT 1",
+          "side": "right",
+          "dir": "out",
+          "signal": "video",
+          "conn": "HDMI"
+        },
+        {
+          "id": "p9",
+          "label": "HDMI OUT 2",
+          "side": "right",
+          "dir": "out",
+          "signal": "video",
+          "conn": "HDMI"
+        },
+        {
+          "id": "p10",
+          "label": "HDMI OUT 3",
+          "side": "right",
+          "dir": "out",
+          "signal": "video",
+          "conn": "HDMI"
+        },
+        {
+          "id": "p11",
+          "label": "HDMI OUT 4",
+          "side": "right",
+          "dir": "out",
+          "signal": "video",
+          "conn": "HDMI"
+        },
+        {
+          "id": "p12",
+          "label": "HDMI OUT 5",
+          "side": "right",
+          "dir": "out",
+          "signal": "video",
+          "conn": "HDMI"
+        },
+        {
+          "id": "p13",
+          "label": "HDMI OUT 6",
+          "side": "right",
+          "dir": "out",
+          "signal": "video",
+          "conn": "HDMI"
+        },
+        {
+          "id": "p14",
+          "label": "HDMI OUT 7",
+          "side": "right",
+          "dir": "out",
+          "signal": "video",
+          "conn": "HDMI"
+        },
+        {
+          "id": "p15",
+          "label": "HDMI OUT 8",
+          "side": "right",
+          "dir": "out",
+          "signal": "video",
+          "conn": "HDMI"
+        },
+        {
+          "id": "p16",
+          "label": "OPTICAL OUT 1",
+          "side": "right",
+          "dir": "out",
+          "signal": "audio",
+          "conn": "TOSLINK"
+        },
+        {
+          "id": "p17",
+          "label": "OPTICAL OUT 2",
+          "side": "right",
+          "dir": "out",
+          "signal": "audio",
+          "conn": "TOSLINK"
+        },
+        {
+          "id": "p18",
+          "label": "OPTICAL OUT 3",
+          "side": "right",
+          "dir": "out",
+          "signal": "audio",
+          "conn": "TOSLINK"
+        },
+        {
+          "id": "p19",
+          "label": "OPTICAL OUT 4",
+          "side": "right",
+          "dir": "out",
+          "signal": "audio",
+          "conn": "TOSLINK"
+        },
+        {
+          "id": "p20",
+          "label": "OPTICAL OUT 5",
+          "side": "right",
+          "dir": "out",
+          "signal": "audio",
+          "conn": "TOSLINK"
+        },
+        {
+          "id": "p21",
+          "label": "OPTICAL OUT 6",
+          "side": "right",
+          "dir": "out",
+          "signal": "audio",
+          "conn": "TOSLINK"
+        },
+        {
+          "id": "p22",
+          "label": "OPTICAL OUT 7",
+          "side": "right",
+          "dir": "out",
+          "signal": "audio",
+          "conn": "TOSLINK"
+        },
+        {
+          "id": "p23",
+          "label": "OPTICAL OUT 8",
+          "side": "right",
+          "dir": "out",
+          "signal": "audio",
+          "conn": "TOSLINK"
+        },
+        {
+          "id": "p24",
+          "label": "AUDIO OUT 1",
+          "side": "right",
+          "dir": "out",
+          "signal": "audio",
+          "conn": "ANALOG"
+        },
+        {
+          "id": "p25",
+          "label": "AUDIO OUT 2",
+          "side": "right",
+          "dir": "out",
+          "signal": "audio",
+          "conn": "ANALOG"
+        },
+        {
+          "id": "p26",
+          "label": "AUDIO OUT 3",
+          "side": "right",
+          "dir": "out",
+          "signal": "audio",
+          "conn": "ANALOG"
+        },
+        {
+          "id": "p27",
+          "label": "AUDIO OUT 4",
+          "side": "right",
+          "dir": "out",
+          "signal": "audio",
+          "conn": "ANALOG"
+        },
+        {
+          "id": "p28",
+          "label": "AUDIO OUT 5",
+          "side": "right",
+          "dir": "out",
+          "signal": "audio",
+          "conn": "ANALOG"
+        },
+        {
+          "id": "p29",
+          "label": "AUDIO OUT 6",
+          "side": "right",
+          "dir": "out",
+          "signal": "audio",
+          "conn": "ANALOG"
+        },
+        {
+          "id": "p30",
+          "label": "AUDIO OUT 7",
+          "side": "right",
+          "dir": "out",
+          "signal": "audio",
+          "conn": "ANALOG"
+        },
+        {
+          "id": "p31",
+          "label": "AUDIO OUT 8",
+          "side": "right",
+          "dir": "out",
+          "signal": "audio",
+          "conn": "ANALOG"
+        },
+        {
+          "id": "p32",
+          "label": "RS-232",
+          "side": "left",
+          "dir": "bi",
+          "signal": "control",
+          "conn": "RS-232"
+        },
+        {
+          "id": "p33",
+          "label": "IR EXT",
+          "side": "left",
+          "dir": "in",
+          "signal": "control",
+          "conn": ""
+        },
+        {
+          "id": "p34",
+          "label": "LAN",
+          "side": "left",
+          "dir": "bi",
+          "signal": "network",
+          "conn": "RJ45"
+        },
+        {
+          "id": "p35",
+          "label": "USB",
+          "side": "left",
+          "dir": "bi",
+          "signal": "control",
+          "conn": "USB-C"
+        },
+        {
+          "id": "p36",
+          "label": "DC IN",
+          "side": "left",
+          "dir": "in",
+          "signal": "power",
+          "conn": "DC"
+        }
+      ],
+      "phys": {
+        "mount": "rack",
+        "ru": 1,
+        "width": "full",
+        "mm": {
+          "w": 441.5,
+          "h": 44,
+          "d": 260.4
+        },
+        "kg": 4,
+        "watts": 90,
+        "at": {
+          "p0": [
+            "r",
+            8.9,
+            73
+          ],
+          "p1": [
+            "r",
+            14.2,
+            73
+          ],
+          "p2": [
+            "r",
+            19.5,
+            73
+          ],
+          "p3": [
+            "r",
+            24.8,
+            73
+          ],
+          "p4": [
+            "r",
+            30.2,
+            73
+          ],
+          "p5": [
+            "r",
+            35.5,
+            73
+          ],
+          "p6": [
+            "r",
+            40.8,
+            73
+          ],
+          "p7": [
+            "r",
+            46.1,
+            73
+          ],
+          "p8": [
+            "r",
+            53.5,
+            73
+          ],
+          "p9": [
+            "r",
+            59,
+            73
+          ],
+          "p10": [
+            "r",
+            64.5,
+            73
+          ],
+          "p11": [
+            "r",
+            70,
+            73
+          ],
+          "p12": [
+            "r",
+            75.4,
+            73
+          ],
+          "p13": [
+            "r",
+            80.9,
+            73
+          ],
+          "p14": [
+            "r",
+            86.4,
+            73
+          ],
+          "p15": [
+            "r",
+            91.9,
+            73
+          ],
+          "p16": [
+            "r",
+            27.7,
+            29
+          ],
+          "p17": [
+            "r",
+            36.1,
+            29
+          ],
+          "p18": [
+            "r",
+            44.4,
+            29
+          ],
+          "p19": [
+            "r",
+            52.8,
+            29
+          ],
+          "p20": [
+            "r",
+            61.1,
+            29
+          ],
+          "p21": [
+            "r",
+            69.5,
+            29
+          ],
+          "p22": [
+            "r",
+            77.8,
+            29
+          ],
+          "p23": [
+            "r",
+            86.2,
+            29
+          ],
+          "p24": [
+            "r",
+            32.2,
+            32
+          ],
+          "p25": [
+            "r",
+            40.5,
+            32
+          ],
+          "p26": [
+            "r",
+            48.9,
+            32
+          ],
+          "p27": [
+            "r",
+            57.2,
+            32
+          ],
+          "p28": [
+            "r",
+            65.5,
+            32
+          ],
+          "p29": [
+            "r",
+            73.8,
+            32
+          ],
+          "p30": [
+            "r",
+            82.2,
+            32
+          ],
+          "p31": [
+            "r",
+            90.5,
+            32
+          ],
+          "p32": [
+            "r",
+            10.8,
+            34
+          ],
+          "p33": [
+            "r",
+            16.1,
+            27
+          ],
+          "p34": [
+            "r",
+            5.1,
+            30
+          ],
+          "p35": [
+            "r",
+            97.3,
+            75
+          ],
+          "p36": [
+            "r",
+            96.2,
+            37
+          ]
+        }
+      }
     }
   ],
   "catalog": {
