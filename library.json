@@ -1,7 +1,7 @@
 {
   "version": 1,
   "kind": "signalflow-library",
-  "updated": "2026-12-08T11:20:17.202Z",
+  "updated": "2026-12-08T11:22:52.974Z",
   "library": [
     {
       "id": "symmu6koddrg",
@@ -4315,6 +4315,313 @@
             "r",
             96.2,
             37
+          ]
+        }
+      }
+    },
+    {
+      "id": "symmvgunskn1e",
+      "rev": 1,
+      "name": "PANASONIC PT-RZ21K",
+      "category": "Display",
+      "width": 180,
+      "ports": [
+        {
+          "id": "p0",
+          "label": "RGB1 1",
+          "side": "left",
+          "dir": "in",
+          "signal": "video",
+          "conn": "BNC"
+        },
+        {
+          "id": "p1",
+          "label": "RGB1 2",
+          "side": "left",
+          "dir": "in",
+          "signal": "video",
+          "conn": "BNC"
+        },
+        {
+          "id": "p2",
+          "label": "RGB1 3",
+          "side": "left",
+          "dir": "in",
+          "signal": "video",
+          "conn": "BNC"
+        },
+        {
+          "id": "p3",
+          "label": "RGB1 4",
+          "side": "left",
+          "dir": "in",
+          "signal": "video",
+          "conn": "BNC"
+        },
+        {
+          "id": "p4",
+          "label": "RGB1 5",
+          "side": "left",
+          "dir": "in",
+          "signal": "video",
+          "conn": "BNC"
+        },
+        {
+          "id": "p5",
+          "label": "RGB2",
+          "side": "left",
+          "dir": "in",
+          "signal": "video",
+          "conn": ""
+        },
+        {
+          "id": "p6",
+          "label": "DVI-D",
+          "side": "left",
+          "dir": "in",
+          "signal": "video",
+          "conn": "DVI"
+        },
+        {
+          "id": "p7",
+          "label": "HDMI",
+          "side": "left",
+          "dir": "in",
+          "signal": "video",
+          "conn": "HDMI"
+        },
+        {
+          "id": "p8",
+          "label": "SDI 1",
+          "side": "left",
+          "dir": "in",
+          "signal": "video",
+          "conn": "3G SDI"
+        },
+        {
+          "id": "p9",
+          "label": "SDI 2",
+          "side": "left",
+          "dir": "in",
+          "signal": "video",
+          "conn": "3G SDI"
+        },
+        {
+          "id": "p10",
+          "label": "DIGITAL LINK",
+          "side": "left",
+          "dir": "in",
+          "signal": "video",
+          "conn": "RJ45"
+        },
+        {
+          "id": "p11",
+          "label": "DL/LAN",
+          "side": "left",
+          "dir": "bi",
+          "signal": "network",
+          "conn": "RJ45"
+        },
+        {
+          "id": "p12",
+          "label": "3D SYNC 1",
+          "side": "left",
+          "dir": "bi",
+          "signal": "control",
+          "conn": "BNC"
+        },
+        {
+          "id": "p13",
+          "label": "SERIAL IN",
+          "side": "left",
+          "dir": "in",
+          "signal": "control",
+          "conn": "RS-232"
+        },
+        {
+          "id": "p14",
+          "label": "REMOTE 1 IN",
+          "side": "left",
+          "dir": "in",
+          "signal": "control",
+          "conn": ""
+        },
+        {
+          "id": "p15",
+          "label": "REMOTE 2 IN",
+          "side": "left",
+          "dir": "in",
+          "signal": "control",
+          "conn": "GPIO"
+        },
+        {
+          "id": "p16",
+          "label": "AC IN",
+          "side": "left",
+          "dir": "in",
+          "signal": "power",
+          "conn": ""
+        },
+        {
+          "id": "p17",
+          "label": "3D SYNC 2",
+          "side": "right",
+          "dir": "out",
+          "signal": "control",
+          "conn": "BNC"
+        },
+        {
+          "id": "p18",
+          "label": "SERIAL OUT",
+          "side": "right",
+          "dir": "out",
+          "signal": "control",
+          "conn": "RS-232"
+        },
+        {
+          "id": "p19",
+          "label": "REMOTE 1 OUT",
+          "side": "right",
+          "dir": "out",
+          "signal": "control",
+          "conn": ""
+        },
+        {
+          "id": "p20",
+          "label": "DC OUT 1",
+          "side": "right",
+          "dir": "out",
+          "signal": "power",
+          "conn": ""
+        },
+        {
+          "id": "p21",
+          "label": "DC OUT 2",
+          "side": "right",
+          "dir": "out",
+          "signal": "power",
+          "conn": ""
+        }
+      ],
+      "phys": {
+        "mount": "none",
+        "mm": {
+          "w": 598,
+          "h": 270,
+          "d": 725
+        },
+        "kg": 49,
+        "watts": 1510,
+        "at": {
+          "p0": [
+            "r",
+            25,
+            46
+          ],
+          "p1": [
+            "r",
+            27,
+            46
+          ],
+          "p2": [
+            "r",
+            29,
+            46
+          ],
+          "p3": [
+            "r",
+            31,
+            46
+          ],
+          "p4": [
+            "r",
+            33,
+            46
+          ],
+          "p5": [
+            "r",
+            25,
+            51.9
+          ],
+          "p6": [
+            "r",
+            45,
+            40
+          ],
+          "p7": [
+            "r",
+            56.7,
+            40
+          ],
+          "p8": [
+            "r",
+            25,
+            40
+          ],
+          "p9": [
+            "r",
+            28,
+            40
+          ],
+          "p12": [
+            "r",
+            69,
+            23
+          ],
+          "p13": [
+            "r",
+            45,
+            22
+          ],
+          "p14": [
+            "r",
+            18.3,
+            22
+          ],
+          "p15": [
+            "r",
+            32.2,
+            22
+          ],
+          "p16": [
+            "r",
+            88.3,
+            51.9
+          ],
+          "p17": [
+            "r",
+            72,
+            23
+          ],
+          "p18": [
+            "r",
+            52,
+            22
+          ],
+          "p19": [
+            "r",
+            21.7,
+            22
+          ],
+          "p20": [
+            "r",
+            88.3,
+            28.7
+          ],
+          "p21": [
+            "r",
+            88.3,
+            40
+          ],
+          "p10": [
+            "r",
+            42.2,
+            51.9
+          ],
+          "p11": [
+            "r",
+            47.8,
+            51.9
           ]
         }
       }
