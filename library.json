@@ -1,7 +1,7 @@
 {
   "version": 1,
   "kind": "signalflow-library",
-  "updated": "2026-12-08T11:23:36.326Z",
+  "updated": "2026-12-08T11:24:33.437Z",
   "library": [
     {
       "id": "symmu6koddrg",
@@ -5100,6 +5100,63 @@
           ]
         }
       }
+    },
+    {
+      "id": "symmvtiulg313",
+      "rev": 1,
+      "name": "EXTRON DTP2 R 211",
+      "category": "Extenders",
+      "width": 160,
+      "ports": [
+        {
+          "id": "p0",
+          "label": "DTP2 IN HDBASET",
+          "side": "left",
+          "dir": "in",
+          "signal": "network",
+          "conn": "RJ45"
+        },
+        {
+          "id": "p1",
+          "label": "RS-232/IR",
+          "side": "left",
+          "dir": "bi",
+          "signal": "control",
+          "conn": ""
+        },
+        {
+          "id": "p2",
+          "label": "HDMI OUT",
+          "side": "right",
+          "dir": "out",
+          "signal": "video",
+          "conn": "HDMI"
+        },
+        {
+          "id": "p3",
+          "label": "AUDIO OUT",
+          "side": "right",
+          "dir": "out",
+          "signal": "audio",
+          "conn": ""
+        },
+        {
+          "id": "p4",
+          "label": "RS-232 OUT",
+          "side": "right",
+          "dir": "out",
+          "signal": "control",
+          "conn": ""
+        },
+        {
+          "id": "p5",
+          "label": "USB CONFIG",
+          "side": "left",
+          "dir": "bi",
+          "signal": "video",
+          "conn": ""
+        }
+      ]
     }
   ],
   "catalog": {
