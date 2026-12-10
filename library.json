@@ -1,7 +1,7 @@
 {
   "version": 1,
   "kind": "signalflow-library",
-  "updated": "2026-12-10T13:10:58.229Z",
+  "updated": "2026-12-10T13:11:38.510Z",
   "library": [
     {
       "id": "symmu6koddrg",
@@ -5753,6 +5753,75 @@
           ]
         },
         "poe": 190
+      }
+    },
+    {
+      "id": "symmvtj1stc1h",
+      "rev": 1,
+      "name": "EXTRON DTP2 T 201 D",
+      "category": "Extenders",
+      "width": 150,
+      "ports": [
+        {
+          "id": "p0",
+          "label": "HDMI IN",
+          "side": "left",
+          "dir": "in",
+          "signal": "video",
+          "conn": "HDMI"
+        },
+        {
+          "id": "p1",
+          "label": "DTP OUT HDBASET",
+          "side": "right",
+          "dir": "out",
+          "signal": "network",
+          "conn": "RJ45"
+        },
+        {
+          "id": "p2",
+          "label": "USB CONFIG",
+          "side": "right",
+          "dir": "bi",
+          "signal": "control",
+          "conn": ""
+        },
+        {
+          "id": "p3",
+          "label": "POWER",
+          "side": "right",
+          "dir": "in",
+          "signal": "power",
+          "conn": "DC"
+        }
+      ],
+      "phys": {
+        "mount": "none",
+        "mm": {
+          "w": 43,
+          "h": 71,
+          "d": 48
+        },
+        "kg": 0.2,
+        "watts": 23,
+        "btu": 35,
+        "at": {
+          "p0": [
+            "f",
+            47,
+            50
+          ],
+          "p1": [
+            "r",
+            42,
+            67
+          ],
+          "p3": [
+            "r",
+            81,
+            46
+          ]
+        }
       }
     }
   ],
