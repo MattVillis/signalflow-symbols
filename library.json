@@ -1,7 +1,7 @@
 {
   "version": 1,
   "kind": "signalflow-library",
-  "updated": "2026-12-10T13:12:54.503Z",
+  "updated": "2026-12-10T13:35:31.934Z",
   "library": [
     {
       "id": "symmu6koddrg",
@@ -5908,6 +5908,209 @@
           ]
         }
       }
+    },
+    {
+      "id": "symmvtlkuqw4d",
+      "rev": 3,
+      "name": "PATCH PANEL",
+      "category": "Custom",
+      "width": 170,
+      "ports": [
+        {
+          "id": "qmvtlyty25j",
+          "label": "SDI IO IN 1",
+          "side": "right",
+          "dir": "in",
+          "signal": "video",
+          "conn": "12G SDI"
+        },
+        {
+          "id": "qmvtlyty25k",
+          "label": "SDI IO IN 2",
+          "side": "right",
+          "dir": "in",
+          "signal": "video",
+          "conn": "12G SDI"
+        },
+        {
+          "id": "qmvtlyty25l",
+          "label": "SDI IO OUT 3",
+          "side": "right",
+          "dir": "out",
+          "signal": "video",
+          "conn": "12G SDI"
+        },
+        {
+          "id": "qmvtlyty25m",
+          "label": "SDI IO OUT 4",
+          "side": "right",
+          "dir": "out",
+          "signal": "video",
+          "conn": "12G SDI"
+        },
+        {
+          "id": "qmvtlz4jz5n",
+          "label": "SDI IO OUT 1",
+          "side": "left",
+          "dir": "out",
+          "signal": "video",
+          "conn": "12G SDI"
+        },
+        {
+          "id": "qmvtlz4jz5o",
+          "label": "SDI IO OUT 2",
+          "side": "left",
+          "dir": "out",
+          "signal": "video",
+          "conn": "12G SDI"
+        },
+        {
+          "id": "qmvtlz4jz5p",
+          "label": "SDI IO IN 3",
+          "side": "left",
+          "dir": "in",
+          "signal": "video",
+          "conn": "12G SDI"
+        },
+        {
+          "id": "qmvtlz4jz5q",
+          "label": "SDI IO IN 4",
+          "side": "left",
+          "dir": "in",
+          "signal": "video",
+          "conn": "12G SDI"
+        },
+        {
+          "id": "qmvtlzq3t5r",
+          "label": "RJ45 IO IN 1",
+          "side": "left",
+          "dir": "bi",
+          "signal": "network",
+          "conn": "RJ45",
+          "gap": true
+        },
+        {
+          "id": "qmvtlzq3t5s",
+          "label": "RJ45 IO IN 2",
+          "side": "left",
+          "dir": "bi",
+          "signal": "network",
+          "conn": "RJ45"
+        },
+        {
+          "id": "qmvtlzq3t5t",
+          "label": "RJ45 IO IN 3",
+          "side": "left",
+          "dir": "bi",
+          "signal": "network",
+          "conn": "RJ45"
+        },
+        {
+          "id": "qmvtlzq3t5u",
+          "label": "RJ45 IO IN 4",
+          "side": "left",
+          "dir": "bi",
+          "signal": "network",
+          "conn": "RJ45"
+        },
+        {
+          "id": "qmvtlzq3t5v",
+          "label": "RJ45 IO IN 5",
+          "side": "left",
+          "dir": "bi",
+          "signal": "network",
+          "conn": "RJ45"
+        },
+        {
+          "id": "qmvtlzq3t5w",
+          "label": "RJ45 IO IN 6",
+          "side": "left",
+          "dir": "bi",
+          "signal": "network",
+          "conn": "RJ45"
+        },
+        {
+          "id": "qmvtlzq3t5x",
+          "label": "RJ45 IO IN 7",
+          "side": "left",
+          "dir": "bi",
+          "signal": "network",
+          "conn": "RJ45"
+        },
+        {
+          "id": "qmvtlzq3t5y",
+          "label": "RJ45 IO IN 8",
+          "side": "left",
+          "dir": "bi",
+          "signal": "network",
+          "conn": "RJ45"
+        },
+        {
+          "id": "qmvtm08335z",
+          "label": "RJ45 IO OUT 1",
+          "side": "right",
+          "dir": "bi",
+          "signal": "network",
+          "conn": "RJ45",
+          "gap": true
+        },
+        {
+          "id": "qmvtm083360",
+          "label": "RJ45 IO OUT 2",
+          "side": "right",
+          "dir": "bi",
+          "signal": "network",
+          "conn": "RJ45"
+        },
+        {
+          "id": "qmvtm083361",
+          "label": "RJ45 IO OUT 3",
+          "side": "right",
+          "dir": "bi",
+          "signal": "network",
+          "conn": "RJ45"
+        },
+        {
+          "id": "qmvtm083362",
+          "label": "RJ45 IO OUT 4",
+          "side": "right",
+          "dir": "bi",
+          "signal": "network",
+          "conn": "RJ45"
+        },
+        {
+          "id": "qmvtm083363",
+          "label": "RJ45 IO OUT 5",
+          "side": "right",
+          "dir": "bi",
+          "signal": "network",
+          "conn": "RJ45"
+        },
+        {
+          "id": "qmvtm083364",
+          "label": "RJ45 IO OUT 6",
+          "side": "right",
+          "dir": "bi",
+          "signal": "network",
+          "conn": "RJ45"
+        },
+        {
+          "id": "qmvtm083365",
+          "label": "RJ45 IO OUT 7",
+          "side": "right",
+          "dir": "bi",
+          "signal": "network",
+          "conn": "RJ45"
+        },
+        {
+          "id": "qmvtm083366",
+          "label": "RJ45 IO OUT 8",
+          "side": "right",
+          "dir": "bi",
+          "signal": "network",
+          "conn": "RJ45"
+        }
+      ]
     }
   ],
   "catalog": {
