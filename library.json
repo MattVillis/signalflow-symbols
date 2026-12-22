@@ -1,7 +1,7 @@
 {
   "version": 1,
   "kind": "signalflow-library",
-  "updated": "2026-12-22T07:03:45.882Z",
+  "updated": "2026-12-22T07:04:26.547Z",
   "library": [
     {
       "id": "symmu6koddrg",
@@ -6699,6 +6699,55 @@
           "side": "left",
           "dir": "out",
           "signal": "power",
+          "conn": "USB-C"
+        }
+      ]
+    },
+    {
+      "id": "symmvtmgg6y75",
+      "rev": 1,
+      "name": "MICRO CONV BIDIR SDI/HDMI 3G",
+      "category": "Processing",
+      "width": 180,
+      "ports": [
+        {
+          "id": "p0",
+          "label": "SDI IN",
+          "side": "left",
+          "dir": "in",
+          "signal": "video",
+          "conn": "3G SDI"
+        },
+        {
+          "id": "p1",
+          "label": "HDMI IN",
+          "side": "left",
+          "dir": "in",
+          "signal": "video",
+          "conn": "HDMI"
+        },
+        {
+          "id": "p2",
+          "label": "SDI OUT",
+          "side": "right",
+          "dir": "out",
+          "signal": "video",
+          "conn": "3G SDI"
+        },
+        {
+          "id": "p3",
+          "label": "HDMI OUT",
+          "side": "right",
+          "dir": "out",
+          "signal": "video",
+          "conn": "HDMI"
+        },
+        {
+          "id": "p4",
+          "label": "USB-C",
+          "side": "right",
+          "dir": "bi",
+          "signal": "control",
           "conn": "USB-C"
         }
       ]
