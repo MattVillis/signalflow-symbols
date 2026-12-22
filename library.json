@@ -1,7 +1,7 @@
 {
   "version": 1,
   "kind": "signalflow-library",
-  "updated": "2026-12-22T07:04:36.813Z",
+  "updated": "2026-12-22T07:05:01.499Z",
   "library": [
     {
       "id": "symmu6koddrg",
@@ -6992,6 +6992,471 @@
           "conn": "IEC C14"
         }
       ]
+    },
+    {
+      "id": "symmwkk4iiar",
+      "rev": 1,
+      "name": "LUMINEX GIGACORE 30I",
+      "category": "Network",
+      "width": 220,
+      "ports": [
+        {
+          "id": "p0",
+          "label": "RJ45 1",
+          "side": "left",
+          "dir": "bi",
+          "signal": "network",
+          "conn": "RJ45"
+        },
+        {
+          "id": "p1",
+          "label": "RJ45 2",
+          "side": "left",
+          "dir": "bi",
+          "signal": "network",
+          "conn": "RJ45"
+        },
+        {
+          "id": "p2",
+          "label": "RJ45 3",
+          "side": "left",
+          "dir": "bi",
+          "signal": "network",
+          "conn": "RJ45"
+        },
+        {
+          "id": "p3",
+          "label": "RJ45 4",
+          "side": "left",
+          "dir": "bi",
+          "signal": "network",
+          "conn": "RJ45"
+        },
+        {
+          "id": "p4",
+          "label": "RJ45 5",
+          "side": "left",
+          "dir": "bi",
+          "signal": "network",
+          "conn": "RJ45"
+        },
+        {
+          "id": "p5",
+          "label": "RJ45 6",
+          "side": "left",
+          "dir": "bi",
+          "signal": "network",
+          "conn": "RJ45"
+        },
+        {
+          "id": "p6",
+          "label": "RJ45 7",
+          "side": "left",
+          "dir": "bi",
+          "signal": "network",
+          "conn": "RJ45"
+        },
+        {
+          "id": "p7",
+          "label": "RJ45 8",
+          "side": "left",
+          "dir": "bi",
+          "signal": "network",
+          "conn": "RJ45"
+        },
+        {
+          "id": "p8",
+          "label": "RJ45 9",
+          "side": "left",
+          "dir": "bi",
+          "signal": "network",
+          "conn": "RJ45"
+        },
+        {
+          "id": "p9",
+          "label": "RJ45 10",
+          "side": "left",
+          "dir": "bi",
+          "signal": "network",
+          "conn": "RJ45"
+        },
+        {
+          "id": "p10",
+          "label": "RJ45 11",
+          "side": "left",
+          "dir": "bi",
+          "signal": "network",
+          "conn": "RJ45"
+        },
+        {
+          "id": "p11",
+          "label": "RJ45 12",
+          "side": "left",
+          "dir": "bi",
+          "signal": "network",
+          "conn": "RJ45"
+        },
+        {
+          "id": "p12",
+          "label": "RJ45 13",
+          "side": "left",
+          "dir": "bi",
+          "signal": "network",
+          "conn": "RJ45"
+        },
+        {
+          "id": "p13",
+          "label": "RJ45 14",
+          "side": "left",
+          "dir": "bi",
+          "signal": "network",
+          "conn": "RJ45"
+        },
+        {
+          "id": "p14",
+          "label": "RJ45 15",
+          "side": "left",
+          "dir": "bi",
+          "signal": "network",
+          "conn": "RJ45"
+        },
+        {
+          "id": "p15",
+          "label": "RJ45 16",
+          "side": "left",
+          "dir": "bi",
+          "signal": "network",
+          "conn": "RJ45"
+        },
+        {
+          "id": "p16",
+          "label": "RJ45 17",
+          "side": "left",
+          "dir": "bi",
+          "signal": "network",
+          "conn": "RJ45"
+        },
+        {
+          "id": "p17",
+          "label": "RJ45 18",
+          "side": "left",
+          "dir": "bi",
+          "signal": "network",
+          "conn": "RJ45"
+        },
+        {
+          "id": "p18",
+          "label": "RJ45 19",
+          "side": "left",
+          "dir": "bi",
+          "signal": "network",
+          "conn": "RJ45"
+        },
+        {
+          "id": "p19",
+          "label": "RJ45 20",
+          "side": "left",
+          "dir": "bi",
+          "signal": "network",
+          "conn": "RJ45"
+        },
+        {
+          "id": "p20",
+          "label": "RJ45 21",
+          "side": "left",
+          "dir": "bi",
+          "signal": "network",
+          "conn": "RJ45"
+        },
+        {
+          "id": "p21",
+          "label": "RJ45 22",
+          "side": "left",
+          "dir": "bi",
+          "signal": "network",
+          "conn": "RJ45"
+        },
+        {
+          "id": "p22",
+          "label": "RJ45 23",
+          "side": "left",
+          "dir": "bi",
+          "signal": "network",
+          "conn": "RJ45"
+        },
+        {
+          "id": "p23",
+          "label": "RJ45 24",
+          "side": "left",
+          "dir": "bi",
+          "signal": "network",
+          "conn": "RJ45"
+        },
+        {
+          "id": "p24",
+          "label": "SFP+ 1",
+          "side": "right",
+          "dir": "bi",
+          "signal": "fiber",
+          "conn": "SFP+"
+        },
+        {
+          "id": "p25",
+          "label": "SFP+ 2",
+          "side": "right",
+          "dir": "bi",
+          "signal": "fiber",
+          "conn": "SFP+"
+        },
+        {
+          "id": "p26",
+          "label": "SFP+ 3",
+          "side": "right",
+          "dir": "bi",
+          "signal": "fiber",
+          "conn": "SFP+"
+        },
+        {
+          "id": "p27",
+          "label": "SFP+ 4",
+          "side": "right",
+          "dir": "bi",
+          "signal": "fiber",
+          "conn": "SFP+"
+        },
+        {
+          "id": "p28",
+          "label": "SFP+ 5",
+          "side": "right",
+          "dir": "bi",
+          "signal": "fiber",
+          "conn": "SFP+"
+        },
+        {
+          "id": "p29",
+          "label": "SFP+ 6",
+          "side": "right",
+          "dir": "bi",
+          "signal": "fiber",
+          "conn": "SFP+"
+        },
+        {
+          "id": "p30",
+          "label": "CONSOLE",
+          "side": "right",
+          "dir": "bi",
+          "signal": "control",
+          "conn": "USB-C"
+        },
+        {
+          "id": "p31",
+          "label": "LED EXT",
+          "side": "right",
+          "dir": "bi",
+          "signal": "control",
+          "conn": "USB-C"
+        },
+        {
+          "id": "p32",
+          "label": "AC IN",
+          "side": "right",
+          "dir": "in",
+          "signal": "power",
+          "conn": "IEC C14"
+        },
+        {
+          "id": "qmwkk56j2s",
+          "label": "AC IN",
+          "side": "right",
+          "dir": "in",
+          "signal": "power",
+          "conn": "IEC C14"
+        }
+      ],
+      "phys": {
+        "mount": "rack",
+        "ru": 1,
+        "width": "full",
+        "mm": {
+          "w": 440,
+          "h": 43.2,
+          "d": 308.8
+        },
+        "kg": 3.9,
+        "watts": 50,
+        "at": {
+          "p0": [
+            "f",
+            39.2,
+            36
+          ],
+          "p1": [
+            "f",
+            39.2,
+            69
+          ],
+          "p2": [
+            "f",
+            42.7,
+            36
+          ],
+          "p3": [
+            "f",
+            42.7,
+            69
+          ],
+          "p4": [
+            "f",
+            46,
+            36
+          ],
+          "p5": [
+            "f",
+            46,
+            69
+          ],
+          "p6": [
+            "f",
+            49.4,
+            36
+          ],
+          "p7": [
+            "f",
+            49.4,
+            69
+          ],
+          "p8": [
+            "f",
+            52.9,
+            36
+          ],
+          "p9": [
+            "f",
+            52.9,
+            69
+          ],
+          "p10": [
+            "f",
+            56.3,
+            36
+          ],
+          "p11": [
+            "f",
+            56.3,
+            69
+          ],
+          "p12": [
+            "f",
+            60.4,
+            36
+          ],
+          "p13": [
+            "f",
+            60.4,
+            69
+          ],
+          "p14": [
+            "f",
+            63.8,
+            36
+          ],
+          "p15": [
+            "f",
+            63.8,
+            69
+          ],
+          "p16": [
+            "f",
+            67.2,
+            36
+          ],
+          "p17": [
+            "f",
+            67.2,
+            69
+          ],
+          "p18": [
+            "f",
+            70.6,
+            36
+          ],
+          "p19": [
+            "f",
+            70.6,
+            69
+          ],
+          "p20": [
+            "f",
+            74,
+            36
+          ],
+          "p21": [
+            "f",
+            74,
+            69
+          ],
+          "p22": [
+            "f",
+            77.4,
+            36
+          ],
+          "p23": [
+            "f",
+            77.4,
+            69
+          ],
+          "p24": [
+            "f",
+            82,
+            36
+          ],
+          "p25": [
+            "f",
+            82,
+            69
+          ],
+          "p26": [
+            "f",
+            87,
+            36
+          ],
+          "p27": [
+            "f",
+            87,
+            69
+          ],
+          "p28": [
+            "f",
+            92,
+            36
+          ],
+          "p29": [
+            "f",
+            92,
+            69
+          ],
+          "p30": [
+            "r",
+            7,
+            69
+          ],
+          "p31": [
+            "r",
+            11,
+            69
+          ],
+          "p32": [
+            "r",
+            80.1,
+            47.1
+          ],
+          "qmwkk56j2s": [
+            "r",
+            92,
+            47.1
+          ]
+        }
+      }
     }
   ],
   "catalog": {
