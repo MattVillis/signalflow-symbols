@@ -1,7 +1,7 @@
 {
   "version": 1,
   "kind": "signalflow-library",
-  "updated": "2026-12-22T07:03:09.979Z",
+  "updated": "2026-12-22T07:03:21.533Z",
   "library": [
     {
       "id": "symmu6koddrg",
@@ -6539,6 +6539,119 @@
         },
         "poe": 370
       }
+    },
+    {
+      "id": "symmvtl73802j",
+      "rev": 1,
+      "name": "RASPBERRY PI 5",
+      "category": "Processing",
+      "width": 200,
+      "ports": [
+        {
+          "id": "p0",
+          "label": "MICRO HDMI 1",
+          "side": "left",
+          "dir": "out",
+          "signal": "video",
+          "conn": "HDMI"
+        },
+        {
+          "id": "p1",
+          "label": "MICRO HDMI 2",
+          "side": "left",
+          "dir": "out",
+          "signal": "video",
+          "conn": "HDMI"
+        },
+        {
+          "id": "p2",
+          "label": "USB 3.0 1",
+          "side": "right",
+          "dir": "bi",
+          "signal": "control",
+          "conn": "USB-A"
+        },
+        {
+          "id": "p3",
+          "label": "USB 3.0 2",
+          "side": "right",
+          "dir": "bi",
+          "signal": "control",
+          "conn": "USB-A"
+        },
+        {
+          "id": "p4",
+          "label": "USB 2.0 1",
+          "side": "right",
+          "dir": "bi",
+          "signal": "control",
+          "conn": "USB-A"
+        },
+        {
+          "id": "p5",
+          "label": "USB 2.0 2",
+          "side": "right",
+          "dir": "bi",
+          "signal": "control",
+          "conn": "USB-A"
+        },
+        {
+          "id": "p6",
+          "label": "ETHERNET",
+          "side": "right",
+          "dir": "bi",
+          "signal": "network",
+          "conn": "RJ45"
+        },
+        {
+          "id": "p7",
+          "label": "USB-C PWR",
+          "side": "right",
+          "dir": "in",
+          "signal": "power",
+          "conn": "USB-C"
+        },
+        {
+          "id": "p8",
+          "label": "MIPI CSI/DSI 1",
+          "side": "left",
+          "dir": "bi",
+          "signal": "video",
+          "conn": ""
+        },
+        {
+          "id": "p9",
+          "label": "MIPI CSI/DSI 2",
+          "side": "left",
+          "dir": "bi",
+          "signal": "video",
+          "conn": ""
+        },
+        {
+          "id": "p10",
+          "label": "GPIO",
+          "side": "right",
+          "dir": "bi",
+          "signal": "control",
+          "conn": ""
+        },
+        {
+          "id": "p11",
+          "label": "MICROSD",
+          "side": "left",
+          "dir": "bi",
+          "signal": "control",
+          "conn": ""
+        },
+        {
+          "id": "p12",
+          "label": "PCIE FPC",
+          "side": "left",
+          "dir": "bi",
+          "signal": "control",
+          "conn": ""
+        }
+      ]
     }
   ],
   "catalog": {
