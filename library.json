@@ -1,7 +1,7 @@
 {
   "version": 1,
   "kind": "signalflow-library",
-  "updated": "2026-12-22T07:03:21.533Z",
+  "updated": "2026-12-22T07:03:30.840Z",
   "library": [
     {
       "id": "symmu6koddrg",
@@ -6650,6 +6650,23 @@
           "dir": "bi",
           "signal": "control",
           "conn": ""
+        }
+      ]
+    },
+    {
+      "id": "symmvtmtnp67r",
+      "rev": 1,
+      "name": "ELGATO STREAM DECK XL",
+      "category": "Control",
+      "width": 130,
+      "ports": [
+        {
+          "id": "p0",
+          "label": "USB-C",
+          "side": "right",
+          "dir": "bi",
+          "signal": "control",
+          "conn": "USB-C"
         }
       ]
     }
