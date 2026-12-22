@@ -1,7 +1,7 @@
 {
   "version": 1,
   "kind": "signalflow-library",
-  "updated": "2026-12-22T07:05:01.499Z",
+  "updated": "2026-12-22T07:05:32.457Z",
   "library": [
     {
       "id": "symmu6koddrg",
@@ -7457,6 +7457,55 @@
           ]
         }
       }
+    },
+    {
+      "id": "symmwkl9rsv2i",
+      "rev": 1,
+      "name": "THE SSSNAKE CAT SNAKE 5MC",
+      "category": "Lighting",
+      "width": 200,
+      "ports": [
+        {
+          "id": "p0",
+          "label": "IN 1",
+          "side": "left",
+          "dir": "in",
+          "signal": "network",
+          "conn": "ETHERCON"
+        },
+        {
+          "id": "p1",
+          "label": "RED",
+          "side": "right",
+          "dir": "out",
+          "signal": "control",
+          "conn": "DMX 5PIN"
+        },
+        {
+          "id": "p2",
+          "label": "GREEN",
+          "side": "right",
+          "dir": "out",
+          "signal": "control",
+          "conn": "DMX 5PIN"
+        },
+        {
+          "id": "p3",
+          "label": "BLUE",
+          "side": "right",
+          "dir": "out",
+          "signal": "control",
+          "conn": "DMX 5PIN"
+        },
+        {
+          "id": "p4",
+          "label": "YELLOW",
+          "side": "right",
+          "dir": "out",
+          "signal": "control",
+          "conn": "DMX 5PIN"
+        }
+      ]
     }
   ],
   "catalog": {
