@@ -1,7 +1,7 @@
 {
   "version": 1,
   "kind": "signalflow-library",
-  "updated": "2026-12-22T07:03:30.840Z",
+  "updated": "2026-12-22T07:03:45.882Z",
   "library": [
     {
       "id": "symmu6koddrg",
@@ -6666,6 +6666,39 @@
           "side": "right",
           "dir": "bi",
           "signal": "control",
+          "conn": "USB-C"
+        }
+      ]
+    },
+    {
+      "id": "symmvto7zj79g",
+      "rev": 1,
+      "name": "ELGATO NETWORK DOCK",
+      "category": "Control",
+      "width": 160,
+      "ports": [
+        {
+          "id": "p0",
+          "label": "POE IN",
+          "side": "left",
+          "dir": "bi",
+          "signal": "network",
+          "conn": "RJ45"
+        },
+        {
+          "id": "p1",
+          "label": "STREAM DECK",
+          "side": "right",
+          "dir": "bi",
+          "signal": "control",
+          "conn": "USB-C"
+        },
+        {
+          "id": "qmvtoa5079h",
+          "label": "USB-C POWER",
+          "side": "left",
+          "dir": "out",
+          "signal": "power",
           "conn": "USB-C"
         }
       ]
