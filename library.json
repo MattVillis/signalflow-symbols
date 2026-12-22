@@ -1,7 +1,7 @@
 {
   "version": 1,
   "kind": "signalflow-library",
-  "updated": "2026-12-22T07:04:26.547Z",
+  "updated": "2026-12-22T07:04:36.813Z",
   "library": [
     {
       "id": "symmu6koddrg",
@@ -6749,6 +6749,247 @@
           "dir": "bi",
           "signal": "control",
           "conn": "USB-C"
+        }
+      ]
+    },
+    {
+      "id": "symmw53nzth1b",
+      "rev": 1,
+      "name": "NETGEAR XS724EMV2",
+      "category": "Network",
+      "width": 180,
+      "ports": [
+        {
+          "id": "p0",
+          "label": "RJ45 10G 1",
+          "side": "left",
+          "dir": "bi",
+          "signal": "network",
+          "conn": "RJ45 10G"
+        },
+        {
+          "id": "p1",
+          "label": "RJ45 10G 2",
+          "side": "left",
+          "dir": "bi",
+          "signal": "network",
+          "conn": "RJ45 10G"
+        },
+        {
+          "id": "p2",
+          "label": "RJ45 10G 3",
+          "side": "left",
+          "dir": "bi",
+          "signal": "network",
+          "conn": "RJ45 10G"
+        },
+        {
+          "id": "p3",
+          "label": "RJ45 10G 4",
+          "side": "left",
+          "dir": "bi",
+          "signal": "network",
+          "conn": "RJ45 10G"
+        },
+        {
+          "id": "p4",
+          "label": "RJ45 10G 5",
+          "side": "left",
+          "dir": "bi",
+          "signal": "network",
+          "conn": "RJ45 10G"
+        },
+        {
+          "id": "p5",
+          "label": "RJ45 10G 6",
+          "side": "left",
+          "dir": "bi",
+          "signal": "network",
+          "conn": "RJ45 10G"
+        },
+        {
+          "id": "p6",
+          "label": "RJ45 10G 7",
+          "side": "left",
+          "dir": "bi",
+          "signal": "network",
+          "conn": "RJ45 10G"
+        },
+        {
+          "id": "p7",
+          "label": "RJ45 10G 8",
+          "side": "left",
+          "dir": "bi",
+          "signal": "network",
+          "conn": "RJ45 10G"
+        },
+        {
+          "id": "p8",
+          "label": "RJ45 10G 9",
+          "side": "left",
+          "dir": "bi",
+          "signal": "network",
+          "conn": "RJ45 10G"
+        },
+        {
+          "id": "p9",
+          "label": "RJ45 10G 10",
+          "side": "left",
+          "dir": "bi",
+          "signal": "network",
+          "conn": "RJ45 10G"
+        },
+        {
+          "id": "p10",
+          "label": "RJ45 10G 11",
+          "side": "left",
+          "dir": "bi",
+          "signal": "network",
+          "conn": "RJ45 10G"
+        },
+        {
+          "id": "p11",
+          "label": "RJ45 10G 12",
+          "side": "left",
+          "dir": "bi",
+          "signal": "network",
+          "conn": "RJ45 10G"
+        },
+        {
+          "id": "p12",
+          "label": "RJ45 10G 13",
+          "side": "left",
+          "dir": "bi",
+          "signal": "network",
+          "conn": "RJ45 10G"
+        },
+        {
+          "id": "p13",
+          "label": "RJ45 10G 14",
+          "side": "left",
+          "dir": "bi",
+          "signal": "network",
+          "conn": "RJ45 10G"
+        },
+        {
+          "id": "p14",
+          "label": "RJ45 10G 15",
+          "side": "left",
+          "dir": "bi",
+          "signal": "network",
+          "conn": "RJ45 10G"
+        },
+        {
+          "id": "p15",
+          "label": "RJ45 10G 16",
+          "side": "left",
+          "dir": "bi",
+          "signal": "network",
+          "conn": "RJ45 10G"
+        },
+        {
+          "id": "p16",
+          "label": "RJ45 10G 17",
+          "side": "left",
+          "dir": "bi",
+          "signal": "network",
+          "conn": "RJ45 10G"
+        },
+        {
+          "id": "p17",
+          "label": "RJ45 10G 18",
+          "side": "left",
+          "dir": "bi",
+          "signal": "network",
+          "conn": "RJ45 10G"
+        },
+        {
+          "id": "p18",
+          "label": "RJ45 10G 19",
+          "side": "left",
+          "dir": "bi",
+          "signal": "network",
+          "conn": "RJ45 10G"
+        },
+        {
+          "id": "p19",
+          "label": "RJ45 10G 20",
+          "side": "left",
+          "dir": "bi",
+          "signal": "network",
+          "conn": "RJ45 10G"
+        },
+        {
+          "id": "p20",
+          "label": "RJ45 10G 21",
+          "side": "left",
+          "dir": "bi",
+          "signal": "network",
+          "conn": "RJ45 10G"
+        },
+        {
+          "id": "p21",
+          "label": "RJ45 10G 22",
+          "side": "left",
+          "dir": "bi",
+          "signal": "network",
+          "conn": "RJ45 10G"
+        },
+        {
+          "id": "p22",
+          "label": "RJ45 10G 23",
+          "side": "left",
+          "dir": "bi",
+          "signal": "network",
+          "conn": "RJ45 10G"
+        },
+        {
+          "id": "p23",
+          "label": "RJ45 10G 24",
+          "side": "left",
+          "dir": "bi",
+          "signal": "network",
+          "conn": "RJ45 10G"
+        },
+        {
+          "id": "p24",
+          "label": "SFP+ 1",
+          "side": "right",
+          "dir": "bi",
+          "signal": "fiber",
+          "conn": "SFP+"
+        },
+        {
+          "id": "p25",
+          "label": "SFP+ 2",
+          "side": "right",
+          "dir": "bi",
+          "signal": "fiber",
+          "conn": "SFP+"
+        },
+        {
+          "id": "p26",
+          "label": "SFP+ 3",
+          "side": "right",
+          "dir": "bi",
+          "signal": "fiber",
+          "conn": "SFP+"
+        },
+        {
+          "id": "p27",
+          "label": "SFP+ 4",
+          "side": "right",
+          "dir": "bi",
+          "signal": "fiber",
+          "conn": "SFP+"
+        },
+        {
+          "id": "p28",
+          "label": "AC POWER",
+          "side": "right",
+          "dir": "in",
+          "signal": "power",
+          "conn": "IEC C14"
         }
       ]
     }
