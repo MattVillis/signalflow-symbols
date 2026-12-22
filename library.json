@@ -1,7 +1,7 @@
 {
   "version": 1,
   "kind": "signalflow-library",
-  "updated": "2026-12-10T13:35:31.934Z",
+  "updated": "2026-12-22T07:03:09.979Z",
   "library": [
     {
       "id": "symmu6koddrg",
@@ -6111,6 +6111,434 @@
           "conn": "RJ45"
         }
       ]
+    },
+    {
+      "id": "symmvtjlezu27",
+      "rev": 1,
+      "name": "D-LINK DGS-1520-28MP",
+      "category": "Network",
+      "width": 200,
+      "ports": [
+        {
+          "id": "p0",
+          "label": "GBE POE+ 1",
+          "side": "left",
+          "dir": "bi",
+          "signal": "network",
+          "conn": "RJ45"
+        },
+        {
+          "id": "p1",
+          "label": "GBE POE+ 2",
+          "side": "left",
+          "dir": "bi",
+          "signal": "network",
+          "conn": "RJ45"
+        },
+        {
+          "id": "p2",
+          "label": "GBE POE+ 3",
+          "side": "left",
+          "dir": "bi",
+          "signal": "network",
+          "conn": "RJ45"
+        },
+        {
+          "id": "p3",
+          "label": "GBE POE+ 4",
+          "side": "left",
+          "dir": "bi",
+          "signal": "network",
+          "conn": "RJ45"
+        },
+        {
+          "id": "p4",
+          "label": "GBE POE+ 5",
+          "side": "left",
+          "dir": "bi",
+          "signal": "network",
+          "conn": "RJ45"
+        },
+        {
+          "id": "p5",
+          "label": "GBE POE+ 6",
+          "side": "left",
+          "dir": "bi",
+          "signal": "network",
+          "conn": "RJ45"
+        },
+        {
+          "id": "p6",
+          "label": "GBE POE+ 7",
+          "side": "left",
+          "dir": "bi",
+          "signal": "network",
+          "conn": "RJ45"
+        },
+        {
+          "id": "p7",
+          "label": "GBE POE+ 8",
+          "side": "left",
+          "dir": "bi",
+          "signal": "network",
+          "conn": "RJ45"
+        },
+        {
+          "id": "p8",
+          "label": "GBE POE+ 9",
+          "side": "left",
+          "dir": "bi",
+          "signal": "network",
+          "conn": "RJ45"
+        },
+        {
+          "id": "p9",
+          "label": "GBE POE+ 10",
+          "side": "left",
+          "dir": "bi",
+          "signal": "network",
+          "conn": "RJ45"
+        },
+        {
+          "id": "p10",
+          "label": "GBE POE+ 11",
+          "side": "left",
+          "dir": "bi",
+          "signal": "network",
+          "conn": "RJ45"
+        },
+        {
+          "id": "p11",
+          "label": "GBE POE+ 12",
+          "side": "left",
+          "dir": "bi",
+          "signal": "network",
+          "conn": "RJ45"
+        },
+        {
+          "id": "p12",
+          "label": "GBE POE+ 13",
+          "side": "left",
+          "dir": "bi",
+          "signal": "network",
+          "conn": "RJ45"
+        },
+        {
+          "id": "p13",
+          "label": "GBE POE+ 14",
+          "side": "left",
+          "dir": "bi",
+          "signal": "network",
+          "conn": "RJ45"
+        },
+        {
+          "id": "p14",
+          "label": "GBE POE+ 15",
+          "side": "left",
+          "dir": "bi",
+          "signal": "network",
+          "conn": "RJ45"
+        },
+        {
+          "id": "p15",
+          "label": "GBE POE+ 16",
+          "side": "left",
+          "dir": "bi",
+          "signal": "network",
+          "conn": "RJ45"
+        },
+        {
+          "id": "p16",
+          "label": "GBE POE+ 17",
+          "side": "left",
+          "dir": "bi",
+          "signal": "network",
+          "conn": "RJ45"
+        },
+        {
+          "id": "p17",
+          "label": "GBE POE+ 18",
+          "side": "left",
+          "dir": "bi",
+          "signal": "network",
+          "conn": "RJ45"
+        },
+        {
+          "id": "p18",
+          "label": "GBE POE+ 19",
+          "side": "left",
+          "dir": "bi",
+          "signal": "network",
+          "conn": "RJ45"
+        },
+        {
+          "id": "p19",
+          "label": "GBE POE+ 20",
+          "side": "left",
+          "dir": "bi",
+          "signal": "network",
+          "conn": "RJ45"
+        },
+        {
+          "id": "p20",
+          "label": "2.5G POE+ 1",
+          "side": "left",
+          "dir": "bi",
+          "signal": "network",
+          "conn": "RJ45"
+        },
+        {
+          "id": "p21",
+          "label": "2.5G POE+ 2",
+          "side": "left",
+          "dir": "bi",
+          "signal": "network",
+          "conn": "RJ45"
+        },
+        {
+          "id": "p22",
+          "label": "2.5G POE+ 3",
+          "side": "left",
+          "dir": "bi",
+          "signal": "network",
+          "conn": "RJ45"
+        },
+        {
+          "id": "p23",
+          "label": "2.5G POE+ 4",
+          "side": "left",
+          "dir": "bi",
+          "signal": "network",
+          "conn": "RJ45"
+        },
+        {
+          "id": "p24",
+          "label": "10GBASE-T 1",
+          "side": "left",
+          "dir": "bi",
+          "signal": "network",
+          "conn": "RJ45"
+        },
+        {
+          "id": "p25",
+          "label": "10GBASE-T 2",
+          "side": "left",
+          "dir": "bi",
+          "signal": "network",
+          "conn": "RJ45"
+        },
+        {
+          "id": "p26",
+          "label": "10G SFP+ 1",
+          "side": "left",
+          "dir": "bi",
+          "signal": "fiber",
+          "conn": "SFP+"
+        },
+        {
+          "id": "p27",
+          "label": "10G SFP+ 2",
+          "side": "left",
+          "dir": "bi",
+          "signal": "fiber",
+          "conn": "SFP+"
+        },
+        {
+          "id": "p29",
+          "label": "CONSOLE",
+          "side": "right",
+          "dir": "bi",
+          "signal": "control",
+          "conn": ""
+        },
+        {
+          "id": "p31",
+          "label": "RPS",
+          "side": "right",
+          "dir": "in",
+          "signal": "power",
+          "conn": ""
+        },
+        {
+          "id": "p30",
+          "label": "AC POWER",
+          "side": "right",
+          "dir": "in",
+          "signal": "power",
+          "conn": "IEC C14"
+        }
+      ],
+      "phys": {
+        "mount": "rack",
+        "ru": 1,
+        "width": "full",
+        "mm": {
+          "w": 441,
+          "h": 44,
+          "d": 308.5
+        },
+        "kg": 4.3,
+        "watts": 453,
+        "btu": 1546,
+        "at": {
+          "p0": [
+            "f",
+            33.1,
+            34
+          ],
+          "p1": [
+            "f",
+            33.1,
+            72
+          ],
+          "p2": [
+            "f",
+            36.5,
+            34
+          ],
+          "p3": [
+            "f",
+            36.5,
+            72
+          ],
+          "p4": [
+            "f",
+            39.9,
+            34
+          ],
+          "p5": [
+            "f",
+            39.9,
+            72
+          ],
+          "p6": [
+            "f",
+            43.3,
+            34
+          ],
+          "p7": [
+            "f",
+            43.3,
+            72
+          ],
+          "p8": [
+            "f",
+            47.1,
+            34
+          ],
+          "p9": [
+            "f",
+            47.1,
+            72
+          ],
+          "p10": [
+            "f",
+            50.5,
+            34
+          ],
+          "p11": [
+            "f",
+            50.5,
+            72
+          ],
+          "p12": [
+            "f",
+            53.9,
+            34
+          ],
+          "p13": [
+            "f",
+            53.9,
+            72
+          ],
+          "p14": [
+            "f",
+            57.3,
+            34
+          ],
+          "p15": [
+            "f",
+            57.3,
+            72
+          ],
+          "p16": [
+            "f",
+            61.1,
+            34
+          ],
+          "p17": [
+            "f",
+            61.1,
+            72
+          ],
+          "p18": [
+            "f",
+            64.6,
+            34
+          ],
+          "p19": [
+            "f",
+            64.6,
+            72
+          ],
+          "p20": [
+            "f",
+            67.9,
+            34
+          ],
+          "p21": [
+            "f",
+            67.9,
+            72
+          ],
+          "p22": [
+            "f",
+            71.3,
+            34
+          ],
+          "p23": [
+            "f",
+            71.3,
+            72
+          ],
+          "p24": [
+            "f",
+            75.7,
+            34
+          ],
+          "p25": [
+            "f",
+            75.7,
+            72
+          ],
+          "p26": [
+            "f",
+            80.6,
+            36
+          ],
+          "p27": [
+            "f",
+            80.6,
+            68
+          ],
+          "p29": [
+            "f",
+            28.8,
+            67
+          ],
+          "p31": [
+            "r",
+            73.1,
+            66
+          ],
+          "p30": [
+            "r",
+            11.8,
+            47
+          ]
+        },
+        "poe": 370
+      }
     }
   ],
   "catalog": {
