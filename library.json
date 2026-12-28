@@ -1,7 +1,7 @@
 {
   "version": 1,
   "kind": "signalflow-library",
-  "updated": "2026-12-28T14:19:38.830Z",
+  "updated": "2026-12-28T14:20:04.437Z",
   "library": [
     {
       "id": "symmu6koddrg",
@@ -10294,6 +10294,93 @@
           "conn": "BNC"
         }
       ]
+    },
+    {
+      "id": "lynx-dva1714",
+      "rev": 1,
+      "name": "LYNX YELLOBRIK DVA 1714",
+      "category": "Processing",
+      "width": 190,
+      "ports": [
+        {
+          "id": "p0",
+          "label": "SYNC IN",
+          "side": "left",
+          "dir": "in",
+          "signal": "video",
+          "conn": "BNC"
+        },
+        {
+          "id": "p1",
+          "label": "SYNC OUT 1",
+          "side": "right",
+          "dir": "out",
+          "signal": "video",
+          "conn": "BNC"
+        },
+        {
+          "id": "p2",
+          "label": "SYNC OUT 2",
+          "side": "right",
+          "dir": "out",
+          "signal": "video",
+          "conn": "BNC"
+        },
+        {
+          "id": "p3",
+          "label": "SYNC OUT 3",
+          "side": "right",
+          "dir": "out",
+          "signal": "video",
+          "conn": "BNC"
+        },
+        {
+          "id": "p4",
+          "label": "SYNC OUT 4",
+          "side": "right",
+          "dir": "out",
+          "signal": "video",
+          "conn": "BNC"
+        },
+        {
+          "id": "p5",
+          "label": "DC IN",
+          "side": "left",
+          "dir": "in",
+          "signal": "power",
+          "conn": "DC"
+        }
+      ],
+      "phys": {
+        "mount": "shelf",
+        "mm": {
+          "w": 138,
+          "h": 22,
+          "d": 90
+        },
+        "kg": 0.2,
+        "watts": 1,
+        "at": {
+          "p0": [
+            "r"
+          ],
+          "p1": [
+            "r"
+          ],
+          "p2": [
+            "r"
+          ],
+          "p3": [
+            "r"
+          ],
+          "p4": [
+            "r"
+          ],
+          "p5": [
+            "r"
+          ]
+        }
+      }
     }
   ],
   "catalog": {
