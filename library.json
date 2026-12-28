@@ -1,7 +1,7 @@
 {
   "version": 1,
   "kind": "signalflow-library",
-  "updated": "2026-12-28T14:23:40.463Z",
+  "updated": "2026-12-28T14:24:02.947Z",
   "library": [
     {
       "id": "symmu6koddrg",
@@ -12734,6 +12734,159 @@
           ]
         }
       ]
+    },
+    {
+      "id": "symmxg9114i19",
+      "rev": 9,
+      "name": "LIGHTWARE HDMI20-OPTC-TX220-PRO",
+      "category": "Extenders",
+      "width": 170,
+      "ports": [
+        {
+          "id": "p2",
+          "label": "HDMI IN 1",
+          "side": "left",
+          "dir": "in",
+          "signal": "video",
+          "conn": "HDMI"
+        },
+        {
+          "id": "qmxg93jl11d",
+          "label": "HDMI IN 2",
+          "side": "left",
+          "dir": "in",
+          "signal": "video",
+          "conn": "HDMI"
+        },
+        {
+          "id": "qmxg943h21e",
+          "label": "RJ-45 1",
+          "side": "left",
+          "dir": "bi",
+          "signal": "network",
+          "conn": "ETHERCON"
+        },
+        {
+          "id": "qmxg94m1d1f",
+          "label": "RJ-45 2",
+          "side": "left",
+          "dir": "bi",
+          "signal": "network",
+          "conn": "ETHERCON"
+        },
+        {
+          "id": "qmxg97dwc1h",
+          "label": "FIBER LC",
+          "side": "left",
+          "dir": "bi",
+          "signal": "fiber",
+          "conn": "LC"
+        },
+        {
+          "id": "qmxg97xhi1i",
+          "label": "RS-232",
+          "side": "left",
+          "dir": "bi",
+          "signal": "control",
+          "conn": "RS-232"
+        },
+        {
+          "id": "p3",
+          "label": "USB",
+          "side": "left",
+          "dir": "bi",
+          "signal": "control",
+          "conn": "USB-B"
+        },
+        {
+          "id": "p1",
+          "label": "AC IN",
+          "side": "left",
+          "dir": "in",
+          "signal": "power",
+          "conn": "IEC C14"
+        },
+        {
+          "id": "qmxg95rv81g",
+          "label": "HDMI OUT",
+          "side": "right",
+          "dir": "out",
+          "signal": "video",
+          "conn": "HDMI"
+        },
+        {
+          "id": "p0",
+          "label": "OPTICALCON OUT",
+          "side": "right",
+          "dir": "out",
+          "signal": "fiber",
+          "conn": "OPTICALCON DUO"
+        }
+      ],
+      "phys": {
+        "mount": "rack",
+        "ru": 1,
+        "width": "half",
+        "mm": {
+          "w": null,
+          "h": null,
+          "d": 222
+        },
+        "kg": 1.5,
+        "watts": 12,
+        "at": {
+          "p2": [
+            "r",
+            66.5,
+            72
+          ],
+          "qmxg93jl11d": [
+            "r",
+            79.9,
+            72
+          ],
+          "qmxg943h21e": [
+            "r",
+            43.7,
+            46
+          ],
+          "qmxg94m1d1f": [
+            "r",
+            53.9,
+            46
+          ],
+          "qmxg97dwc1h": [
+            "r",
+            33.9,
+            24
+          ],
+          "qmxg97xhi1i": [
+            "r",
+            86.6,
+            24
+          ],
+          "p3": [
+            "f",
+            52,
+            75
+          ],
+          "p1": [
+            "r",
+            9.8,
+            37
+          ],
+          "qmxg95rv81g": [
+            "r",
+            92.7,
+            72
+          ],
+          "p0": [
+            "r",
+            24.6,
+            37
+          ]
+        }
+      }
     }
   ],
   "catalog": {
