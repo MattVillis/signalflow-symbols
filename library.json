@@ -1,7 +1,7 @@
 {
   "version": 1,
   "kind": "signalflow-library",
-  "updated": "2026-12-28T14:23:14.912Z",
+  "updated": "2026-12-28T14:23:40.463Z",
   "library": [
     {
       "id": "symmu6koddrg",
@@ -12277,6 +12277,463 @@
           ]
         }
       }
+    },
+    {
+      "id": "symmxetiv311n",
+      "rev": 1,
+      "name": "RME ADI-8 QS",
+      "category": "Audio",
+      "width": 200,
+      "ports": [
+        {
+          "id": "p0",
+          "label": "LINE IN 1",
+          "side": "left",
+          "dir": "in",
+          "signal": "audio",
+          "conn": "TRS"
+        },
+        {
+          "id": "p1",
+          "label": "LINE IN 2",
+          "side": "left",
+          "dir": "in",
+          "signal": "audio",
+          "conn": "TRS"
+        },
+        {
+          "id": "p2",
+          "label": "LINE IN 3",
+          "side": "left",
+          "dir": "in",
+          "signal": "audio",
+          "conn": "TRS"
+        },
+        {
+          "id": "p3",
+          "label": "LINE IN 4",
+          "side": "left",
+          "dir": "in",
+          "signal": "audio",
+          "conn": "TRS"
+        },
+        {
+          "id": "p4",
+          "label": "LINE IN 5",
+          "side": "left",
+          "dir": "in",
+          "signal": "audio",
+          "conn": "TRS"
+        },
+        {
+          "id": "p5",
+          "label": "LINE IN 6",
+          "side": "left",
+          "dir": "in",
+          "signal": "audio",
+          "conn": "TRS"
+        },
+        {
+          "id": "p6",
+          "label": "LINE IN 7",
+          "side": "left",
+          "dir": "in",
+          "signal": "audio",
+          "conn": "TRS"
+        },
+        {
+          "id": "p7",
+          "label": "LINE IN 8",
+          "side": "left",
+          "dir": "in",
+          "signal": "audio",
+          "conn": "TRS"
+        },
+        {
+          "id": "p8",
+          "label": "LINE IN D25",
+          "side": "left",
+          "dir": "in",
+          "signal": "audio",
+          "conn": "DB25"
+        },
+        {
+          "id": "p9",
+          "label": "LINE OUT 1",
+          "side": "right",
+          "dir": "out",
+          "signal": "audio",
+          "conn": "TRS"
+        },
+        {
+          "id": "p10",
+          "label": "LINE OUT 2",
+          "side": "right",
+          "dir": "out",
+          "signal": "audio",
+          "conn": "TRS"
+        },
+        {
+          "id": "p11",
+          "label": "LINE OUT 3",
+          "side": "right",
+          "dir": "out",
+          "signal": "audio",
+          "conn": "TRS"
+        },
+        {
+          "id": "p12",
+          "label": "LINE OUT 4",
+          "side": "right",
+          "dir": "out",
+          "signal": "audio",
+          "conn": "TRS"
+        },
+        {
+          "id": "p13",
+          "label": "LINE OUT 5",
+          "side": "right",
+          "dir": "out",
+          "signal": "audio",
+          "conn": "TRS"
+        },
+        {
+          "id": "p14",
+          "label": "LINE OUT 6",
+          "side": "right",
+          "dir": "out",
+          "signal": "audio",
+          "conn": "TRS"
+        },
+        {
+          "id": "p15",
+          "label": "LINE OUT 7",
+          "side": "right",
+          "dir": "out",
+          "signal": "audio",
+          "conn": "TRS"
+        },
+        {
+          "id": "p16",
+          "label": "LINE OUT 8",
+          "side": "right",
+          "dir": "out",
+          "signal": "audio",
+          "conn": "TRS"
+        },
+        {
+          "id": "p17",
+          "label": "LINE OUT D25",
+          "side": "right",
+          "dir": "out",
+          "signal": "audio",
+          "conn": "DB25"
+        },
+        {
+          "id": "p18",
+          "label": "AES/EBU I/O",
+          "side": "left",
+          "dir": "bi",
+          "signal": "audio",
+          "conn": "DB25"
+        },
+        {
+          "id": "p19",
+          "label": "ADAT IN AUX",
+          "side": "left",
+          "dir": "in",
+          "signal": "audio",
+          "conn": "TOSLINK"
+        },
+        {
+          "id": "p20",
+          "label": "ADAT IN MAIN",
+          "side": "left",
+          "dir": "in",
+          "signal": "audio",
+          "conn": "TOSLINK"
+        },
+        {
+          "id": "p21",
+          "label": "ADAT OUT AUX",
+          "side": "right",
+          "dir": "out",
+          "signal": "audio",
+          "conn": "TOSLINK"
+        },
+        {
+          "id": "p22",
+          "label": "ADAT OUT MN",
+          "side": "right",
+          "dir": "out",
+          "signal": "audio",
+          "conn": "TOSLINK"
+        },
+        {
+          "id": "p23",
+          "label": "WORD IN",
+          "side": "left",
+          "dir": "in",
+          "signal": "audio",
+          "conn": "BNC"
+        },
+        {
+          "id": "p24",
+          "label": "WORD OUT",
+          "side": "right",
+          "dir": "out",
+          "signal": "audio",
+          "conn": "BNC"
+        },
+        {
+          "id": "p25",
+          "label": "MIDI IN",
+          "side": "left",
+          "dir": "in",
+          "signal": "control",
+          "conn": "MIDI"
+        },
+        {
+          "id": "p26",
+          "label": "MIDI OUT",
+          "side": "right",
+          "dir": "out",
+          "signal": "control",
+          "conn": "MIDI"
+        },
+        {
+          "id": "p27",
+          "label": "REMOTE",
+          "side": "left",
+          "dir": "bi",
+          "signal": "control",
+          "conn": ""
+        },
+        {
+          "id": "p28",
+          "label": "POWER",
+          "side": "left",
+          "dir": "in",
+          "signal": "power",
+          "conn": "IEC C14"
+        }
+      ],
+      "phys": {
+        "mount": "rack",
+        "ru": 1,
+        "width": "full",
+        "mm": {
+          "w": 436,
+          "h": 44,
+          "d": 235
+        },
+        "kg": 3,
+        "watts": 30,
+        "at": {
+          "p0": [
+            "r",
+            98,
+            65
+          ],
+          "p1": [
+            "r",
+            94.3,
+            65
+          ],
+          "p2": [
+            "r",
+            90.6,
+            65
+          ],
+          "p3": [
+            "r",
+            86.9,
+            65
+          ],
+          "p4": [
+            "r",
+            83.1,
+            65
+          ],
+          "p5": [
+            "r",
+            79.4,
+            65
+          ],
+          "p6": [
+            "r",
+            75.7,
+            65
+          ],
+          "p7": [
+            "r",
+            72,
+            65
+          ],
+          "p8": [
+            "r",
+            65,
+            70
+          ],
+          "p9": [
+            "r",
+            40,
+            65
+          ],
+          "p10": [
+            "r",
+            35.2,
+            65
+          ],
+          "p11": [
+            "r",
+            30.4,
+            65
+          ],
+          "p12": [
+            "r",
+            25.6,
+            65
+          ],
+          "p13": [
+            "r",
+            20.9,
+            65
+          ],
+          "p14": [
+            "r",
+            16.1,
+            65
+          ],
+          "p15": [
+            "r",
+            11.3,
+            65
+          ],
+          "p16": [
+            "r",
+            6.5,
+            65
+          ],
+          "p17": [
+            "r",
+            49.5,
+            70
+          ],
+          "p18": [
+            "r",
+            49.5,
+            24
+          ],
+          "p19": [
+            "r",
+            57,
+            25
+          ],
+          "p20": [
+            "r",
+            61,
+            25
+          ],
+          "p21": [
+            "r",
+            37.5,
+            25
+          ],
+          "p22": [
+            "r",
+            41.5,
+            25
+          ],
+          "p23": [
+            "r",
+            67.5,
+            22
+          ],
+          "p24": [
+            "r",
+            33,
+            22
+          ],
+          "p25": [
+            "r",
+            20.5,
+            30
+          ],
+          "p26": [
+            "r",
+            15.5,
+            30
+          ],
+          "p27": [
+            "r",
+            27.5,
+            27
+          ],
+          "p28": [
+            "r",
+            6,
+            42
+          ]
+        },
+        "bays": {
+          "s1": [
+            "r",
+            85,
+            28,
+            20
+          ]
+        }
+      },
+      "slots": [
+        {
+          "id": "s1",
+          "label": "OPTION SLOT",
+          "accepts": "any",
+          "card": null
+        }
+      ],
+      "cards": [
+        {
+          "id": "c1",
+          "name": "I64 MADI CARD",
+          "kind": "in",
+          "ports": [
+            {
+              "id": "p0",
+              "label": "MADI IN",
+              "side": "left",
+              "dir": "in",
+              "signal": "audio",
+              "conn": "MADI"
+            },
+            {
+              "id": "p1",
+              "label": "MADI OUT",
+              "side": "right",
+              "dir": "out",
+              "signal": "audio",
+              "conn": "MADI"
+            },
+            {
+              "id": "p2",
+              "label": "MADI OPT IN",
+              "side": "left",
+              "dir": "in",
+              "signal": "fiber",
+              "conn": "SC"
+            },
+            {
+              "id": "p3",
+              "label": "MADI OPT OUT",
+              "side": "right",
+              "dir": "out",
+              "signal": "fiber",
+              "conn": "SC"
+            }
+          ]
+        }
+      ]
     }
   ],
   "catalog": {
