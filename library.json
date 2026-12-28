@@ -1,7 +1,7 @@
 {
   "version": 1,
   "kind": "signalflow-library",
-  "updated": "2026-12-28T14:18:38.981Z",
+  "updated": "2026-12-28T14:19:21.104Z",
   "library": [
     {
       "id": "symmu6koddrg",
@@ -10105,6 +10105,137 @@
             41
           ]
         }
+      }
+    },
+    {
+      "id": "pana-rq35k",
+      "rev": 1,
+      "name": "PANASONIC PT-RQ35K",
+      "category": "Display",
+      "width": 242,
+      "ports": [
+        {
+          "id": "p1",
+          "label": "LAN",
+          "side": "left",
+          "dir": "bi",
+          "signal": "network",
+          "conn": "RJ45"
+        },
+        {
+          "id": "p2",
+          "label": "AC IN",
+          "side": "left",
+          "dir": "in",
+          "signal": "power",
+          "conn": "POWERCON"
+        },
+        {
+          "id": "p0",
+          "label": "HDMI IN",
+          "side": "left",
+          "dir": "in",
+          "signal": "video",
+          "conn": "HDMI"
+        },
+        {
+          "id": "p3",
+          "label": "DIGITAL LINK",
+          "side": "left",
+          "dir": "in",
+          "signal": "video",
+          "conn": "RJ45"
+        },
+        {
+          "id": "p4",
+          "label": "SERIAL IN",
+          "side": "left",
+          "dir": "in",
+          "signal": "control",
+          "conn": "D-SUB 9"
+        },
+        {
+          "id": "p5",
+          "label": "REMOTE 1 IN",
+          "side": "left",
+          "dir": "in",
+          "signal": "control",
+          "conn": "TRS"
+        },
+        {
+          "id": "p6",
+          "label": "REMOTE 2 IN",
+          "side": "left",
+          "dir": "in",
+          "signal": "control",
+          "conn": "D-SUB 9"
+        },
+        {
+          "id": "p7",
+          "label": "SYNC IN",
+          "side": "left",
+          "dir": "in",
+          "signal": "control",
+          "conn": "BNC"
+        },
+        {
+          "id": "p8",
+          "label": "SERIAL OUT",
+          "side": "right",
+          "dir": "out",
+          "signal": "control",
+          "conn": "D-SUB 9"
+        },
+        {
+          "id": "p9",
+          "label": "REMOTE 1 OUT",
+          "side": "right",
+          "dir": "out",
+          "signal": "control",
+          "conn": "TRS"
+        },
+        {
+          "id": "p10",
+          "label": "SYNC OUT",
+          "side": "right",
+          "dir": "out",
+          "signal": "control",
+          "conn": "BNC"
+        },
+        {
+          "id": "p11",
+          "label": "USB",
+          "side": "right",
+          "dir": "bi",
+          "signal": "control",
+          "conn": "USB-A"
+        },
+        {
+          "id": "p12",
+          "label": "DC OUT 1",
+          "side": "right",
+          "dir": "out",
+          "signal": "power",
+          "conn": ""
+        },
+        {
+          "id": "p13",
+          "label": "DC OUT 2",
+          "side": "right",
+          "dir": "out",
+          "signal": "power",
+          "conn": ""
+        }
+      ],
+      "phys": {
+        "mount": "none",
+        "mm": {
+          "w": 598,
+          "h": 353,
+          "d": 780
+        },
+        "kg": 69.8,
+        "watts": 2550
       }
     }
   ],
