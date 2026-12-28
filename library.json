@@ -1,7 +1,7 @@
 {
   "version": 1,
   "kind": "signalflow-library",
-  "updated": "2026-12-28T14:19:21.104Z",
+  "updated": "2026-12-28T14:19:38.830Z",
   "library": [
     {
       "id": "symmu6koddrg",
@@ -10237,6 +10237,63 @@
         "kg": 69.8,
         "watts": 2550
       }
+    },
+    {
+      "id": "sync-gen",
+      "rev": 1,
+      "name": "SYNC GENERATOR (TBC)",
+      "category": "Processing",
+      "width": 180,
+      "ports": [
+        {
+          "id": "p0",
+          "label": "REF OUT 1",
+          "side": "right",
+          "dir": "out",
+          "signal": "video",
+          "conn": "BNC"
+        },
+        {
+          "id": "p1",
+          "label": "REF OUT 2",
+          "side": "right",
+          "dir": "out",
+          "signal": "video",
+          "conn": "BNC"
+        },
+        {
+          "id": "p2",
+          "label": "REF OUT 3",
+          "side": "right",
+          "dir": "out",
+          "signal": "video",
+          "conn": "BNC"
+        },
+        {
+          "id": "p3",
+          "label": "REF OUT 4",
+          "side": "right",
+          "dir": "out",
+          "signal": "video",
+          "conn": "BNC"
+        },
+        {
+          "id": "p4",
+          "label": "REF OUT 5",
+          "side": "right",
+          "dir": "out",
+          "signal": "video",
+          "conn": "BNC"
+        },
+        {
+          "id": "p5",
+          "label": "REF OUT 6",
+          "side": "right",
+          "dir": "out",
+          "signal": "video",
+          "conn": "BNC"
+        }
+      ]
     }
   ],
   "catalog": {
