@@ -1,7 +1,7 @@
 {
   "version": 1,
   "kind": "signalflow-library",
-  "updated": "2026-12-28T14:27:08.353Z",
+  "updated": "2026-12-28T14:27:33.916Z",
   "library": [
     {
       "id": "symmu6koddrg",
@@ -13555,6 +13555,65 @@
         },
         "kg": 0.2,
         "watts": 2
+      }
+    },
+    {
+      "id": "symmy1ozfxf2h",
+      "rev": 2,
+      "name": "AJA FIDO TRANSMITTER",
+      "category": "Custom",
+      "width": 170,
+      "ports": [
+        {
+          "id": "p0",
+          "label": "SDI IN 1",
+          "side": "left",
+          "dir": "in",
+          "signal": "video",
+          "conn": "12G SDI"
+        },
+        {
+          "id": "p1",
+          "label": "SDI IN 2",
+          "side": "left",
+          "dir": "in",
+          "signal": "video",
+          "conn": "12G SDI"
+        },
+        {
+          "id": "p2",
+          "label": "POWER",
+          "side": "left",
+          "dir": "in",
+          "signal": "power",
+          "conn": "DC"
+        },
+        {
+          "id": "qmy1p07gd2j",
+          "label": "FIBER OUT 1",
+          "side": "right",
+          "dir": "out",
+          "signal": "fiber",
+          "conn": "LC"
+        },
+        {
+          "id": "qmy1p07gd2k",
+          "label": "FIBER OUT 2",
+          "side": "right",
+          "dir": "out",
+          "signal": "fiber",
+          "conn": "LC"
+        }
+      ],
+      "phys": {
+        "mount": "shelf",
+        "mm": {
+          "w": 117,
+          "h": 21.6,
+          "d": 43.5
+        },
+        "kg": 0.2,
+        "watts": 4
       }
     }
   ],
