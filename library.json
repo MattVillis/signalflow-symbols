@@ -1,7 +1,7 @@
 {
   "version": 1,
   "kind": "signalflow-library",
-  "updated": "2026-12-28T14:30:28.986Z",
+  "updated": "2026-12-28T14:30:52.449Z",
   "library": [
     {
       "id": "symmu6koddrg",
@@ -17071,6 +17071,52 @@
           ]
         }
       ]
+    },
+    {
+      "id": "symmy5oxthw23",
+      "rev": 1,
+      "name": "DSAN PC AUDIO PORT (LSP-1)",
+      "category": "Audio",
+      "width": 160,
+      "ports": [
+        {
+          "id": "p0",
+          "label": "PC AUDIO IN",
+          "side": "left",
+          "dir": "in",
+          "signal": "audio",
+          "conn": "3.5MM"
+        },
+        {
+          "id": "p1",
+          "label": "MIC OUT",
+          "side": "right",
+          "dir": "out",
+          "signal": "audio",
+          "conn": "XLR"
+        }
+      ],
+      "phys": {
+        "mount": "none",
+        "mm": {
+          "w": 31.8,
+          "h": 31.8,
+          "d": 88.9
+        },
+        "kg": 0.1,
+        "at": {
+          "p0": [
+            "r",
+            50,
+            50
+          ],
+          "p1": [
+            "f",
+            50,
+            50
+          ]
+        }
+      }
     }
   ],
   "catalog": {
