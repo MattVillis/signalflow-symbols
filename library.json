@@ -1,7 +1,7 @@
 {
   "version": 1,
   "kind": "signalflow-library",
-  "updated": "2026-12-28T14:28:39.536Z",
+  "updated": "2026-12-28T14:28:59.198Z",
   "library": [
     {
       "id": "symmu6koddrg",
@@ -15436,6 +15436,212 @@
             "r",
             8.9,
             50
+          ]
+        }
+      }
+    },
+    {
+      "id": "symmy5l0pn0s",
+      "rev": 1,
+      "name": "YAMAHA XMV4280",
+      "category": "Audio",
+      "width": 180,
+      "ports": [
+        {
+          "id": "p0",
+          "label": "INPUT 1",
+          "side": "left",
+          "dir": "in",
+          "signal": "audio",
+          "conn": "ANALOG"
+        },
+        {
+          "id": "p1",
+          "label": "INPUT 2",
+          "side": "left",
+          "dir": "in",
+          "signal": "audio",
+          "conn": "ANALOG"
+        },
+        {
+          "id": "p2",
+          "label": "INPUT 3",
+          "side": "left",
+          "dir": "in",
+          "signal": "audio",
+          "conn": "ANALOG"
+        },
+        {
+          "id": "p3",
+          "label": "INPUT 4",
+          "side": "left",
+          "dir": "in",
+          "signal": "audio",
+          "conn": "ANALOG"
+        },
+        {
+          "id": "p4",
+          "label": "SPEAKERS 1",
+          "side": "right",
+          "dir": "out",
+          "signal": "audio",
+          "conn": "SPEAKER TERMINAL"
+        },
+        {
+          "id": "p5",
+          "label": "SPEAKERS 2",
+          "side": "right",
+          "dir": "out",
+          "signal": "audio",
+          "conn": "SPEAKER TERMINAL"
+        },
+        {
+          "id": "p6",
+          "label": "SPEAKERS 3",
+          "side": "right",
+          "dir": "out",
+          "signal": "audio",
+          "conn": "SPEAKER TERMINAL"
+        },
+        {
+          "id": "p7",
+          "label": "SPEAKERS 4",
+          "side": "right",
+          "dir": "out",
+          "signal": "audio",
+          "conn": "SPEAKER TERMINAL"
+        },
+        {
+          "id": "p8",
+          "label": "YDIF IN",
+          "side": "left",
+          "dir": "in",
+          "signal": "audio",
+          "conn": "RJ45 AUDIO"
+        },
+        {
+          "id": "p9",
+          "label": "YDIF OUT",
+          "side": "right",
+          "dir": "out",
+          "signal": "audio",
+          "conn": "RJ45 AUDIO"
+        },
+        {
+          "id": "p10",
+          "label": "NETWORK",
+          "side": "right",
+          "dir": "bi",
+          "signal": "network",
+          "conn": "RJ45"
+        },
+        {
+          "id": "p11",
+          "label": "REMOTE",
+          "side": "left",
+          "dir": "in",
+          "signal": "control",
+          "conn": "GPIO"
+        },
+        {
+          "id": "p12",
+          "label": "FAULT OUTPUT",
+          "side": "right",
+          "dir": "out",
+          "signal": "control",
+          "conn": "GPIO"
+        },
+        {
+          "id": "p13",
+          "label": "AC IN",
+          "side": "left",
+          "dir": "in",
+          "signal": "power",
+          "conn": "IEC C14"
+        }
+      ],
+      "phys": {
+        "mount": "rack",
+        "ru": 2,
+        "width": "full",
+        "mm": {
+          "w": 430,
+          "h": 88,
+          "d": 422
+        },
+        "kg": 8.1,
+        "watts": 250,
+        "btu": 268,
+        "at": {
+          "p0": [
+            "r",
+            43.5,
+            85
+          ],
+          "p1": [
+            "r",
+            40,
+            85
+          ],
+          "p2": [
+            "r",
+            33.3,
+            85
+          ],
+          "p3": [
+            "r",
+            29.8,
+            85
+          ],
+          "p4": [
+            "r",
+            72.8,
+            74.5
+          ],
+          "p5": [
+            "r",
+            68.2,
+            74.5
+          ],
+          "p6": [
+            "r",
+            63.6,
+            74.5
+          ],
+          "p7": [
+            "r",
+            58.9,
+            74.5
+          ],
+          "p8": [
+            "r",
+            8.1,
+            50
+          ],
+          "p9": [
+            "r",
+            8.1,
+            72.5
+          ],
+          "p10": [
+            "r",
+            8.1,
+            27.3
+          ],
+          "p11": [
+            "r",
+            76.6,
+            15
+          ],
+          "p12": [
+            "r",
+            80.3,
+            15
+          ],
+          "p13": [
+            "r",
+            92.6,
+            52
           ]
         }
       }
