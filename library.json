@@ -1,7 +1,7 @@
 {
   "version": 1,
   "kind": "signalflow-library",
-  "updated": "2026-12-28T14:27:54.561Z",
+  "updated": "2026-12-28T14:28:17.158Z",
   "library": [
     {
       "id": "symmu6koddrg",
@@ -13758,6 +13758,1506 @@
           "dir": "out",
           "signal": "video",
           "conn": "12G SDI"
+        }
+      ]
+    },
+    {
+      "id": "symmy5kh10mm",
+      "rev": 1,
+      "name": "YAMAHA MTX5-D",
+      "category": "Audio",
+      "width": 200,
+      "ports": [
+        {
+          "id": "p0",
+          "label": "INPUT 1",
+          "side": "left",
+          "dir": "in",
+          "signal": "audio",
+          "conn": "ANALOG"
+        },
+        {
+          "id": "p1",
+          "label": "INPUT 2",
+          "side": "left",
+          "dir": "in",
+          "signal": "audio",
+          "conn": "ANALOG"
+        },
+        {
+          "id": "p2",
+          "label": "INPUT 3",
+          "side": "left",
+          "dir": "in",
+          "signal": "audio",
+          "conn": "ANALOG"
+        },
+        {
+          "id": "p3",
+          "label": "INPUT 4",
+          "side": "left",
+          "dir": "in",
+          "signal": "audio",
+          "conn": "ANALOG"
+        },
+        {
+          "id": "p4",
+          "label": "INPUT 5",
+          "side": "left",
+          "dir": "in",
+          "signal": "audio",
+          "conn": "ANALOG"
+        },
+        {
+          "id": "p5",
+          "label": "INPUT 6",
+          "side": "left",
+          "dir": "in",
+          "signal": "audio",
+          "conn": "ANALOG"
+        },
+        {
+          "id": "p6",
+          "label": "INPUT 7",
+          "side": "left",
+          "dir": "in",
+          "signal": "audio",
+          "conn": "ANALOG"
+        },
+        {
+          "id": "p7",
+          "label": "INPUT 8",
+          "side": "left",
+          "dir": "in",
+          "signal": "audio",
+          "conn": "ANALOG"
+        },
+        {
+          "id": "p8",
+          "label": "OUTPUT 1",
+          "side": "right",
+          "dir": "out",
+          "signal": "audio",
+          "conn": "ANALOG"
+        },
+        {
+          "id": "p9",
+          "label": "OUTPUT 2",
+          "side": "right",
+          "dir": "out",
+          "signal": "audio",
+          "conn": "ANALOG"
+        },
+        {
+          "id": "p10",
+          "label": "OUTPUT 3",
+          "side": "right",
+          "dir": "out",
+          "signal": "audio",
+          "conn": "ANALOG"
+        },
+        {
+          "id": "p11",
+          "label": "OUTPUT 4",
+          "side": "right",
+          "dir": "out",
+          "signal": "audio",
+          "conn": "ANALOG"
+        },
+        {
+          "id": "p12",
+          "label": "OUTPUT 5",
+          "side": "right",
+          "dir": "out",
+          "signal": "audio",
+          "conn": "ANALOG"
+        },
+        {
+          "id": "p13",
+          "label": "OUTPUT 6",
+          "side": "right",
+          "dir": "out",
+          "signal": "audio",
+          "conn": "ANALOG"
+        },
+        {
+          "id": "p14",
+          "label": "OUTPUT 7",
+          "side": "right",
+          "dir": "out",
+          "signal": "audio",
+          "conn": "ANALOG"
+        },
+        {
+          "id": "p15",
+          "label": "OUTPUT 8",
+          "side": "right",
+          "dir": "out",
+          "signal": "audio",
+          "conn": "ANALOG"
+        },
+        {
+          "id": "p16",
+          "label": "ST IN L 1",
+          "side": "left",
+          "dir": "in",
+          "signal": "audio",
+          "conn": "RCA"
+        },
+        {
+          "id": "p18",
+          "label": "ST IN R 1",
+          "side": "left",
+          "dir": "in",
+          "signal": "audio",
+          "conn": "RCA"
+        },
+        {
+          "id": "p17",
+          "label": "ST IN L 2",
+          "side": "left",
+          "dir": "in",
+          "signal": "audio",
+          "conn": "RCA"
+        },
+        {
+          "id": "p19",
+          "label": "ST IN R 2",
+          "side": "left",
+          "dir": "in",
+          "signal": "audio",
+          "conn": "RCA"
+        },
+        {
+          "id": "p20",
+          "label": "DANTE PRI",
+          "side": "right",
+          "dir": "bi",
+          "signal": "network",
+          "conn": "RJ45"
+        },
+        {
+          "id": "p21",
+          "label": "DANTE SEC",
+          "side": "right",
+          "dir": "bi",
+          "signal": "network",
+          "conn": "RJ45"
+        },
+        {
+          "id": "p22",
+          "label": "YDIF IN",
+          "side": "left",
+          "dir": "in",
+          "signal": "audio",
+          "conn": "RJ45 AUDIO"
+        },
+        {
+          "id": "p23",
+          "label": "YDIF OUT",
+          "side": "right",
+          "dir": "out",
+          "signal": "audio",
+          "conn": "RJ45 AUDIO"
+        },
+        {
+          "id": "p24",
+          "label": "DCP",
+          "side": "right",
+          "dir": "bi",
+          "signal": "control",
+          "conn": ""
+        },
+        {
+          "id": "p25",
+          "label": "RS-232C",
+          "side": "right",
+          "dir": "bi",
+          "signal": "control",
+          "conn": "RS-232"
+        },
+        {
+          "id": "p26",
+          "label": "GPI 1",
+          "side": "right",
+          "dir": "bi",
+          "signal": "control",
+          "conn": "GPIO"
+        },
+        {
+          "id": "p27",
+          "label": "GPI 2",
+          "side": "right",
+          "dir": "bi",
+          "signal": "control",
+          "conn": "GPIO"
+        },
+        {
+          "id": "p28",
+          "label": "SD CARD",
+          "side": "left",
+          "dir": "in",
+          "signal": "audio",
+          "conn": ""
+        },
+        {
+          "id": "p29",
+          "label": "AC IN",
+          "side": "left",
+          "dir": "in",
+          "signal": "power",
+          "conn": "IEC C14"
+        },
+        {
+          "id": "p30",
+          "label": "24V DC IN",
+          "side": "left",
+          "dir": "in",
+          "signal": "power",
+          "conn": "DC"
+        }
+      ],
+      "phys": {
+        "mount": "rack",
+        "ru": 2,
+        "width": "full",
+        "mm": {
+          "w": 430,
+          "h": 88,
+          "d": 351
+        },
+        "kg": 6.3,
+        "watts": 65,
+        "at": {
+          "p0": [
+            "r",
+            93,
+            65
+          ],
+          "p1": [
+            "r",
+            89.5,
+            65
+          ],
+          "p2": [
+            "r",
+            83.3,
+            65
+          ],
+          "p3": [
+            "r",
+            79.7,
+            65
+          ],
+          "p4": [
+            "r",
+            73.5,
+            65
+          ],
+          "p5": [
+            "r",
+            70,
+            65
+          ],
+          "p6": [
+            "r",
+            63.7,
+            65
+          ],
+          "p7": [
+            "r",
+            60.2,
+            65
+          ],
+          "p8": [
+            "r",
+            93,
+            87
+          ],
+          "p9": [
+            "r",
+            89.5,
+            87
+          ],
+          "p10": [
+            "r",
+            83.3,
+            87
+          ],
+          "p11": [
+            "r",
+            79.7,
+            87
+          ],
+          "p12": [
+            "r",
+            73.5,
+            87
+          ],
+          "p13": [
+            "r",
+            70,
+            87
+          ],
+          "p14": [
+            "r",
+            63.7,
+            87
+          ],
+          "p15": [
+            "r",
+            60.2,
+            87
+          ],
+          "p16": [
+            "r",
+            94.2,
+            23
+          ],
+          "p17": [
+            "r",
+            90.9,
+            23
+          ],
+          "p18": [
+            "r",
+            94.2,
+            39
+          ],
+          "p19": [
+            "r",
+            90.9,
+            39
+          ],
+          "p20": [
+            "r",
+            79.2,
+            38
+          ],
+          "p21": [
+            "r",
+            83.6,
+            38
+          ],
+          "p22": [
+            "r",
+            71.1,
+            38
+          ],
+          "p23": [
+            "r",
+            66.6,
+            38
+          ],
+          "p24": [
+            "r",
+            61.5,
+            38
+          ],
+          "p25": [
+            "r",
+            49.3,
+            39
+          ],
+          "p26": [
+            "r",
+            34.3,
+            21
+          ],
+          "p27": [
+            "r",
+            34.3,
+            42
+          ],
+          "p28": [
+            "f",
+            9.1,
+            52
+          ],
+          "p29": [
+            "r",
+            4.6,
+            59
+          ],
+          "p30": [
+            "r",
+            75.1,
+            16
+          ]
+        },
+        "bays": {
+          "s1": [
+            "r",
+            37.5,
+            75,
+            28
+          ]
+        }
+      },
+      "slots": [
+        {
+          "id": "s1",
+          "label": "MINI-YGDAI",
+          "accepts": "any",
+          "card": null
+        }
+      ],
+      "cards": [
+        {
+          "id": "c1",
+          "name": "MY4-AD",
+          "kind": "in",
+          "ports": [
+            {
+              "id": "p0",
+              "label": "INPUT 1",
+              "side": "left",
+              "dir": "in",
+              "signal": "audio",
+              "conn": "XLR"
+            },
+            {
+              "id": "p1",
+              "label": "INPUT 2",
+              "side": "left",
+              "dir": "in",
+              "signal": "audio",
+              "conn": "XLR"
+            },
+            {
+              "id": "p2",
+              "label": "INPUT 3",
+              "side": "left",
+              "dir": "in",
+              "signal": "audio",
+              "conn": "XLR"
+            },
+            {
+              "id": "p3",
+              "label": "INPUT 4",
+              "side": "left",
+              "dir": "in",
+              "signal": "audio",
+              "conn": "XLR"
+            }
+          ]
+        },
+        {
+          "id": "c2",
+          "name": "MY8-AD24",
+          "kind": "in",
+          "ports": [
+            {
+              "id": "p0",
+              "label": "INPUT 1",
+              "side": "left",
+              "dir": "in",
+              "signal": "audio",
+              "conn": "TRS"
+            },
+            {
+              "id": "p1",
+              "label": "INPUT 2",
+              "side": "left",
+              "dir": "in",
+              "signal": "audio",
+              "conn": "TRS"
+            },
+            {
+              "id": "p2",
+              "label": "INPUT 3",
+              "side": "left",
+              "dir": "in",
+              "signal": "audio",
+              "conn": "TRS"
+            },
+            {
+              "id": "p3",
+              "label": "INPUT 4",
+              "side": "left",
+              "dir": "in",
+              "signal": "audio",
+              "conn": "TRS"
+            },
+            {
+              "id": "p4",
+              "label": "INPUT 5",
+              "side": "left",
+              "dir": "in",
+              "signal": "audio",
+              "conn": "TRS"
+            },
+            {
+              "id": "p5",
+              "label": "INPUT 6",
+              "side": "left",
+              "dir": "in",
+              "signal": "audio",
+              "conn": "TRS"
+            },
+            {
+              "id": "p6",
+              "label": "INPUT 7",
+              "side": "left",
+              "dir": "in",
+              "signal": "audio",
+              "conn": "TRS"
+            },
+            {
+              "id": "p7",
+              "label": "INPUT 8",
+              "side": "left",
+              "dir": "in",
+              "signal": "audio",
+              "conn": "TRS"
+            }
+          ]
+        },
+        {
+          "id": "c3",
+          "name": "MY8-AD96",
+          "kind": "in",
+          "ports": [
+            {
+              "id": "p0",
+              "label": "INPUT",
+              "side": "left",
+              "dir": "in",
+              "signal": "audio",
+              "conn": "DB25"
+            }
+          ]
+        },
+        {
+          "id": "c4",
+          "name": "MY4-DA",
+          "kind": "out",
+          "ports": [
+            {
+              "id": "p0",
+              "label": "OUTPUT 1",
+              "side": "right",
+              "dir": "out",
+              "signal": "audio",
+              "conn": "XLR"
+            },
+            {
+              "id": "p1",
+              "label": "OUTPUT 2",
+              "side": "right",
+              "dir": "out",
+              "signal": "audio",
+              "conn": "XLR"
+            },
+            {
+              "id": "p2",
+              "label": "OUTPUT 3",
+              "side": "right",
+              "dir": "out",
+              "signal": "audio",
+              "conn": "XLR"
+            },
+            {
+              "id": "p3",
+              "label": "OUTPUT 4",
+              "side": "right",
+              "dir": "out",
+              "signal": "audio",
+              "conn": "XLR"
+            }
+          ]
+        },
+        {
+          "id": "c5",
+          "name": "MY8-DA96",
+          "kind": "out",
+          "ports": [
+            {
+              "id": "p0",
+              "label": "OUTPUT",
+              "side": "right",
+              "dir": "out",
+              "signal": "audio",
+              "conn": "DB25"
+            }
+          ]
+        },
+        {
+          "id": "c6",
+          "name": "MY8-ADDA96",
+          "kind": "in",
+          "ports": [
+            {
+              "id": "p0",
+              "label": "INPUT 1",
+              "side": "left",
+              "dir": "in",
+              "signal": "audio",
+              "conn": "ANALOG"
+            },
+            {
+              "id": "p1",
+              "label": "INPUT 2",
+              "side": "left",
+              "dir": "in",
+              "signal": "audio",
+              "conn": "ANALOG"
+            },
+            {
+              "id": "p2",
+              "label": "OUTPUT 1",
+              "side": "right",
+              "dir": "out",
+              "signal": "audio",
+              "conn": "ANALOG"
+            },
+            {
+              "id": "p3",
+              "label": "OUTPUT 2",
+              "side": "right",
+              "dir": "out",
+              "signal": "audio",
+              "conn": "ANALOG"
+            }
+          ]
+        },
+        {
+          "id": "c7",
+          "name": "MY8-AE",
+          "kind": "in",
+          "ports": [
+            {
+              "id": "p0",
+              "label": "AES/EBU",
+              "side": "left",
+              "dir": "bi",
+              "signal": "audio",
+              "conn": "DB25"
+            }
+          ]
+        },
+        {
+          "id": "c8",
+          "name": "MY8-AEB",
+          "kind": "in",
+          "ports": [
+            {
+              "id": "p0",
+              "label": "AES IN 1",
+              "side": "left",
+              "dir": "in",
+              "signal": "audio",
+              "conn": "BNC"
+            },
+            {
+              "id": "p1",
+              "label": "AES IN 2",
+              "side": "left",
+              "dir": "in",
+              "signal": "audio",
+              "conn": "BNC"
+            },
+            {
+              "id": "p2",
+              "label": "AES IN 3",
+              "side": "left",
+              "dir": "in",
+              "signal": "audio",
+              "conn": "BNC"
+            },
+            {
+              "id": "p3",
+              "label": "AES IN 4",
+              "side": "left",
+              "dir": "in",
+              "signal": "audio",
+              "conn": "BNC"
+            },
+            {
+              "id": "p4",
+              "label": "AES OUT 1",
+              "side": "right",
+              "dir": "out",
+              "signal": "audio",
+              "conn": "BNC"
+            },
+            {
+              "id": "p5",
+              "label": "AES OUT 2",
+              "side": "right",
+              "dir": "out",
+              "signal": "audio",
+              "conn": "BNC"
+            },
+            {
+              "id": "p6",
+              "label": "AES OUT 3",
+              "side": "right",
+              "dir": "out",
+              "signal": "audio",
+              "conn": "BNC"
+            },
+            {
+              "id": "p7",
+              "label": "AES OUT 4",
+              "side": "right",
+              "dir": "out",
+              "signal": "audio",
+              "conn": "BNC"
+            },
+            {
+              "id": "p8",
+              "label": "VIDEO REF",
+              "side": "left",
+              "dir": "in",
+              "signal": "video",
+              "conn": "BNC"
+            }
+          ]
+        },
+        {
+          "id": "c9",
+          "name": "MY8-AE96",
+          "kind": "in",
+          "ports": [
+            {
+              "id": "p0",
+              "label": "AES/EBU",
+              "side": "left",
+              "dir": "bi",
+              "signal": "audio",
+              "conn": "DB25"
+            }
+          ]
+        },
+        {
+          "id": "c10",
+          "name": "MY8-AE96S",
+          "kind": "in",
+          "ports": [
+            {
+              "id": "p0",
+              "label": "AES/EBU",
+              "side": "left",
+              "dir": "bi",
+              "signal": "audio",
+              "conn": "DB25"
+            }
+          ]
+        },
+        {
+          "id": "c11",
+          "name": "MY16-AE",
+          "kind": "in",
+          "ports": [
+            {
+              "id": "p0",
+              "label": "AES/EBU 1",
+              "side": "left",
+              "dir": "bi",
+              "signal": "audio",
+              "conn": "DB25"
+            },
+            {
+              "id": "p1",
+              "label": "AES/EBU 2",
+              "side": "left",
+              "dir": "bi",
+              "signal": "audio",
+              "conn": "DB25"
+            }
+          ]
+        },
+        {
+          "id": "c12",
+          "name": "MY16-AT",
+          "kind": "in",
+          "ports": [
+            {
+              "id": "p0",
+              "label": "ADAT IN 1",
+              "side": "left",
+              "dir": "in",
+              "signal": "audio",
+              "conn": "TOSLINK"
+            },
+            {
+              "id": "p1",
+              "label": "ADAT IN 2",
+              "side": "left",
+              "dir": "in",
+              "signal": "audio",
+              "conn": "TOSLINK"
+            },
+            {
+              "id": "p2",
+              "label": "ADAT OUT 1",
+              "side": "right",
+              "dir": "out",
+              "signal": "audio",
+              "conn": "TOSLINK"
+            },
+            {
+              "id": "p3",
+              "label": "ADAT OUT 2",
+              "side": "right",
+              "dir": "out",
+              "signal": "audio",
+              "conn": "TOSLINK"
+            }
+          ]
+        },
+        {
+          "id": "c13",
+          "name": "MY8-TD",
+          "kind": "in",
+          "ports": [
+            {
+              "id": "p0",
+              "label": "TDIF",
+              "side": "left",
+              "dir": "bi",
+              "signal": "audio",
+              "conn": "DB25"
+            },
+            {
+              "id": "p1",
+              "label": "WORD CLK OUT",
+              "side": "right",
+              "dir": "out",
+              "signal": "audio",
+              "conn": "BNC"
+            }
+          ]
+        },
+        {
+          "id": "c14",
+          "name": "MY16-TD",
+          "kind": "in",
+          "ports": [
+            {
+              "id": "p0",
+              "label": "TDIF 1",
+              "side": "left",
+              "dir": "bi",
+              "signal": "audio",
+              "conn": "DB25"
+            },
+            {
+              "id": "p1",
+              "label": "TDIF 2",
+              "side": "left",
+              "dir": "bi",
+              "signal": "audio",
+              "conn": "DB25"
+            }
+          ]
+        },
+        {
+          "id": "c15",
+          "name": "MY16-CII",
+          "kind": "in",
+          "ports": [
+            {
+              "id": "p0",
+              "label": "COBRANET PRI",
+              "side": "left",
+              "dir": "bi",
+              "signal": "network",
+              "conn": "RJ45"
+            },
+            {
+              "id": "p1",
+              "label": "COBRANET SEC",
+              "side": "right",
+              "dir": "bi",
+              "signal": "network",
+              "conn": "RJ45"
+            }
+          ]
+        },
+        {
+          "id": "c16",
+          "name": "MY16-ES64",
+          "kind": "in",
+          "ports": [
+            {
+              "id": "p0",
+              "label": "ES IN",
+              "side": "left",
+              "dir": "bi",
+              "signal": "network",
+              "conn": "ETHERCON"
+            },
+            {
+              "id": "p1",
+              "label": "ES OUT",
+              "side": "right",
+              "dir": "bi",
+              "signal": "network",
+              "conn": "ETHERCON"
+            },
+            {
+              "id": "p2",
+              "label": "HA REMOTE",
+              "side": "right",
+              "dir": "bi",
+              "signal": "control",
+              "conn": "D-SUB 9"
+            },
+            {
+              "id": "p3",
+              "label": "EX IN",
+              "side": "left",
+              "dir": "in",
+              "signal": "audio",
+              "conn": "RJ45 AUDIO"
+            },
+            {
+              "id": "p4",
+              "label": "EX OUT",
+              "side": "right",
+              "dir": "out",
+              "signal": "audio",
+              "conn": "RJ45 AUDIO"
+            }
+          ]
+        },
+        {
+          "id": "c17",
+          "name": "MY16-EX",
+          "kind": "in",
+          "ports": [
+            {
+              "id": "p0",
+              "label": "MASTER IN",
+              "side": "left",
+              "dir": "in",
+              "signal": "audio",
+              "conn": "RJ45 AUDIO"
+            },
+            {
+              "id": "p1",
+              "label": "MASTER OUT",
+              "side": "right",
+              "dir": "out",
+              "signal": "audio",
+              "conn": "RJ45 AUDIO"
+            },
+            {
+              "id": "p2",
+              "label": "NEXT IN",
+              "side": "left",
+              "dir": "in",
+              "signal": "audio",
+              "conn": "RJ45 AUDIO"
+            },
+            {
+              "id": "p3",
+              "label": "NEXT OUT",
+              "side": "right",
+              "dir": "out",
+              "signal": "audio",
+              "conn": "RJ45 AUDIO"
+            }
+          ]
+        },
+        {
+          "id": "c18",
+          "name": "MY16-MD64",
+          "kind": "in",
+          "ports": [
+            {
+              "id": "p0",
+              "label": "MADI IN",
+              "side": "left",
+              "dir": "in",
+              "signal": "audio",
+              "conn": "MADI"
+            },
+            {
+              "id": "p1",
+              "label": "MADI OUT",
+              "side": "right",
+              "dir": "out",
+              "signal": "audio",
+              "conn": "MADI"
+            },
+            {
+              "id": "p2",
+              "label": "OPTICAL IN",
+              "side": "left",
+              "dir": "in",
+              "signal": "fiber",
+              "conn": "SC"
+            },
+            {
+              "id": "p3",
+              "label": "OPTICAL OUT",
+              "side": "right",
+              "dir": "out",
+              "signal": "fiber",
+              "conn": "SC"
+            },
+            {
+              "id": "p4",
+              "label": "EX IN",
+              "side": "left",
+              "dir": "in",
+              "signal": "audio",
+              "conn": "RJ45 AUDIO"
+            },
+            {
+              "id": "p5",
+              "label": "EX OUT",
+              "side": "right",
+              "dir": "out",
+              "signal": "audio",
+              "conn": "RJ45 AUDIO"
+            }
+          ]
+        },
+        {
+          "id": "c19",
+          "name": "MY8-SDI-D",
+          "kind": "in",
+          "ports": [
+            {
+              "id": "p0",
+              "label": "SDI IN",
+              "side": "left",
+              "dir": "in",
+              "signal": "video",
+              "conn": "HD SDI"
+            },
+            {
+              "id": "p1",
+              "label": "SDI THRU",
+              "side": "right",
+              "dir": "out",
+              "signal": "video",
+              "conn": "HD SDI"
+            }
+          ]
+        },
+        {
+          "id": "c20",
+          "name": "MY8-SDI-ED",
+          "kind": "in",
+          "ports": [
+            {
+              "id": "p0",
+              "label": "SDI IN",
+              "side": "left",
+              "dir": "in",
+              "signal": "video",
+              "conn": "HD SDI"
+            },
+            {
+              "id": "p1",
+              "label": "SDI THRU",
+              "side": "right",
+              "dir": "out",
+              "signal": "video",
+              "conn": "HD SDI"
+            },
+            {
+              "id": "p2",
+              "label": "SDI OUT 1",
+              "side": "right",
+              "dir": "out",
+              "signal": "video",
+              "conn": "HD SDI"
+            },
+            {
+              "id": "p3",
+              "label": "SDI OUT 2",
+              "side": "right",
+              "dir": "out",
+              "signal": "video",
+              "conn": "HD SDI"
+            }
+          ]
+        },
+        {
+          "id": "c21",
+          "name": "MY4-AEC",
+          "kind": "in",
+          "ports": [
+            {
+              "id": "p0",
+              "label": "AES IN 1",
+              "side": "left",
+              "dir": "in",
+              "signal": "audio",
+              "conn": "TERMINAL"
+            },
+            {
+              "id": "p1",
+              "label": "AES IN 2",
+              "side": "left",
+              "dir": "in",
+              "signal": "audio",
+              "conn": "TERMINAL"
+            },
+            {
+              "id": "p2",
+              "label": "AES OUT 1",
+              "side": "right",
+              "dir": "out",
+              "signal": "audio",
+              "conn": "TERMINAL"
+            },
+            {
+              "id": "p3",
+              "label": "AES OUT 2",
+              "side": "right",
+              "dir": "out",
+              "signal": "audio",
+              "conn": "TERMINAL"
+            }
+          ]
+        },
+        {
+          "id": "c22",
+          "name": "MY8-LAKE",
+          "kind": "in",
+          "ports": [
+            {
+              "id": "p0",
+              "label": "AES/EBU",
+              "side": "left",
+              "dir": "bi",
+              "signal": "audio",
+              "conn": "DB25"
+            },
+            {
+              "id": "p1",
+              "label": "CONTROL",
+              "side": "right",
+              "dir": "bi",
+              "signal": "network",
+              "conn": "RJ45"
+            }
+          ]
+        },
+        {
+          "id": "c23",
+          "name": "DANTE-MY16-AUD",
+          "kind": "in",
+          "ports": [
+            {
+              "id": "p0",
+              "label": "DANTE PRI",
+              "side": "left",
+              "dir": "bi",
+              "signal": "network",
+              "conn": "RJ45"
+            },
+            {
+              "id": "p1",
+              "label": "DANTE SEC",
+              "side": "right",
+              "dir": "bi",
+              "signal": "network",
+              "conn": "RJ45"
+            },
+            {
+              "id": "p2",
+              "label": "SERIAL",
+              "side": "right",
+              "dir": "bi",
+              "signal": "control",
+              "conn": "D-SUB 9"
+            }
+          ]
+        },
+        {
+          "id": "c24",
+          "name": "DANTE-MY16-AUD2",
+          "kind": "in",
+          "ports": [
+            {
+              "id": "p0",
+              "label": "DANTE PRI",
+              "side": "left",
+              "dir": "bi",
+              "signal": "network",
+              "conn": "RJ45"
+            },
+            {
+              "id": "p1",
+              "label": "DANTE SEC",
+              "side": "right",
+              "dir": "bi",
+              "signal": "network",
+              "conn": "RJ45"
+            },
+            {
+              "id": "p2",
+              "label": "SERIAL",
+              "side": "right",
+              "dir": "bi",
+              "signal": "control",
+              "conn": "D-SUB 9"
+            }
+          ]
+        },
+        {
+          "id": "c25",
+          "name": "DUGAN-MY16",
+          "kind": "in",
+          "ports": [
+            {
+              "id": "p0",
+              "label": "LINK IN",
+              "side": "left",
+              "dir": "in",
+              "signal": "audio",
+              "conn": "TOSLINK"
+            },
+            {
+              "id": "p1",
+              "label": "LINK OUT",
+              "side": "right",
+              "dir": "out",
+              "signal": "audio",
+              "conn": "TOSLINK"
+            },
+            {
+              "id": "p2",
+              "label": "NETWORK",
+              "side": "right",
+              "dir": "bi",
+              "signal": "network",
+              "conn": "RJ45"
+            }
+          ]
+        },
+        {
+          "id": "c26",
+          "name": "AVY16-ES",
+          "kind": "in",
+          "ports": [
+            {
+              "id": "p0",
+              "label": "ES IN",
+              "side": "left",
+              "dir": "bi",
+              "signal": "network",
+              "conn": "ETHERCON"
+            },
+            {
+              "id": "p1",
+              "label": "ES OUT",
+              "side": "right",
+              "dir": "bi",
+              "signal": "network",
+              "conn": "ETHERCON"
+            },
+            {
+              "id": "p2",
+              "label": "RS-232",
+              "side": "right",
+              "dir": "bi",
+              "signal": "control",
+              "conn": "RS-232"
+            }
+          ]
+        },
+        {
+          "id": "c27",
+          "name": "AVY16-ES100",
+          "kind": "in",
+          "ports": [
+            {
+              "id": "p0",
+              "label": "ES IN",
+              "side": "left",
+              "dir": "bi",
+              "signal": "network",
+              "conn": "ETHERCON"
+            },
+            {
+              "id": "p1",
+              "label": "ES OUT",
+              "side": "right",
+              "dir": "bi",
+              "signal": "network",
+              "conn": "ETHERCON"
+            },
+            {
+              "id": "p2",
+              "label": "CONTROL",
+              "side": "right",
+              "dir": "bi",
+              "signal": "network",
+              "conn": "RJ45"
+            },
+            {
+              "id": "p3",
+              "label": "RS-232",
+              "side": "right",
+              "dir": "bi",
+              "signal": "control",
+              "conn": "RS-232"
+            }
+          ]
+        },
+        {
+          "id": "c28",
+          "name": "AVIOM16/O-Y1",
+          "kind": "out",
+          "ports": [
+            {
+              "id": "p0",
+              "label": "A-NET OUT",
+              "side": "right",
+              "dir": "out",
+              "signal": "audio",
+              "conn": "ETHERCON"
+            }
+          ]
+        },
+        {
+          "id": "c29",
+          "name": "AVIOM6416Y2",
+          "kind": "in",
+          "ports": [
+            {
+              "id": "p0",
+              "label": "A-NET 1",
+              "side": "left",
+              "dir": "bi",
+              "signal": "audio",
+              "conn": "ETHERCON"
+            },
+            {
+              "id": "p1",
+              "label": "A-NET 2",
+              "side": "left",
+              "dir": "bi",
+              "signal": "audio",
+              "conn": "ETHERCON"
+            },
+            {
+              "id": "p2",
+              "label": "SERIAL",
+              "side": "right",
+              "dir": "bi",
+              "signal": "control",
+              "conn": "D-SUB 9"
+            }
+          ]
+        },
+        {
+          "id": "c30",
+          "name": "YG2",
+          "kind": "in",
+          "ports": [
+            {
+              "id": "p0",
+              "label": "LINK 1",
+              "side": "left",
+              "dir": "bi",
+              "signal": "fiber",
+              "conn": "LC"
+            },
+            {
+              "id": "p1",
+              "label": "LINK 2",
+              "side": "left",
+              "dir": "bi",
+              "signal": "fiber",
+              "conn": "LC"
+            },
+            {
+              "id": "p2",
+              "label": "SUB",
+              "side": "right",
+              "dir": "bi",
+              "signal": "audio",
+              "conn": "RJ45 AUDIO"
+            },
+            {
+              "id": "p3",
+              "label": "LAN",
+              "side": "right",
+              "dir": "bi",
+              "signal": "network",
+              "conn": "RJ45"
+            },
+            {
+              "id": "p4",
+              "label": "REMOTE",
+              "side": "right",
+              "dir": "bi",
+              "signal": "control",
+              "conn": "D-SUB 9"
+            }
+          ]
+        },
+        {
+          "id": "c31",
+          "name": "YS2",
+          "kind": "in",
+          "ports": [
+            {
+              "id": "p0",
+              "label": "MAIN",
+              "side": "left",
+              "dir": "bi",
+              "signal": "audio",
+              "conn": "RJ45 AUDIO"
+            },
+            {
+              "id": "p1",
+              "label": "SUB",
+              "side": "right",
+              "dir": "bi",
+              "signal": "audio",
+              "conn": "RJ45 AUDIO"
+            },
+            {
+              "id": "p2",
+              "label": "RS-232",
+              "side": "right",
+              "dir": "bi",
+              "signal": "control",
+              "conn": "RS-232"
+            }
+          ]
+        },
+        {
+          "id": "c32",
+          "name": "RN.141.MY",
+          "kind": "in",
+          "ports": [
+            {
+              "id": "p0",
+              "label": "ROCKNET IN",
+              "side": "left",
+              "dir": "bi",
+              "signal": "network",
+              "conn": "ETHERCON"
+            },
+            {
+              "id": "p1",
+              "label": "ROCKNET OUT",
+              "side": "right",
+              "dir": "bi",
+              "signal": "network",
+              "conn": "ETHERCON"
+            },
+            {
+              "id": "p2",
+              "label": "HA REMOTE",
+              "side": "right",
+              "dir": "bi",
+              "signal": "control",
+              "conn": "D-SUB 9"
+            }
+          ]
         }
       ]
     }
