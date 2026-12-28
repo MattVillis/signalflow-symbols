@@ -1,7 +1,7 @@
 {
   "version": 1,
   "kind": "signalflow-library",
-  "updated": "2026-12-28T14:24:02.947Z",
+  "updated": "2026-12-28T14:24:21.485Z",
   "library": [
     {
       "id": "symmu6koddrg",
@@ -12884,6 +12884,159 @@
             "r",
             24.6,
             37
+          ]
+        }
+      }
+    },
+    {
+      "id": "symmxg9lci91o",
+      "rev": 6,
+      "name": "LIGHTWARE HDMI20-OPTC-RX220-PRO",
+      "category": "Extenders",
+      "width": 170,
+      "ports": [
+        {
+          "id": "p0",
+          "label": "OPTICALCON IN",
+          "side": "left",
+          "dir": "in",
+          "signal": "fiber",
+          "conn": "OPTICALCON DUO"
+        },
+        {
+          "id": "p2",
+          "label": "AC IN",
+          "side": "left",
+          "dir": "in",
+          "signal": "power",
+          "conn": "IEC C14"
+        },
+        {
+          "id": "qmxg9owjm1q",
+          "label": "HDMI OUT 1A",
+          "side": "right",
+          "dir": "out",
+          "signal": "video",
+          "conn": "HDMI"
+        },
+        {
+          "id": "qmxg9pbri1r",
+          "label": "HDMI OUT 1B",
+          "side": "right",
+          "dir": "out",
+          "signal": "video",
+          "conn": "HDMI"
+        },
+        {
+          "id": "qmxg9pki61s",
+          "label": "HDMI OUT 2",
+          "side": "right",
+          "dir": "out",
+          "signal": "video",
+          "conn": "HDMI"
+        },
+        {
+          "id": "qmxg9q9ze1t",
+          "label": "RJ-45 1",
+          "side": "right",
+          "dir": "bi",
+          "signal": "network",
+          "conn": "ETHERCON"
+        },
+        {
+          "id": "qmxg9ql0w1u",
+          "label": "RJ-45 2",
+          "side": "right",
+          "dir": "bi",
+          "signal": "network",
+          "conn": "ETHERCON"
+        },
+        {
+          "id": "p1",
+          "label": "FIBER LC",
+          "side": "right",
+          "dir": "bi",
+          "signal": "fiber",
+          "conn": "LC"
+        },
+        {
+          "id": "qmxg9s3c71v",
+          "label": "RS-232",
+          "side": "right",
+          "dir": "bi",
+          "signal": "control",
+          "conn": "RS-232"
+        },
+        {
+          "id": "p3",
+          "label": "USB CONTROL",
+          "side": "right",
+          "dir": "bi",
+          "signal": "control",
+          "conn": "USB-B"
+        }
+      ],
+      "phys": {
+        "mount": "rack",
+        "ru": 1,
+        "width": "half",
+        "mm": {
+          "w": null,
+          "h": 42.9,
+          "d": 222.3
+        },
+        "kg": 1.5,
+        "watts": 10,
+        "at": {
+          "p0": [
+            "r",
+            26.6,
+            49
+          ],
+          "p2": [
+            "r",
+            10.4,
+            34
+          ],
+          "qmxg9owjm1q": [
+            "r",
+            66,
+            70
+          ],
+          "qmxg9pbri1r": [
+            "r",
+            79,
+            70
+          ],
+          "qmxg9pki61s": [
+            "r",
+            92,
+            70
+          ],
+          "qmxg9q9ze1t": [
+            "r",
+            42.5,
+            48
+          ],
+          "qmxg9ql0w1u": [
+            "r",
+            54.4,
+            48
+          ],
+          "p1": [
+            "r",
+            34,
+            27
+          ],
+          "qmxg9s3c71v": [
+            "r",
+            85.6,
+            25
+          ],
+          "p3": [
+            "f",
+            52,
+            72
           ]
         }
       }
