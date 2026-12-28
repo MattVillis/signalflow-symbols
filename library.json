@@ -1,7 +1,7 @@
 {
   "version": 1,
   "kind": "signalflow-library",
-  "updated": "2026-12-28T14:20:49.622Z",
+  "updated": "2026-12-28T14:21:29.640Z",
   "library": [
     {
       "id": "symmu6koddrg",
@@ -10549,6 +10549,483 @@
             "r",
             31,
             46
+          ]
+        }
+      }
+    },
+    {
+      "id": "symmwm3oxz11k",
+      "rev": 1,
+      "name": "RADIAL SW8 MK2",
+      "category": "Audio",
+      "width": 187,
+      "ports": [
+        {
+          "id": "p0",
+          "label": "XLR OUT 1",
+          "side": "right",
+          "dir": "out",
+          "signal": "audio",
+          "conn": "XLR"
+        },
+        {
+          "id": "p1",
+          "label": "XLR OUT 2",
+          "side": "right",
+          "dir": "out",
+          "signal": "audio",
+          "conn": "XLR"
+        },
+        {
+          "id": "p2",
+          "label": "XLR OUT 3",
+          "side": "right",
+          "dir": "out",
+          "signal": "audio",
+          "conn": "XLR"
+        },
+        {
+          "id": "p3",
+          "label": "XLR OUT 4",
+          "side": "right",
+          "dir": "out",
+          "signal": "audio",
+          "conn": "XLR"
+        },
+        {
+          "id": "p4",
+          "label": "XLR OUT 5",
+          "side": "right",
+          "dir": "out",
+          "signal": "audio",
+          "conn": "XLR"
+        },
+        {
+          "id": "p5",
+          "label": "XLR OUT 6",
+          "side": "right",
+          "dir": "out",
+          "signal": "audio",
+          "conn": "XLR"
+        },
+        {
+          "id": "p6",
+          "label": "XLR OUT 7",
+          "side": "right",
+          "dir": "out",
+          "signal": "audio",
+          "conn": "XLR"
+        },
+        {
+          "id": "p7",
+          "label": "XLR OUT 8",
+          "side": "right",
+          "dir": "out",
+          "signal": "audio",
+          "conn": "XLR"
+        },
+        {
+          "id": "p8",
+          "label": "TRS IN A 1",
+          "side": "left",
+          "dir": "in",
+          "signal": "audio",
+          "conn": "TRS"
+        },
+        {
+          "id": "p9",
+          "label": "TRS IN A 2",
+          "side": "left",
+          "dir": "in",
+          "signal": "audio",
+          "conn": "TRS"
+        },
+        {
+          "id": "p10",
+          "label": "TRS IN A 3",
+          "side": "left",
+          "dir": "in",
+          "signal": "audio",
+          "conn": "TRS"
+        },
+        {
+          "id": "p11",
+          "label": "TRS IN A 4",
+          "side": "left",
+          "dir": "in",
+          "signal": "audio",
+          "conn": "TRS"
+        },
+        {
+          "id": "p12",
+          "label": "TRS IN A 5",
+          "side": "left",
+          "dir": "in",
+          "signal": "audio",
+          "conn": "TRS"
+        },
+        {
+          "id": "p13",
+          "label": "TRS IN A 6",
+          "side": "left",
+          "dir": "in",
+          "signal": "audio",
+          "conn": "TRS"
+        },
+        {
+          "id": "p14",
+          "label": "TRS IN A 7",
+          "side": "left",
+          "dir": "in",
+          "signal": "audio",
+          "conn": "TRS"
+        },
+        {
+          "id": "p15",
+          "label": "TRS IN A 8",
+          "side": "left",
+          "dir": "in",
+          "signal": "audio",
+          "conn": "TRS"
+        },
+        {
+          "id": "p16",
+          "label": "TRS IN B 1",
+          "side": "left",
+          "dir": "in",
+          "signal": "audio",
+          "conn": "TRS"
+        },
+        {
+          "id": "p17",
+          "label": "TRS IN B 2",
+          "side": "left",
+          "dir": "in",
+          "signal": "audio",
+          "conn": "TRS"
+        },
+        {
+          "id": "p18",
+          "label": "TRS IN B 3",
+          "side": "left",
+          "dir": "in",
+          "signal": "audio",
+          "conn": "TRS"
+        },
+        {
+          "id": "p19",
+          "label": "TRS IN B 4",
+          "side": "left",
+          "dir": "in",
+          "signal": "audio",
+          "conn": "TRS"
+        },
+        {
+          "id": "p20",
+          "label": "TRS IN B 5",
+          "side": "left",
+          "dir": "in",
+          "signal": "audio",
+          "conn": "TRS"
+        },
+        {
+          "id": "p21",
+          "label": "TRS IN B 6",
+          "side": "left",
+          "dir": "in",
+          "signal": "audio",
+          "conn": "TRS"
+        },
+        {
+          "id": "p22",
+          "label": "TRS IN B 7",
+          "side": "left",
+          "dir": "in",
+          "signal": "audio",
+          "conn": "TRS"
+        },
+        {
+          "id": "p23",
+          "label": "TRS IN B 8",
+          "side": "left",
+          "dir": "in",
+          "signal": "audio",
+          "conn": "TRS"
+        },
+        {
+          "id": "p24",
+          "label": "DB25 IN A",
+          "side": "left",
+          "dir": "in",
+          "signal": "audio",
+          "conn": "DB25"
+        },
+        {
+          "id": "p25",
+          "label": "DB25 IN B",
+          "side": "left",
+          "dir": "in",
+          "signal": "audio",
+          "conn": "DB25"
+        },
+        {
+          "id": "p26",
+          "label": "DB25 OUT",
+          "side": "right",
+          "dir": "out",
+          "signal": "audio",
+          "conn": "DB25"
+        },
+        {
+          "id": "p27",
+          "label": "GATE IN",
+          "side": "left",
+          "dir": "in",
+          "signal": "audio",
+          "conn": "TRS"
+        },
+        {
+          "id": "p28",
+          "label": "MON OUT",
+          "side": "right",
+          "dir": "out",
+          "signal": "audio",
+          "conn": "TRS"
+        },
+        {
+          "id": "p29",
+          "label": "JR2 XLR",
+          "side": "left",
+          "dir": "in",
+          "signal": "control",
+          "conn": "XLR"
+        },
+        {
+          "id": "p35",
+          "label": "JR2 LINK IN",
+          "side": "left",
+          "dir": "in",
+          "signal": "control",
+          "conn": "TRS"
+        },
+        {
+          "id": "p36",
+          "label": "LINK OUT",
+          "side": "right",
+          "dir": "out",
+          "signal": "control",
+          "conn": "TRS"
+        },
+        {
+          "id": "p32",
+          "label": "ALARM",
+          "side": "right",
+          "dir": "out",
+          "signal": "control",
+          "conn": "TRS"
+        },
+        {
+          "id": "p33",
+          "label": "CONTACT",
+          "side": "left",
+          "dir": "in",
+          "signal": "control",
+          "conn": "TRS"
+        },
+        {
+          "id": "p34",
+          "label": "POWER",
+          "side": "left",
+          "dir": "in",
+          "signal": "power",
+          "conn": ""
+        }
+      ],
+      "phys": {
+        "mount": "rack",
+        "ru": 1,
+        "width": "full",
+        "mm": {
+          "w": 444.5,
+          "h": 44.5,
+          "d": 152.4
+        },
+        "kg": 4.2,
+        "at": {
+          "p0": [
+            "f",
+            32.6,
+            49
+          ],
+          "p1": [
+            "f",
+            41,
+            49
+          ],
+          "p2": [
+            "f",
+            49.3,
+            49
+          ],
+          "p3": [
+            "f",
+            57.7,
+            49
+          ],
+          "p4": [
+            "f",
+            66.1,
+            49
+          ],
+          "p5": [
+            "f",
+            74.5,
+            49
+          ],
+          "p6": [
+            "f",
+            82.8,
+            49
+          ],
+          "p7": [
+            "f",
+            91.2,
+            49
+          ],
+          "p8": [
+            "r",
+            31.2,
+            64
+          ],
+          "p9": [
+            "r",
+            27.4,
+            64
+          ],
+          "p10": [
+            "r",
+            23.6,
+            64
+          ],
+          "p11": [
+            "r",
+            19.8,
+            64
+          ],
+          "p12": [
+            "r",
+            16,
+            64
+          ],
+          "p13": [
+            "r",
+            12.2,
+            64
+          ],
+          "p14": [
+            "r",
+            8.4,
+            64
+          ],
+          "p15": [
+            "r",
+            4.6,
+            64
+          ],
+          "p16": [
+            "r",
+            31.2,
+            27
+          ],
+          "p17": [
+            "r",
+            27.4,
+            27
+          ],
+          "p18": [
+            "r",
+            23.6,
+            27
+          ],
+          "p19": [
+            "r",
+            19.8,
+            27
+          ],
+          "p20": [
+            "r",
+            16,
+            27
+          ],
+          "p21": [
+            "r",
+            12.2,
+            27
+          ],
+          "p22": [
+            "r",
+            8.4,
+            27
+          ],
+          "p23": [
+            "r",
+            4.6,
+            27
+          ],
+          "p24": [
+            "r",
+            65.5,
+            30
+          ],
+          "p25": [
+            "r",
+            53,
+            30
+          ],
+          "p26": [
+            "r",
+            40.4,
+            30
+          ],
+          "p27": [
+            "r",
+            75.1,
+            24
+          ],
+          "p28": [
+            "r",
+            75.1,
+            64
+          ],
+          "p29": [
+            "r",
+            82.3,
+            47
+          ],
+          "p35": [
+            "r",
+            88.3,
+            24
+          ],
+          "p36": [
+            "r",
+            88.3,
+            64
+          ],
+          "p32": [
+            "r",
+            91.9,
+            64
+          ],
+          "p33": [
+            "r",
+            91.9,
+            24
+          ],
+          "p34": [
+            "r",
+            95.9,
+            64
           ]
         }
       }
