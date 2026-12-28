@@ -1,7 +1,7 @@
 {
   "version": 1,
   "kind": "signalflow-library",
-  "updated": "2026-12-28T14:16:06.675Z",
+  "updated": "2026-12-28T14:16:30.149Z",
   "library": [
     {
       "id": "symmu6koddrg",
@@ -8137,6 +8137,64 @@
             52
           ]
         }
+      }
+    },
+    {
+      "id": "symmwkld9ga2k",
+      "rev": 1,
+      "name": "THE SSSNAKE CAT SNAKE 5FC",
+      "category": "Lighting",
+      "width": 170,
+      "ports": [
+        {
+          "id": "p0",
+          "label": "RED",
+          "side": "left",
+          "dir": "in",
+          "signal": "control",
+          "conn": "DMX 5PIN"
+        },
+        {
+          "id": "p1",
+          "label": "GREEN",
+          "side": "left",
+          "dir": "in",
+          "signal": "control",
+          "conn": "DMX 5PIN"
+        },
+        {
+          "id": "p2",
+          "label": "BLUE",
+          "side": "left",
+          "dir": "in",
+          "signal": "control",
+          "conn": "DMX 5PIN"
+        },
+        {
+          "id": "p3",
+          "label": "YELLOW",
+          "side": "left",
+          "dir": "in",
+          "signal": "control",
+          "conn": "DMX 5PIN"
+        },
+        {
+          "id": "p4",
+          "label": "PORT 5",
+          "side": "right",
+          "dir": "out",
+          "signal": "control",
+          "conn": "DMX RJ45"
+        }
+      ],
+      "phys": {
+        "mount": "none",
+        "mm": {
+          "w": 48,
+          "h": 40,
+          "d": 110
+        },
+        "kg": 0.4
       }
     }
   ],
