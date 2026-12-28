@@ -1,7 +1,7 @@
 {
   "version": 1,
   "kind": "signalflow-library",
-  "updated": "2026-12-28T14:25:14.364Z",
+  "updated": "2026-12-28T14:25:37.431Z",
   "library": [
     {
       "id": "symmu6koddrg",
@@ -13147,6 +13147,92 @@
           "d": 20
         },
         "kg": 0.1
+      }
+    },
+    {
+      "id": "symmxrm0lxu44",
+      "rev": 1,
+      "name": "HOKUYO UST-10LX",
+      "category": "Control",
+      "width": 130,
+      "ports": [
+        {
+          "id": "p0",
+          "label": "12-24VDC",
+          "side": "left",
+          "dir": "in",
+          "signal": "power",
+          "conn": ""
+        },
+        {
+          "id": "p1",
+          "label": "COM IN+",
+          "side": "left",
+          "dir": "in",
+          "signal": "control",
+          "conn": ""
+        },
+        {
+          "id": "p2",
+          "label": "IP RESET",
+          "side": "left",
+          "dir": "in",
+          "signal": "control",
+          "conn": ""
+        },
+        {
+          "id": "p3",
+          "label": "SYNC OUT",
+          "side": "right",
+          "dir": "out",
+          "signal": "control",
+          "conn": ""
+        },
+        {
+          "id": "p4",
+          "label": "COM OUT-",
+          "side": "right",
+          "dir": "out",
+          "signal": "control",
+          "conn": ""
+        },
+        {
+          "id": "p5",
+          "label": "ETHERNET",
+          "side": "right",
+          "dir": "bi",
+          "signal": "network",
+          "conn": ""
+        }
+      ],
+      "phys": {
+        "mount": "none",
+        "mm": {
+          "w": 50,
+          "h": 70,
+          "d": 50
+        },
+        "kg": 0.1,
+        "at": {
+          "p0": [
+            "r"
+          ],
+          "p1": [
+            "r"
+          ],
+          "p2": [
+            "r"
+          ],
+          "p3": [
+            "r"
+          ],
+          "p4": [
+            "r"
+          ],
+          "p5": [
+            "r"
+          ]
+        }
       }
     }
   ],
