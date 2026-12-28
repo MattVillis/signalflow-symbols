@@ -1,7 +1,7 @@
 {
   "version": 1,
   "kind": "signalflow-library",
-  "updated": "2026-12-28T14:18:13.972Z",
+  "updated": "2026-12-28T14:18:38.981Z",
   "library": [
     {
       "id": "symmu6koddrg",
@@ -9494,6 +9494,615 @@
             "r",
             12,
             82
+          ]
+        }
+      }
+    },
+    {
+      "id": "ng-m4300-24x24f",
+      "rev": 1,
+      "name": "NETGEAR M4300-24X24F",
+      "category": "Network",
+      "width": 210,
+      "ports": [
+        {
+          "id": "p0",
+          "label": "10GBASE-T 1",
+          "side": "left",
+          "dir": "bi",
+          "signal": "network",
+          "conn": "RJ45 10G"
+        },
+        {
+          "id": "p1",
+          "label": "10GBASE-T 2",
+          "side": "left",
+          "dir": "bi",
+          "signal": "network",
+          "conn": "RJ45 10G"
+        },
+        {
+          "id": "p2",
+          "label": "10GBASE-T 3",
+          "side": "left",
+          "dir": "bi",
+          "signal": "network",
+          "conn": "RJ45 10G"
+        },
+        {
+          "id": "p3",
+          "label": "10GBASE-T 4",
+          "side": "left",
+          "dir": "bi",
+          "signal": "network",
+          "conn": "RJ45 10G"
+        },
+        {
+          "id": "p4",
+          "label": "10GBASE-T 5",
+          "side": "left",
+          "dir": "bi",
+          "signal": "network",
+          "conn": "RJ45 10G"
+        },
+        {
+          "id": "p5",
+          "label": "10GBASE-T 6",
+          "side": "left",
+          "dir": "bi",
+          "signal": "network",
+          "conn": "RJ45 10G"
+        },
+        {
+          "id": "p6",
+          "label": "10GBASE-T 7",
+          "side": "left",
+          "dir": "bi",
+          "signal": "network",
+          "conn": "RJ45 10G"
+        },
+        {
+          "id": "p7",
+          "label": "10GBASE-T 8",
+          "side": "left",
+          "dir": "bi",
+          "signal": "network",
+          "conn": "RJ45 10G"
+        },
+        {
+          "id": "p8",
+          "label": "10GBASE-T 9",
+          "side": "left",
+          "dir": "bi",
+          "signal": "network",
+          "conn": "RJ45 10G"
+        },
+        {
+          "id": "p9",
+          "label": "10GBASE-T 10",
+          "side": "left",
+          "dir": "bi",
+          "signal": "network",
+          "conn": "RJ45 10G"
+        },
+        {
+          "id": "p10",
+          "label": "10GBASE-T 11",
+          "side": "left",
+          "dir": "bi",
+          "signal": "network",
+          "conn": "RJ45 10G"
+        },
+        {
+          "id": "p11",
+          "label": "10GBASE-T 12",
+          "side": "left",
+          "dir": "bi",
+          "signal": "network",
+          "conn": "RJ45 10G"
+        },
+        {
+          "id": "p12",
+          "label": "10GBASE-T 13",
+          "side": "left",
+          "dir": "bi",
+          "signal": "network",
+          "conn": "RJ45 10G"
+        },
+        {
+          "id": "p13",
+          "label": "10GBASE-T 14",
+          "side": "left",
+          "dir": "bi",
+          "signal": "network",
+          "conn": "RJ45 10G"
+        },
+        {
+          "id": "p14",
+          "label": "10GBASE-T 15",
+          "side": "left",
+          "dir": "bi",
+          "signal": "network",
+          "conn": "RJ45 10G"
+        },
+        {
+          "id": "p15",
+          "label": "10GBASE-T 16",
+          "side": "left",
+          "dir": "bi",
+          "signal": "network",
+          "conn": "RJ45 10G"
+        },
+        {
+          "id": "p16",
+          "label": "10GBASE-T 17",
+          "side": "left",
+          "dir": "bi",
+          "signal": "network",
+          "conn": "RJ45 10G"
+        },
+        {
+          "id": "p17",
+          "label": "10GBASE-T 18",
+          "side": "left",
+          "dir": "bi",
+          "signal": "network",
+          "conn": "RJ45 10G"
+        },
+        {
+          "id": "p18",
+          "label": "10GBASE-T 19",
+          "side": "left",
+          "dir": "bi",
+          "signal": "network",
+          "conn": "RJ45 10G"
+        },
+        {
+          "id": "p19",
+          "label": "10GBASE-T 20",
+          "side": "left",
+          "dir": "bi",
+          "signal": "network",
+          "conn": "RJ45 10G"
+        },
+        {
+          "id": "p20",
+          "label": "10GBASE-T 21",
+          "side": "left",
+          "dir": "bi",
+          "signal": "network",
+          "conn": "RJ45 10G"
+        },
+        {
+          "id": "p21",
+          "label": "10GBASE-T 22",
+          "side": "left",
+          "dir": "bi",
+          "signal": "network",
+          "conn": "RJ45 10G"
+        },
+        {
+          "id": "p22",
+          "label": "10GBASE-T 23",
+          "side": "left",
+          "dir": "bi",
+          "signal": "network",
+          "conn": "RJ45 10G"
+        },
+        {
+          "id": "p23",
+          "label": "10GBASE-T 24",
+          "side": "left",
+          "dir": "bi",
+          "signal": "network",
+          "conn": "RJ45 10G"
+        },
+        {
+          "id": "p25",
+          "label": "SFP+ 1",
+          "side": "right",
+          "dir": "bi",
+          "signal": "network",
+          "conn": "SFP+"
+        },
+        {
+          "id": "p26",
+          "label": "SFP+ 2",
+          "side": "right",
+          "dir": "bi",
+          "signal": "network",
+          "conn": "SFP+"
+        },
+        {
+          "id": "p27",
+          "label": "SFP+ 3",
+          "side": "right",
+          "dir": "bi",
+          "signal": "network",
+          "conn": "SFP+"
+        },
+        {
+          "id": "p28",
+          "label": "SFP+ 4",
+          "side": "right",
+          "dir": "bi",
+          "signal": "network",
+          "conn": "SFP+"
+        },
+        {
+          "id": "p29",
+          "label": "SFP+ 5",
+          "side": "right",
+          "dir": "bi",
+          "signal": "network",
+          "conn": "SFP+"
+        },
+        {
+          "id": "p30",
+          "label": "SFP+ 6",
+          "side": "right",
+          "dir": "bi",
+          "signal": "network",
+          "conn": "SFP+"
+        },
+        {
+          "id": "p31",
+          "label": "SFP+ 7",
+          "side": "right",
+          "dir": "bi",
+          "signal": "network",
+          "conn": "SFP+"
+        },
+        {
+          "id": "p32",
+          "label": "SFP+ 8",
+          "side": "right",
+          "dir": "bi",
+          "signal": "network",
+          "conn": "SFP+"
+        },
+        {
+          "id": "p33",
+          "label": "SFP+ 9",
+          "side": "right",
+          "dir": "bi",
+          "signal": "network",
+          "conn": "SFP+"
+        },
+        {
+          "id": "p34",
+          "label": "SFP+ 10",
+          "side": "right",
+          "dir": "bi",
+          "signal": "network",
+          "conn": "SFP+"
+        },
+        {
+          "id": "p35",
+          "label": "SFP+ 11",
+          "side": "right",
+          "dir": "bi",
+          "signal": "network",
+          "conn": "SFP+"
+        },
+        {
+          "id": "p36",
+          "label": "SFP+ 12",
+          "side": "right",
+          "dir": "bi",
+          "signal": "network",
+          "conn": "SFP+"
+        },
+        {
+          "id": "p37",
+          "label": "SFP+ 13",
+          "side": "right",
+          "dir": "bi",
+          "signal": "network",
+          "conn": "SFP+"
+        },
+        {
+          "id": "p38",
+          "label": "SFP+ 14",
+          "side": "right",
+          "dir": "bi",
+          "signal": "network",
+          "conn": "SFP+"
+        },
+        {
+          "id": "p39",
+          "label": "SFP+ 15",
+          "side": "right",
+          "dir": "bi",
+          "signal": "network",
+          "conn": "SFP+"
+        },
+        {
+          "id": "p40",
+          "label": "SFP+ 16",
+          "side": "right",
+          "dir": "bi",
+          "signal": "network",
+          "conn": "SFP+"
+        },
+        {
+          "id": "p41",
+          "label": "SFP+ 17",
+          "side": "right",
+          "dir": "bi",
+          "signal": "network",
+          "conn": "SFP+"
+        },
+        {
+          "id": "p42",
+          "label": "SFP+ 18",
+          "side": "right",
+          "dir": "bi",
+          "signal": "network",
+          "conn": "SFP+"
+        },
+        {
+          "id": "p43",
+          "label": "SFP+ 19",
+          "side": "right",
+          "dir": "bi",
+          "signal": "network",
+          "conn": "SFP+"
+        },
+        {
+          "id": "p44",
+          "label": "SFP+ 20",
+          "side": "right",
+          "dir": "bi",
+          "signal": "network",
+          "conn": "SFP+"
+        },
+        {
+          "id": "p45",
+          "label": "SFP+ 21",
+          "side": "right",
+          "dir": "bi",
+          "signal": "network",
+          "conn": "SFP+"
+        },
+        {
+          "id": "p46",
+          "label": "SFP+ 22",
+          "side": "right",
+          "dir": "bi",
+          "signal": "network",
+          "conn": "SFP+"
+        },
+        {
+          "id": "p47",
+          "label": "SFP+ 23",
+          "side": "right",
+          "dir": "bi",
+          "signal": "network",
+          "conn": "SFP+"
+        },
+        {
+          "id": "p48",
+          "label": "SFP+ 24",
+          "side": "right",
+          "dir": "bi",
+          "signal": "network",
+          "conn": "SFP+"
+        },
+        {
+          "id": "p49",
+          "label": "OOB",
+          "side": "right",
+          "dir": "bi",
+          "signal": "network",
+          "conn": "RJ45"
+        },
+        {
+          "id": "p50",
+          "label": "CONSOLE",
+          "side": "right",
+          "dir": "bi",
+          "signal": "control",
+          "conn": "RS-232"
+        },
+        {
+          "id": "p51",
+          "label": "CONSOLE USB",
+          "side": "right",
+          "dir": "bi",
+          "signal": "control",
+          "conn": ""
+        },
+        {
+          "id": "p52",
+          "label": "USB",
+          "side": "right",
+          "dir": "bi",
+          "signal": "control",
+          "conn": "USB-A"
+        },
+        {
+          "id": "p24",
+          "label": "MAINS",
+          "side": "right",
+          "dir": "in",
+          "signal": "power",
+          "conn": "IEC C14"
+        }
+      ],
+      "phys": {
+        "mount": "rack",
+        "ru": 1,
+        "width": "full",
+        "mm": {
+          "w": 440,
+          "h": 44,
+          "d": 345
+        },
+        "kg": 6.1,
+        "watts": 161,
+        "btu": 610,
+        "at": {
+          "p0": [
+            "f"
+          ],
+          "p1": [
+            "f"
+          ],
+          "p2": [
+            "f"
+          ],
+          "p3": [
+            "f"
+          ],
+          "p4": [
+            "f"
+          ],
+          "p5": [
+            "f"
+          ],
+          "p6": [
+            "f"
+          ],
+          "p7": [
+            "f"
+          ],
+          "p8": [
+            "f"
+          ],
+          "p9": [
+            "f"
+          ],
+          "p10": [
+            "f"
+          ],
+          "p11": [
+            "f"
+          ],
+          "p12": [
+            "f"
+          ],
+          "p13": [
+            "f"
+          ],
+          "p14": [
+            "f"
+          ],
+          "p15": [
+            "f"
+          ],
+          "p16": [
+            "f"
+          ],
+          "p17": [
+            "f"
+          ],
+          "p18": [
+            "f"
+          ],
+          "p19": [
+            "f"
+          ],
+          "p20": [
+            "f"
+          ],
+          "p21": [
+            "f"
+          ],
+          "p22": [
+            "f"
+          ],
+          "p23": [
+            "f"
+          ],
+          "p25": [
+            "f"
+          ],
+          "p26": [
+            "f"
+          ],
+          "p27": [
+            "f"
+          ],
+          "p28": [
+            "f"
+          ],
+          "p29": [
+            "f"
+          ],
+          "p30": [
+            "f"
+          ],
+          "p31": [
+            "f"
+          ],
+          "p32": [
+            "f"
+          ],
+          "p33": [
+            "f"
+          ],
+          "p34": [
+            "f"
+          ],
+          "p35": [
+            "f"
+          ],
+          "p36": [
+            "f"
+          ],
+          "p37": [
+            "f"
+          ],
+          "p38": [
+            "f"
+          ],
+          "p39": [
+            "f"
+          ],
+          "p40": [
+            "f"
+          ],
+          "p41": [
+            "f"
+          ],
+          "p42": [
+            "f"
+          ],
+          "p43": [
+            "f"
+          ],
+          "p44": [
+            "f"
+          ],
+          "p45": [
+            "f"
+          ],
+          "p46": [
+            "f"
+          ],
+          "p47": [
+            "f"
+          ],
+          "p48": [
+            "f"
+          ],
+          "p49": [
+            "f"
+          ],
+          "p50": [
+            "f"
+          ],
+          "p51": [
+            "f"
+          ],
+          "p52": [
+            "f"
+          ],
+          "p24": [
+            "r",
+            15,
+            41
           ]
         }
       }
