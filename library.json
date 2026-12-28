@@ -1,7 +1,7 @@
 {
   "version": 1,
   "kind": "signalflow-library",
-  "updated": "2026-12-28T14:31:39.285Z",
+  "updated": "2026-12-28T14:32:07.046Z",
   "library": [
     {
       "id": "symmu6koddrg",
@@ -17585,6 +17585,71 @@
           ]
         }
       ]
+    },
+    {
+      "id": "bm-ofc-rx",
+      "rev": 1,
+      "name": "MINI CONVERTER OPTICAL FIBER 12G",
+      "category": "Extenders",
+      "width": 218,
+      "ports": [
+        {
+          "id": "p3",
+          "label": "OPTICAL OUT/IN",
+          "side": "left",
+          "dir": "bi",
+          "signal": "fiber",
+          "conn": "SFP"
+        },
+        {
+          "id": "p4",
+          "label": "SDI IN",
+          "side": "left",
+          "dir": "in",
+          "signal": "video",
+          "conn": "12G SDI"
+        },
+        {
+          "id": "p1",
+          "label": "DC 12V",
+          "side": "left",
+          "dir": "in",
+          "signal": "power",
+          "conn": "DC"
+        },
+        {
+          "id": "p2",
+          "label": "SDI OUT",
+          "side": "right",
+          "dir": "out",
+          "signal": "video",
+          "conn": "12G SDI"
+        }
+      ],
+      "phys": {
+        "mount": "shelf",
+        "mm": {
+          "w": 59,
+          "h": 23,
+          "d": 110
+        },
+        "kg": 0.2,
+        "watts": 2,
+        "at": {
+          "p3": [
+            "f"
+          ],
+          "p4": [
+            "r"
+          ],
+          "p1": [
+            "r"
+          ],
+          "p2": [
+            "r"
+          ]
+        }
+      }
     }
   ],
   "catalog": {
