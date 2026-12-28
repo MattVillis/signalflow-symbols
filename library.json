@@ -1,7 +1,7 @@
 {
   "version": 1,
   "kind": "signalflow-library",
-  "updated": "2026-12-28T14:16:30.149Z",
+  "updated": "2026-12-28T14:16:54.094Z",
   "library": [
     {
       "id": "symmu6koddrg",
@@ -8195,6 +8195,104 @@
           "d": 110
         },
         "kg": 0.4
+      }
+    },
+    {
+      "id": "symmwknv4mk5y",
+      "rev": 1,
+      "name": "ROBE ROBOSPOT",
+      "category": "Lighting",
+      "width": 198,
+      "ports": [
+        {
+          "id": "p0",
+          "label": "AC IN",
+          "side": "left",
+          "dir": "in",
+          "signal": "power",
+          "conn": "TRUE1"
+        },
+        {
+          "id": "p1",
+          "label": "CAMERA",
+          "side": "left",
+          "dir": "bi",
+          "signal": "network",
+          "conn": "RJ45"
+        },
+        {
+          "id": "p2",
+          "label": "ETHERNET",
+          "side": "left",
+          "dir": "bi",
+          "signal": "network",
+          "conn": "RJ45"
+        },
+        {
+          "id": "p3",
+          "label": "DMX IN",
+          "side": "left",
+          "dir": "in",
+          "signal": "control",
+          "conn": "DMX 5PIN"
+        },
+        {
+          "id": "p5",
+          "label": "DMX IN 3PIN",
+          "side": "left",
+          "dir": "in",
+          "signal": "control",
+          "conn": "DMX 3PIN"
+        },
+        {
+          "id": "p4",
+          "label": "DMX OUT",
+          "side": "right",
+          "dir": "out",
+          "signal": "control",
+          "conn": "DMX 5PIN"
+        },
+        {
+          "id": "p6",
+          "label": "DMX OUT 3PIN",
+          "side": "right",
+          "dir": "out",
+          "signal": "control",
+          "conn": "DMX 3PIN"
+        }
+      ],
+      "phys": {
+        "mount": "none",
+        "mm": {
+          "w": 693,
+          "h": 606,
+          "d": 472
+        },
+        "kg": 16.5,
+        "watts": 15,
+        "at": {
+          "p0": [
+            "r"
+          ],
+          "p1": [
+            "r"
+          ],
+          "p2": [
+            "r"
+          ],
+          "p3": [
+            "r"
+          ],
+          "p5": [
+            "r"
+          ],
+          "p4": [
+            "r"
+          ],
+          "p6": [
+            "r"
+          ]
+        }
       }
     }
   ],
