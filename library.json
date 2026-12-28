@@ -1,7 +1,7 @@
 {
   "version": 1,
   "kind": "signalflow-library",
-  "updated": "2026-12-28T14:25:58.457Z",
+  "updated": "2026-12-28T14:26:24.227Z",
   "library": [
     {
       "id": "symmu6koddrg",
@@ -13302,6 +13302,41 @@
           "p3": [
             "r"
           ]
+        }
+      }
+    },
+    {
+      "id": "symmxssfjgbn",
+      "rev": 2,
+      "name": "USB POWER SUPPLY 5 V",
+      "category": "Power",
+      "width": 150,
+      "ports": [
+        {
+          "id": "p0",
+          "label": "USB-A 5V OUT",
+          "side": "left",
+          "dir": "out",
+          "signal": "power",
+          "conn": ""
+        },
+        {
+          "id": "p1",
+          "label": "AC IN",
+          "side": "right",
+          "dir": "in",
+          "signal": "power",
+          "conn": "IEC C14"
+        }
+      ],
+      "phys": {
+        "mount": "rack",
+        "ru": 1,
+        "width": "quarter",
+        "mm": {
+          "w": null,
+          "h": null,
+          "d": 10
         }
       }
     }
