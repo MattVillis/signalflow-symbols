@@ -1,7 +1,7 @@
 {
   "version": 1,
   "kind": "signalflow-library",
-  "updated": "2026-12-28T14:26:24.227Z",
+  "updated": "2026-12-28T14:26:43.293Z",
   "library": [
     {
       "id": "symmu6koddrg",
@@ -13338,6 +13338,164 @@
           "h": null,
           "d": 10
         }
+      }
+    },
+    {
+      "id": "symmy0r78vp15",
+      "rev": 1,
+      "name": "WATCHOUT 6 OUTPUT",
+      "category": "Custom",
+      "width": 170,
+      "ports": [
+        {
+          "id": "p0",
+          "label": "IN 1",
+          "side": "left",
+          "dir": "in",
+          "signal": "video",
+          "conn": "12G SDI"
+        },
+        {
+          "id": "p1",
+          "label": "IN 2",
+          "side": "left",
+          "dir": "in",
+          "signal": "video",
+          "conn": "12G SDI"
+        },
+        {
+          "id": "p2",
+          "label": "IN 3",
+          "side": "left",
+          "dir": "in",
+          "signal": "video",
+          "conn": "12G SDI"
+        },
+        {
+          "id": "p3",
+          "label": "IN 4",
+          "side": "left",
+          "dir": "in",
+          "signal": "video",
+          "conn": "12G SDI"
+        },
+        {
+          "id": "p4",
+          "label": "DP OUT 1",
+          "side": "right",
+          "dir": "out",
+          "signal": "video",
+          "conn": "DP"
+        },
+        {
+          "id": "p5",
+          "label": "DP OUT 2",
+          "side": "right",
+          "dir": "out",
+          "signal": "video",
+          "conn": "DP"
+        },
+        {
+          "id": "p6",
+          "label": "DP OUT 3",
+          "side": "right",
+          "dir": "out",
+          "signal": "video",
+          "conn": "DP"
+        },
+        {
+          "id": "p7",
+          "label": "DP OUT 4",
+          "side": "right",
+          "dir": "out",
+          "signal": "video",
+          "conn": "DP"
+        },
+        {
+          "id": "p8",
+          "label": "DP OUT 5",
+          "side": "right",
+          "dir": "out",
+          "signal": "video",
+          "conn": "DP"
+        },
+        {
+          "id": "p9",
+          "label": "DP OUT 6",
+          "side": "right",
+          "dir": "out",
+          "signal": "video",
+          "conn": "DP"
+        },
+        {
+          "id": "p10",
+          "label": "NETWORK 10G",
+          "side": "left",
+          "dir": "bi",
+          "signal": "network",
+          "conn": "RJ45"
+        },
+        {
+          "id": "p11",
+          "label": "USB 1",
+          "side": "left",
+          "dir": "bi",
+          "signal": "control",
+          "conn": "USB-A"
+        },
+        {
+          "id": "p12",
+          "label": "USB 2",
+          "side": "left",
+          "dir": "bi",
+          "signal": "control",
+          "conn": "USB-A"
+        },
+        {
+          "id": "p13",
+          "label": "USB 3",
+          "side": "left",
+          "dir": "bi",
+          "signal": "control",
+          "conn": "USB-A"
+        },
+        {
+          "id": "p14",
+          "label": "USB 4",
+          "side": "left",
+          "dir": "bi",
+          "signal": "control",
+          "conn": "USB-A"
+        },
+        {
+          "id": "p15",
+          "label": "USB 5",
+          "side": "left",
+          "dir": "bi",
+          "signal": "control",
+          "conn": "USB-A"
+        },
+        {
+          "id": "p16",
+          "label": "USB 6",
+          "side": "left",
+          "dir": "bi",
+          "signal": "control",
+          "conn": "USB-A"
+        },
+        {
+          "id": "p17",
+          "label": "POWER",
+          "side": "left",
+          "dir": "in",
+          "signal": "power",
+          "conn": "IEC C13"
+        }
+      ],
+      "phys": {
+        "mount": "rack",
+        "ru": 4,
+        "width": "full"
       }
     }
   ],
