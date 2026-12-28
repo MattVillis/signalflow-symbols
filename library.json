@@ -1,7 +1,7 @@
 {
   "version": 1,
   "kind": "signalflow-library",
-  "updated": "2026-12-28T14:21:29.640Z",
+  "updated": "2026-12-28T14:22:10.087Z",
   "library": [
     {
       "id": "symmu6koddrg",
@@ -11026,6 +11026,458 @@
             "r",
             95.9,
             64
+          ]
+        }
+      }
+    },
+    {
+      "id": "symmwm3v9ct1m",
+      "rev": 1,
+      "name": "FOCUSRITE SCARLETT 18I20 4TH GEN",
+      "category": "Audio",
+      "width": 180,
+      "ports": [
+        {
+          "id": "p0",
+          "label": "MIC/LINE 1",
+          "side": "left",
+          "dir": "in",
+          "signal": "audio",
+          "conn": ""
+        },
+        {
+          "id": "p1",
+          "label": "MIC/LINE 2",
+          "side": "left",
+          "dir": "in",
+          "signal": "audio",
+          "conn": ""
+        },
+        {
+          "id": "p2",
+          "label": "PHONES 1",
+          "side": "right",
+          "dir": "out",
+          "signal": "audio",
+          "conn": "TRS"
+        },
+        {
+          "id": "p3",
+          "label": "PHONES 2",
+          "side": "right",
+          "dir": "out",
+          "signal": "audio",
+          "conn": "TRS"
+        },
+        {
+          "id": "p4",
+          "label": "MIC/LINE 1",
+          "side": "left",
+          "dir": "in",
+          "signal": "audio",
+          "conn": ""
+        },
+        {
+          "id": "p5",
+          "label": "MIC/LINE 2",
+          "side": "left",
+          "dir": "in",
+          "signal": "audio",
+          "conn": ""
+        },
+        {
+          "id": "p6",
+          "label": "MIC/LINE 3",
+          "side": "left",
+          "dir": "in",
+          "signal": "audio",
+          "conn": ""
+        },
+        {
+          "id": "p7",
+          "label": "MIC/LINE 4",
+          "side": "left",
+          "dir": "in",
+          "signal": "audio",
+          "conn": ""
+        },
+        {
+          "id": "p8",
+          "label": "MIC/LINE 5",
+          "side": "left",
+          "dir": "in",
+          "signal": "audio",
+          "conn": ""
+        },
+        {
+          "id": "p9",
+          "label": "MIC/LINE 6",
+          "side": "left",
+          "dir": "in",
+          "signal": "audio",
+          "conn": ""
+        },
+        {
+          "id": "p10",
+          "label": "MIC/LINE 7",
+          "side": "left",
+          "dir": "in",
+          "signal": "audio",
+          "conn": ""
+        },
+        {
+          "id": "p11",
+          "label": "MIC/LINE 8",
+          "side": "left",
+          "dir": "in",
+          "signal": "audio",
+          "conn": ""
+        },
+        {
+          "id": "p12",
+          "label": "LINE OUT 1",
+          "side": "right",
+          "dir": "out",
+          "signal": "audio",
+          "conn": "TRS"
+        },
+        {
+          "id": "p13",
+          "label": "LINE OUT 2",
+          "side": "right",
+          "dir": "out",
+          "signal": "audio",
+          "conn": "TRS"
+        },
+        {
+          "id": "p14",
+          "label": "LINE OUT 3",
+          "side": "right",
+          "dir": "out",
+          "signal": "audio",
+          "conn": "TRS"
+        },
+        {
+          "id": "p15",
+          "label": "LINE OUT 4",
+          "side": "right",
+          "dir": "out",
+          "signal": "audio",
+          "conn": "TRS"
+        },
+        {
+          "id": "p16",
+          "label": "LINE OUT 5",
+          "side": "right",
+          "dir": "out",
+          "signal": "audio",
+          "conn": "TRS"
+        },
+        {
+          "id": "p17",
+          "label": "LINE OUT 6",
+          "side": "right",
+          "dir": "out",
+          "signal": "audio",
+          "conn": "TRS"
+        },
+        {
+          "id": "p18",
+          "label": "LINE OUT 7",
+          "side": "right",
+          "dir": "out",
+          "signal": "audio",
+          "conn": "TRS"
+        },
+        {
+          "id": "p19",
+          "label": "LINE OUT 8",
+          "side": "right",
+          "dir": "out",
+          "signal": "audio",
+          "conn": "TRS"
+        },
+        {
+          "id": "p20",
+          "label": "LINE OUT 9",
+          "side": "right",
+          "dir": "out",
+          "signal": "audio",
+          "conn": "TRS"
+        },
+        {
+          "id": "p21",
+          "label": "LINE OUT 10",
+          "side": "right",
+          "dir": "out",
+          "signal": "audio",
+          "conn": "TRS"
+        },
+        {
+          "id": "p22",
+          "label": "ADAT IN 1",
+          "side": "left",
+          "dir": "in",
+          "signal": "fiber",
+          "conn": ""
+        },
+        {
+          "id": "p23",
+          "label": "ADAT IN 2",
+          "side": "left",
+          "dir": "in",
+          "signal": "fiber",
+          "conn": ""
+        },
+        {
+          "id": "p24",
+          "label": "ADAT OUT 1",
+          "side": "right",
+          "dir": "out",
+          "signal": "fiber",
+          "conn": ""
+        },
+        {
+          "id": "p25",
+          "label": "ADAT OUT 2",
+          "side": "right",
+          "dir": "out",
+          "signal": "fiber",
+          "conn": ""
+        },
+        {
+          "id": "p26",
+          "label": "SPDIF IN",
+          "side": "left",
+          "dir": "in",
+          "signal": "audio",
+          "conn": ""
+        },
+        {
+          "id": "p27",
+          "label": "SPDIF OUT",
+          "side": "right",
+          "dir": "out",
+          "signal": "audio",
+          "conn": ""
+        },
+        {
+          "id": "p28",
+          "label": "WORDCLK",
+          "side": "right",
+          "dir": "out",
+          "signal": "control",
+          "conn": "BNC"
+        },
+        {
+          "id": "p29",
+          "label": "MIDI IN",
+          "side": "left",
+          "dir": "in",
+          "signal": "control",
+          "conn": "MIDI"
+        },
+        {
+          "id": "p30",
+          "label": "MIDI OUT",
+          "side": "right",
+          "dir": "out",
+          "signal": "control",
+          "conn": "MIDI"
+        },
+        {
+          "id": "p31",
+          "label": "USB",
+          "side": "left",
+          "dir": "bi",
+          "signal": "control",
+          "conn": "USB-C"
+        },
+        {
+          "id": "p32",
+          "label": "POWER",
+          "side": "left",
+          "dir": "in",
+          "signal": "power",
+          "conn": "IEC C14"
+        }
+      ],
+      "phys": {
+        "mount": "rack",
+        "ru": 1,
+        "width": "full",
+        "mm": {
+          "w": 442,
+          "h": 46.6,
+          "d": 259.7
+        },
+        "kg": 3.3,
+        "watts": 30,
+        "at": {
+          "p0": [
+            "f",
+            4.9,
+            49
+          ],
+          "p1": [
+            "f",
+            11.5,
+            49
+          ],
+          "p2": [
+            "f",
+            84.9,
+            70
+          ],
+          "p3": [
+            "f",
+            90.3,
+            70
+          ],
+          "p4": [
+            "r",
+            95.5,
+            57
+          ],
+          "p5": [
+            "r",
+            89.9,
+            57
+          ],
+          "p6": [
+            "r",
+            84.4,
+            57
+          ],
+          "p7": [
+            "r",
+            79,
+            57
+          ],
+          "p8": [
+            "r",
+            73.6,
+            57
+          ],
+          "p9": [
+            "r",
+            68.1,
+            57
+          ],
+          "p10": [
+            "r",
+            62.7,
+            57
+          ],
+          "p11": [
+            "r",
+            57.3,
+            57
+          ],
+          "p12": [
+            "r",
+            52.3,
+            24
+          ],
+          "p13": [
+            "r",
+            52.3,
+            70
+          ],
+          "p14": [
+            "r",
+            48.1,
+            24
+          ],
+          "p15": [
+            "r",
+            48.1,
+            70
+          ],
+          "p16": [
+            "r",
+            44,
+            24
+          ],
+          "p17": [
+            "r",
+            44,
+            70
+          ],
+          "p18": [
+            "r",
+            40,
+            24
+          ],
+          "p19": [
+            "r",
+            40,
+            70
+          ],
+          "p20": [
+            "r",
+            36,
+            24
+          ],
+          "p21": [
+            "r",
+            36,
+            70
+          ],
+          "p22": [
+            "r",
+            19.4,
+            75
+          ],
+          "p23": [
+            "r",
+            22.4,
+            75
+          ],
+          "p24": [
+            "r",
+            19.4,
+            29
+          ],
+          "p25": [
+            "r",
+            22.4,
+            29
+          ],
+          "p26": [
+            "r",
+            15.8,
+            25
+          ],
+          "p27": [
+            "r",
+            12.4,
+            25
+          ],
+          "p28": [
+            "r",
+            15.7,
+            70
+          ],
+          "p29": [
+            "r",
+            31.4,
+            59
+          ],
+          "p30": [
+            "r",
+            26.4,
+            59
+          ],
+          "p31": [
+            "r",
+            9.9,
+            80
+          ],
+          "p32": [
+            "r",
+            3.9,
+            49
           ]
         }
       }
