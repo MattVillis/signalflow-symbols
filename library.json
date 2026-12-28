@@ -1,7 +1,7 @@
 {
   "version": 1,
   "kind": "signalflow-library",
-  "updated": "2026-12-28T14:24:44.646Z",
+  "updated": "2026-12-28T14:25:14.364Z",
   "library": [
     {
       "id": "symmu6koddrg",
@@ -13097,6 +13097,56 @@
           "d": 73.7
         },
         "watts": 3
+      }
+    },
+    {
+      "id": "symmxreiffo1m",
+      "rev": 7,
+      "name": "AMBIENT LOCKIT ACN-CL",
+      "category": "Control",
+      "width": 130,
+      "ports": [
+        {
+          "id": "p3",
+          "label": "ANT",
+          "side": "left",
+          "dir": "bi",
+          "signal": "control",
+          "conn": ""
+        },
+        {
+          "id": "p1",
+          "label": "TC ANC",
+          "side": "left",
+          "dir": "out",
+          "signal": "control",
+          "conn": ""
+        },
+        {
+          "id": "p0",
+          "label": "TC SYNC",
+          "side": "left",
+          "dir": "bi",
+          "signal": "control",
+          "conn": ""
+        },
+        {
+          "id": "p2",
+          "label": "USB-C",
+          "side": "right",
+          "dir": "bi",
+          "signal": "control",
+          "conn": "USB-C"
+        }
+      ],
+      "phys": {
+        "mount": "none",
+        "mm": {
+          "w": 65.6,
+          "h": 44,
+          "d": 20
+        },
+        "kg": 0.1
       }
     }
   ],
