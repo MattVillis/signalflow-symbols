@@ -1,7 +1,7 @@
 {
   "version": 1,
   "kind": "signalflow-library",
-  "updated": "2026-12-28T14:15:42.523Z",
+  "updated": "2026-12-28T14:16:06.675Z",
   "library": [
     {
       "id": "symmu6koddrg",
@@ -7800,6 +7800,341 @@
             "r",
             94.9,
             50
+          ]
+        }
+      }
+    },
+    {
+      "id": "symmwkk1lmiq",
+      "rev": 1,
+      "name": "LUMINEX GIGACORE 20T",
+      "category": "Network",
+      "width": 252,
+      "ports": [
+        {
+          "id": "p0",
+          "label": "ETHERCON FRONT 1",
+          "side": "left",
+          "dir": "bi",
+          "signal": "network",
+          "conn": "ETHERCON"
+        },
+        {
+          "id": "p1",
+          "label": "ETHERCON FRONT 2",
+          "side": "left",
+          "dir": "bi",
+          "signal": "network",
+          "conn": "ETHERCON"
+        },
+        {
+          "id": "p2",
+          "label": "ETHERCON FRONT 3",
+          "side": "left",
+          "dir": "bi",
+          "signal": "network",
+          "conn": "ETHERCON"
+        },
+        {
+          "id": "p3",
+          "label": "ETHERCON FRONT 4",
+          "side": "left",
+          "dir": "bi",
+          "signal": "network",
+          "conn": "ETHERCON"
+        },
+        {
+          "id": "p4",
+          "label": "ETHERCON REAR 1",
+          "side": "left",
+          "dir": "bi",
+          "signal": "network",
+          "conn": "ETHERCON"
+        },
+        {
+          "id": "p5",
+          "label": "ETHERCON REAR 2",
+          "side": "left",
+          "dir": "bi",
+          "signal": "network",
+          "conn": "ETHERCON"
+        },
+        {
+          "id": "p6",
+          "label": "ETHERCON REAR 3",
+          "side": "left",
+          "dir": "bi",
+          "signal": "network",
+          "conn": "ETHERCON"
+        },
+        {
+          "id": "p7",
+          "label": "ETHERCON REAR 4",
+          "side": "left",
+          "dir": "bi",
+          "signal": "network",
+          "conn": "ETHERCON"
+        },
+        {
+          "id": "p8",
+          "label": "RJ45 1",
+          "side": "left",
+          "dir": "bi",
+          "signal": "network",
+          "conn": "RJ45"
+        },
+        {
+          "id": "p9",
+          "label": "RJ45 2",
+          "side": "left",
+          "dir": "bi",
+          "signal": "network",
+          "conn": "RJ45"
+        },
+        {
+          "id": "p10",
+          "label": "RJ45 3",
+          "side": "left",
+          "dir": "bi",
+          "signal": "network",
+          "conn": "RJ45"
+        },
+        {
+          "id": "p11",
+          "label": "RJ45 4",
+          "side": "left",
+          "dir": "bi",
+          "signal": "network",
+          "conn": "RJ45"
+        },
+        {
+          "id": "p12",
+          "label": "RJ45 5",
+          "side": "left",
+          "dir": "bi",
+          "signal": "network",
+          "conn": "RJ45"
+        },
+        {
+          "id": "p13",
+          "label": "RJ45 6",
+          "side": "left",
+          "dir": "bi",
+          "signal": "network",
+          "conn": "RJ45"
+        },
+        {
+          "id": "p14",
+          "label": "RJ45 7",
+          "side": "left",
+          "dir": "bi",
+          "signal": "network",
+          "conn": "RJ45"
+        },
+        {
+          "id": "p15",
+          "label": "RJ45 8",
+          "side": "left",
+          "dir": "bi",
+          "signal": "network",
+          "conn": "RJ45"
+        },
+        {
+          "id": "p16",
+          "label": "SFP+ 1",
+          "side": "right",
+          "dir": "bi",
+          "signal": "fiber",
+          "conn": "SFP+"
+        },
+        {
+          "id": "p17",
+          "label": "SFP+ 2",
+          "side": "right",
+          "dir": "bi",
+          "signal": "fiber",
+          "conn": "SFP+"
+        },
+        {
+          "id": "p18",
+          "label": "SFP+ 3",
+          "side": "right",
+          "dir": "bi",
+          "signal": "fiber",
+          "conn": "SFP+"
+        },
+        {
+          "id": "p19",
+          "label": "SFP+ 4",
+          "side": "right",
+          "dir": "bi",
+          "signal": "fiber",
+          "conn": "SFP+"
+        },
+        {
+          "id": "p20",
+          "label": "LED EXT",
+          "side": "right",
+          "dir": "bi",
+          "signal": "control",
+          "conn": "USB-C"
+        },
+        {
+          "id": "p24",
+          "label": "SECOND PSU",
+          "side": "right",
+          "dir": "in",
+          "signal": "power",
+          "conn": "DC"
+        },
+        {
+          "id": "p22",
+          "label": "AC IN",
+          "side": "right",
+          "dir": "in",
+          "signal": "power",
+          "conn": "TRUE1"
+        },
+        {
+          "id": "p23",
+          "label": "AC OUT",
+          "side": "right",
+          "dir": "out",
+          "signal": "power",
+          "conn": "TRUE1"
+        }
+      ],
+      "phys": {
+        "mount": "rack",
+        "ru": 1,
+        "width": "full",
+        "mm": {
+          "w": 440,
+          "h": 44,
+          "d": 204.1
+        },
+        "kg": 4,
+        "watts": 30,
+        "at": {
+          "p0": [
+            "f",
+            77.1,
+            55
+          ],
+          "p1": [
+            "f",
+            82.8,
+            55
+          ],
+          "p2": [
+            "f",
+            88.6,
+            55
+          ],
+          "p3": [
+            "f",
+            94.3,
+            55
+          ],
+          "p4": [
+            "r",
+            3,
+            55
+          ],
+          "p5": [
+            "r",
+            8.7,
+            55
+          ],
+          "p6": [
+            "r",
+            14.4,
+            55
+          ],
+          "p7": [
+            "r",
+            20.1,
+            55
+          ],
+          "p8": [
+            "r",
+            26.1,
+            41
+          ],
+          "p9": [
+            "r",
+            26.1,
+            68
+          ],
+          "p10": [
+            "r",
+            29.3,
+            41
+          ],
+          "p11": [
+            "r",
+            29.3,
+            68
+          ],
+          "p12": [
+            "r",
+            32.5,
+            41
+          ],
+          "p13": [
+            "r",
+            32.5,
+            68
+          ],
+          "p14": [
+            "r",
+            35.7,
+            41
+          ],
+          "p15": [
+            "r",
+            35.7,
+            68
+          ],
+          "p16": [
+            "r",
+            42.4,
+            41
+          ],
+          "p17": [
+            "r",
+            42.4,
+            68
+          ],
+          "p18": [
+            "r",
+            47.8,
+            41
+          ],
+          "p19": [
+            "r",
+            47.8,
+            68
+          ],
+          "p20": [
+            "r",
+            54.1,
+            78
+          ],
+          "p24": [
+            "r",
+            68.9,
+            70
+          ],
+          "p22": [
+            "r",
+            88,
+            52
+          ],
+          "p23": [
+            "r",
+            94.8,
+            52
           ]
         }
       }
