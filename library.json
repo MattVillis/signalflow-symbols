@@ -1,7 +1,7 @@
 {
   "version": 1,
   "kind": "signalflow-library",
-  "updated": "2026-12-28T14:29:23.156Z",
+  "updated": "2026-12-28T14:29:44.848Z",
   "library": [
     {
       "id": "symmu6koddrg",
@@ -16266,6 +16266,34 @@
           ]
         }
       ]
+    },
+    {
+      "id": "symmy5lswx71i",
+      "rev": 1,
+      "name": "XLR(F)TO PHOENIX CONNECTOR",
+      "category": "Audio",
+      "width": 160,
+      "ports": [
+        {
+          "id": "p0",
+          "label": "XLR FEMALE",
+          "side": "left",
+          "dir": "in",
+          "signal": "audio",
+          "conn": "XLR"
+        },
+        {
+          "id": "p1",
+          "label": "PHOENIX",
+          "side": "right",
+          "dir": "out",
+          "signal": "audio",
+          "conn": "ANALOG"
+        }
+      ],
+      "phys": {
+        "mount": "none"
+      }
     }
   ],
   "catalog": {
