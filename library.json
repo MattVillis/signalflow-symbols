@@ -1,7 +1,7 @@
 {
   "version": 1,
   "kind": "signalflow-library",
-  "updated": "2026-12-28T14:20:04.437Z",
+  "updated": "2026-12-28T14:20:27.620Z",
   "library": [
     {
       "id": "symmu6koddrg",
@@ -10381,6 +10381,39 @@
           ]
         }
       }
+    },
+    {
+      "id": "mac-mini",
+      "rev": 1,
+      "name": "MAC MINI (RACKMOUNT)",
+      "category": "Computers",
+      "width": 190,
+      "ports": [
+        {
+          "id": "p0",
+          "label": "ETHERNET",
+          "side": "left",
+          "dir": "bi",
+          "signal": "network",
+          "conn": "RJ45"
+        },
+        {
+          "id": "p1",
+          "label": "USB (KVM)",
+          "side": "left",
+          "dir": "bi",
+          "signal": "control",
+          "conn": "USB-A"
+        },
+        {
+          "id": "p2",
+          "label": "HDMI OUT",
+          "side": "right",
+          "dir": "out",
+          "signal": "video",
+          "conn": "HDMI"
+        }
+      ]
     }
   ],
   "catalog": {
