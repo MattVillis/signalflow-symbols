@@ -1,7 +1,7 @@
 {
   "version": 1,
   "kind": "signalflow-library",
-  "updated": "2026-12-28T14:24:21.485Z",
+  "updated": "2026-12-28T14:24:44.646Z",
   "library": [
     {
       "id": "symmu6koddrg",
@@ -13039,6 +13039,64 @@
             72
           ]
         }
+      }
+    },
+    {
+      "id": "symmxgaey5d2a",
+      "rev": 2,
+      "name": "DECIMATOR MD-LX",
+      "category": "Processing",
+      "width": 170,
+      "ports": [
+        {
+          "id": "p0",
+          "label": "HDMI IN",
+          "side": "left",
+          "dir": "in",
+          "signal": "video",
+          "conn": "HDMI"
+        },
+        {
+          "id": "p1",
+          "label": "SDI IN",
+          "side": "left",
+          "dir": "in",
+          "signal": "video",
+          "conn": "3G SDI"
+        },
+        {
+          "id": "p2",
+          "label": "POWER IN",
+          "side": "left",
+          "dir": "in",
+          "signal": "power",
+          "conn": ""
+        },
+        {
+          "id": "p3",
+          "label": "HDMI OUT",
+          "side": "right",
+          "dir": "out",
+          "signal": "video",
+          "conn": "HDMI"
+        },
+        {
+          "id": "p4",
+          "label": "SDI OUT",
+          "side": "right",
+          "dir": "out",
+          "signal": "video",
+          "conn": "3G SDI"
+        }
+      ],
+      "phys": {
+        "mount": "none",
+        "mm": {
+          "w": 60,
+          "h": 23,
+          "d": 73.7
+        },
+        "watts": 3
       }
     }
   ],
