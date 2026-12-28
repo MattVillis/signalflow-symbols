@@ -1,7 +1,7 @@
 {
   "version": 1,
   "kind": "signalflow-library",
-  "updated": "2026-12-28T14:17:35.195Z",
+  "updated": "2026-12-28T14:18:13.972Z",
   "library": [
     {
       "id": "symmu6koddrg",
@@ -8523,6 +8523,980 @@
           "gap": true
         }
       ]
+    },
+    {
+      "id": "bm-atem-4me-4k",
+      "rev": 1,
+      "name": "ATEM 4 M/E CONSTELLATION 4K",
+      "category": "Processing",
+      "width": 231,
+      "ports": [
+        {
+          "id": "p0",
+          "label": "SDI IN 1",
+          "side": "left",
+          "dir": "in",
+          "signal": "video",
+          "conn": "12G SDI"
+        },
+        {
+          "id": "p1",
+          "label": "SDI IN 2",
+          "side": "left",
+          "dir": "in",
+          "signal": "video",
+          "conn": "12G SDI"
+        },
+        {
+          "id": "p2",
+          "label": "SDI IN 3",
+          "side": "left",
+          "dir": "in",
+          "signal": "video",
+          "conn": "12G SDI"
+        },
+        {
+          "id": "p3",
+          "label": "SDI IN 4",
+          "side": "left",
+          "dir": "in",
+          "signal": "video",
+          "conn": "12G SDI"
+        },
+        {
+          "id": "p4",
+          "label": "SDI IN 5",
+          "side": "left",
+          "dir": "in",
+          "signal": "video",
+          "conn": "12G SDI"
+        },
+        {
+          "id": "p5",
+          "label": "SDI IN 6",
+          "side": "left",
+          "dir": "in",
+          "signal": "video",
+          "conn": "12G SDI"
+        },
+        {
+          "id": "p6",
+          "label": "SDI IN 7",
+          "side": "left",
+          "dir": "in",
+          "signal": "video",
+          "conn": "12G SDI"
+        },
+        {
+          "id": "p7",
+          "label": "SDI IN 8",
+          "side": "left",
+          "dir": "in",
+          "signal": "video",
+          "conn": "12G SDI"
+        },
+        {
+          "id": "p8",
+          "label": "SDI IN 9",
+          "side": "left",
+          "dir": "in",
+          "signal": "video",
+          "conn": "12G SDI"
+        },
+        {
+          "id": "p9",
+          "label": "SDI IN 10",
+          "side": "left",
+          "dir": "in",
+          "signal": "video",
+          "conn": "12G SDI"
+        },
+        {
+          "id": "p10",
+          "label": "SDI IN 11",
+          "side": "left",
+          "dir": "in",
+          "signal": "video",
+          "conn": "12G SDI"
+        },
+        {
+          "id": "p11",
+          "label": "SDI IN 12",
+          "side": "left",
+          "dir": "in",
+          "signal": "video",
+          "conn": "12G SDI"
+        },
+        {
+          "id": "p12",
+          "label": "SDI IN 13",
+          "side": "left",
+          "dir": "in",
+          "signal": "video",
+          "conn": "12G SDI"
+        },
+        {
+          "id": "p13",
+          "label": "SDI IN 14",
+          "side": "left",
+          "dir": "in",
+          "signal": "video",
+          "conn": "12G SDI"
+        },
+        {
+          "id": "p14",
+          "label": "SDI IN 15",
+          "side": "left",
+          "dir": "in",
+          "signal": "video",
+          "conn": "12G SDI"
+        },
+        {
+          "id": "p15",
+          "label": "SDI IN 16",
+          "side": "left",
+          "dir": "in",
+          "signal": "video",
+          "conn": "12G SDI"
+        },
+        {
+          "id": "p16",
+          "label": "SDI IN 17",
+          "side": "left",
+          "dir": "in",
+          "signal": "video",
+          "conn": "12G SDI"
+        },
+        {
+          "id": "p17",
+          "label": "SDI IN 18",
+          "side": "left",
+          "dir": "in",
+          "signal": "video",
+          "conn": "12G SDI"
+        },
+        {
+          "id": "p18",
+          "label": "SDI IN 19",
+          "side": "left",
+          "dir": "in",
+          "signal": "video",
+          "conn": "12G SDI"
+        },
+        {
+          "id": "p19",
+          "label": "SDI IN 20",
+          "side": "left",
+          "dir": "in",
+          "signal": "video",
+          "conn": "12G SDI"
+        },
+        {
+          "id": "p20",
+          "label": "SDI IN 21",
+          "side": "left",
+          "dir": "in",
+          "signal": "video",
+          "conn": "12G SDI"
+        },
+        {
+          "id": "p21",
+          "label": "SDI IN 22",
+          "side": "left",
+          "dir": "in",
+          "signal": "video",
+          "conn": "12G SDI"
+        },
+        {
+          "id": "p22",
+          "label": "SDI IN 23",
+          "side": "left",
+          "dir": "in",
+          "signal": "video",
+          "conn": "12G SDI"
+        },
+        {
+          "id": "p23",
+          "label": "SDI IN 24",
+          "side": "left",
+          "dir": "in",
+          "signal": "video",
+          "conn": "12G SDI"
+        },
+        {
+          "id": "p24",
+          "label": "SDI IN 25",
+          "side": "left",
+          "dir": "in",
+          "signal": "video",
+          "conn": "12G SDI"
+        },
+        {
+          "id": "p25",
+          "label": "SDI IN 26",
+          "side": "left",
+          "dir": "in",
+          "signal": "video",
+          "conn": "12G SDI"
+        },
+        {
+          "id": "p26",
+          "label": "SDI IN 27",
+          "side": "left",
+          "dir": "in",
+          "signal": "video",
+          "conn": "12G SDI"
+        },
+        {
+          "id": "p27",
+          "label": "SDI IN 28",
+          "side": "left",
+          "dir": "in",
+          "signal": "video",
+          "conn": "12G SDI"
+        },
+        {
+          "id": "p28",
+          "label": "SDI IN 29",
+          "side": "left",
+          "dir": "in",
+          "signal": "video",
+          "conn": "12G SDI"
+        },
+        {
+          "id": "p29",
+          "label": "SDI IN 30",
+          "side": "left",
+          "dir": "in",
+          "signal": "video",
+          "conn": "12G SDI"
+        },
+        {
+          "id": "p30",
+          "label": "SDI IN 31",
+          "side": "left",
+          "dir": "in",
+          "signal": "video",
+          "conn": "12G SDI"
+        },
+        {
+          "id": "p31",
+          "label": "SDI IN 32",
+          "side": "left",
+          "dir": "in",
+          "signal": "video",
+          "conn": "12G SDI"
+        },
+        {
+          "id": "p32",
+          "label": "SDI IN 33",
+          "side": "left",
+          "dir": "in",
+          "signal": "video",
+          "conn": "12G SDI"
+        },
+        {
+          "id": "p33",
+          "label": "SDI IN 34",
+          "side": "left",
+          "dir": "in",
+          "signal": "video",
+          "conn": "12G SDI"
+        },
+        {
+          "id": "p34",
+          "label": "SDI IN 35",
+          "side": "left",
+          "dir": "in",
+          "signal": "video",
+          "conn": "12G SDI"
+        },
+        {
+          "id": "p35",
+          "label": "SDI IN 36",
+          "side": "left",
+          "dir": "in",
+          "signal": "video",
+          "conn": "12G SDI"
+        },
+        {
+          "id": "p36",
+          "label": "SDI IN 37",
+          "side": "left",
+          "dir": "in",
+          "signal": "video",
+          "conn": "12G SDI"
+        },
+        {
+          "id": "p37",
+          "label": "SDI IN 38",
+          "side": "left",
+          "dir": "in",
+          "signal": "video",
+          "conn": "12G SDI"
+        },
+        {
+          "id": "p38",
+          "label": "SDI IN 39",
+          "side": "left",
+          "dir": "in",
+          "signal": "video",
+          "conn": "12G SDI"
+        },
+        {
+          "id": "p39",
+          "label": "SDI IN 40",
+          "side": "left",
+          "dir": "in",
+          "signal": "video",
+          "conn": "12G SDI"
+        },
+        {
+          "id": "p40",
+          "label": "REF IN",
+          "side": "left",
+          "dir": "in",
+          "signal": "video",
+          "conn": "BNC"
+        },
+        {
+          "id": "p67",
+          "label": "MADI IN",
+          "side": "left",
+          "dir": "in",
+          "signal": "audio",
+          "conn": ""
+        },
+        {
+          "id": "p68",
+          "label": "AUDIO IN 1",
+          "side": "left",
+          "dir": "in",
+          "signal": "audio",
+          "conn": "TRS"
+        },
+        {
+          "id": "p69",
+          "label": "AUDIO IN 2",
+          "side": "left",
+          "dir": "in",
+          "signal": "audio",
+          "conn": "TRS"
+        },
+        {
+          "id": "p70",
+          "label": "TALKBACK",
+          "side": "left",
+          "dir": "bi",
+          "signal": "audio",
+          "conn": "XLR"
+        },
+        {
+          "id": "p71",
+          "label": "TALKBACK RJ45",
+          "side": "left",
+          "dir": "bi",
+          "signal": "audio",
+          "conn": "RJ45 AUDIO"
+        },
+        {
+          "id": "p41",
+          "label": "MAINS 1",
+          "side": "left",
+          "dir": "in",
+          "signal": "power",
+          "conn": "IEC C14"
+        },
+        {
+          "id": "p72",
+          "label": "MAINS 2",
+          "side": "left",
+          "dir": "in",
+          "signal": "power",
+          "conn": "IEC C14"
+        },
+        {
+          "id": "p42",
+          "label": "SDI OUT 1",
+          "side": "right",
+          "dir": "out",
+          "signal": "video",
+          "conn": "12G SDI"
+        },
+        {
+          "id": "p43",
+          "label": "SDI OUT 2",
+          "side": "right",
+          "dir": "out",
+          "signal": "video",
+          "conn": "12G SDI"
+        },
+        {
+          "id": "p44",
+          "label": "SDI OUT 3",
+          "side": "right",
+          "dir": "out",
+          "signal": "video",
+          "conn": "12G SDI"
+        },
+        {
+          "id": "p45",
+          "label": "SDI OUT 4",
+          "side": "right",
+          "dir": "out",
+          "signal": "video",
+          "conn": "12G SDI"
+        },
+        {
+          "id": "p46",
+          "label": "SDI OUT 5",
+          "side": "right",
+          "dir": "out",
+          "signal": "video",
+          "conn": "12G SDI"
+        },
+        {
+          "id": "p47",
+          "label": "SDI OUT 6",
+          "side": "right",
+          "dir": "out",
+          "signal": "video",
+          "conn": "12G SDI"
+        },
+        {
+          "id": "p48",
+          "label": "SDI OUT 7",
+          "side": "right",
+          "dir": "out",
+          "signal": "video",
+          "conn": "12G SDI"
+        },
+        {
+          "id": "p49",
+          "label": "SDI OUT 8",
+          "side": "right",
+          "dir": "out",
+          "signal": "video",
+          "conn": "12G SDI"
+        },
+        {
+          "id": "p50",
+          "label": "SDI OUT 9",
+          "side": "right",
+          "dir": "out",
+          "signal": "video",
+          "conn": "12G SDI"
+        },
+        {
+          "id": "p51",
+          "label": "SDI OUT 10",
+          "side": "right",
+          "dir": "out",
+          "signal": "video",
+          "conn": "12G SDI"
+        },
+        {
+          "id": "p52",
+          "label": "SDI OUT 11",
+          "side": "right",
+          "dir": "out",
+          "signal": "video",
+          "conn": "12G SDI"
+        },
+        {
+          "id": "p53",
+          "label": "SDI OUT 12",
+          "side": "right",
+          "dir": "out",
+          "signal": "video",
+          "conn": "12G SDI"
+        },
+        {
+          "id": "p54",
+          "label": "SDI OUT 13",
+          "side": "right",
+          "dir": "out",
+          "signal": "video",
+          "conn": "12G SDI"
+        },
+        {
+          "id": "p55",
+          "label": "SDI OUT 14",
+          "side": "right",
+          "dir": "out",
+          "signal": "video",
+          "conn": "12G SDI"
+        },
+        {
+          "id": "p56",
+          "label": "SDI OUT 15",
+          "side": "right",
+          "dir": "out",
+          "signal": "video",
+          "conn": "12G SDI"
+        },
+        {
+          "id": "p57",
+          "label": "SDI OUT 16",
+          "side": "right",
+          "dir": "out",
+          "signal": "video",
+          "conn": "12G SDI"
+        },
+        {
+          "id": "p58",
+          "label": "SDI OUT 17",
+          "side": "right",
+          "dir": "out",
+          "signal": "video",
+          "conn": "12G SDI"
+        },
+        {
+          "id": "p59",
+          "label": "SDI OUT 18",
+          "side": "right",
+          "dir": "out",
+          "signal": "video",
+          "conn": "12G SDI"
+        },
+        {
+          "id": "p60",
+          "label": "SDI OUT 19",
+          "side": "right",
+          "dir": "out",
+          "signal": "video",
+          "conn": "12G SDI"
+        },
+        {
+          "id": "p61",
+          "label": "SDI OUT 20",
+          "side": "right",
+          "dir": "out",
+          "signal": "video",
+          "conn": "12G SDI"
+        },
+        {
+          "id": "p62",
+          "label": "SDI OUT 21",
+          "side": "right",
+          "dir": "out",
+          "signal": "video",
+          "conn": "12G SDI"
+        },
+        {
+          "id": "p63",
+          "label": "SDI OUT 22",
+          "side": "right",
+          "dir": "out",
+          "signal": "video",
+          "conn": "12G SDI"
+        },
+        {
+          "id": "p64",
+          "label": "SDI OUT 23",
+          "side": "right",
+          "dir": "out",
+          "signal": "video",
+          "conn": "12G SDI"
+        },
+        {
+          "id": "p65",
+          "label": "SDI OUT 24",
+          "side": "right",
+          "dir": "out",
+          "signal": "video",
+          "conn": "12G SDI"
+        },
+        {
+          "id": "p73",
+          "label": "MULTIVIEW 1",
+          "side": "right",
+          "dir": "out",
+          "signal": "video",
+          "conn": "12G SDI"
+        },
+        {
+          "id": "p74",
+          "label": "MULTIVIEW 2",
+          "side": "right",
+          "dir": "out",
+          "signal": "video",
+          "conn": "12G SDI"
+        },
+        {
+          "id": "p75",
+          "label": "MULTIVIEW 3",
+          "side": "right",
+          "dir": "out",
+          "signal": "video",
+          "conn": "12G SDI"
+        },
+        {
+          "id": "p76",
+          "label": "MULTIVIEW 4",
+          "side": "right",
+          "dir": "out",
+          "signal": "video",
+          "conn": "12G SDI"
+        },
+        {
+          "id": "p77",
+          "label": "MADI OUT 1",
+          "side": "right",
+          "dir": "out",
+          "signal": "audio",
+          "conn": ""
+        },
+        {
+          "id": "p78",
+          "label": "MADI OUT 2",
+          "side": "right",
+          "dir": "out",
+          "signal": "audio",
+          "conn": ""
+        },
+        {
+          "id": "p79",
+          "label": "AUDIO OUT 1",
+          "side": "right",
+          "dir": "out",
+          "signal": "audio",
+          "conn": "TRS"
+        },
+        {
+          "id": "p80",
+          "label": "AUDIO OUT 2",
+          "side": "right",
+          "dir": "out",
+          "signal": "audio",
+          "conn": "TRS"
+        },
+        {
+          "id": "p66",
+          "label": "ETHERNET",
+          "side": "right",
+          "dir": "bi",
+          "signal": "network",
+          "conn": "RJ45"
+        },
+        {
+          "id": "p81",
+          "label": "REMOTE",
+          "side": "right",
+          "dir": "bi",
+          "signal": "control",
+          "conn": ""
+        },
+        {
+          "id": "p82",
+          "label": "USB-C",
+          "side": "right",
+          "dir": "bi",
+          "signal": "control",
+          "conn": "USB-C"
+        }
+      ],
+      "phys": {
+        "mount": "rack",
+        "ru": 2,
+        "width": "full",
+        "mm": {
+          "w": null,
+          "h": 90,
+          "d": 337
+        },
+        "kg": 8.4,
+        "watts": 255,
+        "at": {
+          "p0": [
+            "r"
+          ],
+          "p1": [
+            "r"
+          ],
+          "p2": [
+            "r"
+          ],
+          "p3": [
+            "r"
+          ],
+          "p4": [
+            "r"
+          ],
+          "p5": [
+            "r"
+          ],
+          "p6": [
+            "r"
+          ],
+          "p7": [
+            "r"
+          ],
+          "p8": [
+            "r"
+          ],
+          "p9": [
+            "r"
+          ],
+          "p10": [
+            "r"
+          ],
+          "p11": [
+            "r"
+          ],
+          "p12": [
+            "r"
+          ],
+          "p13": [
+            "r"
+          ],
+          "p14": [
+            "r"
+          ],
+          "p15": [
+            "r"
+          ],
+          "p16": [
+            "r"
+          ],
+          "p17": [
+            "r"
+          ],
+          "p18": [
+            "r"
+          ],
+          "p19": [
+            "r"
+          ],
+          "p20": [
+            "r"
+          ],
+          "p21": [
+            "r"
+          ],
+          "p22": [
+            "r"
+          ],
+          "p23": [
+            "r"
+          ],
+          "p24": [
+            "r"
+          ],
+          "p25": [
+            "r"
+          ],
+          "p26": [
+            "r"
+          ],
+          "p27": [
+            "r"
+          ],
+          "p28": [
+            "r"
+          ],
+          "p29": [
+            "r"
+          ],
+          "p30": [
+            "r"
+          ],
+          "p31": [
+            "r"
+          ],
+          "p32": [
+            "r"
+          ],
+          "p33": [
+            "r"
+          ],
+          "p34": [
+            "r"
+          ],
+          "p35": [
+            "r"
+          ],
+          "p36": [
+            "r"
+          ],
+          "p37": [
+            "r"
+          ],
+          "p38": [
+            "r"
+          ],
+          "p39": [
+            "r"
+          ],
+          "p40": [
+            "r",
+            17,
+            79
+          ],
+          "p67": [
+            "r",
+            17,
+            40
+          ],
+          "p68": [
+            "r",
+            95,
+            21
+          ],
+          "p69": [
+            "r",
+            95,
+            40
+          ],
+          "p70": [
+            "f",
+            4,
+            57
+          ],
+          "p71": [
+            "r",
+            12,
+            38
+          ],
+          "p41": [
+            "r",
+            6,
+            23
+          ],
+          "p72": [
+            "r",
+            6,
+            72
+          ],
+          "p42": [
+            "r"
+          ],
+          "p43": [
+            "r"
+          ],
+          "p44": [
+            "r"
+          ],
+          "p45": [
+            "r"
+          ],
+          "p46": [
+            "r"
+          ],
+          "p47": [
+            "r"
+          ],
+          "p48": [
+            "r"
+          ],
+          "p49": [
+            "r"
+          ],
+          "p50": [
+            "r"
+          ],
+          "p51": [
+            "r"
+          ],
+          "p52": [
+            "r"
+          ],
+          "p53": [
+            "r"
+          ],
+          "p54": [
+            "r"
+          ],
+          "p55": [
+            "r"
+          ],
+          "p56": [
+            "r"
+          ],
+          "p57": [
+            "r"
+          ],
+          "p58": [
+            "r"
+          ],
+          "p59": [
+            "r"
+          ],
+          "p60": [
+            "r"
+          ],
+          "p61": [
+            "r"
+          ],
+          "p62": [
+            "r"
+          ],
+          "p63": [
+            "r"
+          ],
+          "p64": [
+            "r"
+          ],
+          "p65": [
+            "r"
+          ],
+          "p73": [
+            "r",
+            90,
+            21
+          ],
+          "p74": [
+            "r",
+            90,
+            40.3
+          ],
+          "p75": [
+            "r",
+            90,
+            59.7
+          ],
+          "p76": [
+            "r",
+            90,
+            79
+          ],
+          "p77": [
+            "r",
+            12,
+            21
+          ],
+          "p78": [
+            "r",
+            17,
+            21
+          ],
+          "p79": [
+            "r",
+            95,
+            59
+          ],
+          "p80": [
+            "r",
+            95,
+            79
+          ],
+          "p66": [
+            "r",
+            12,
+            59
+          ],
+          "p81": [
+            "r",
+            17,
+            59
+          ],
+          "p82": [
+            "r",
+            12,
+            82
+          ]
+        }
+      }
     }
   ],
   "catalog": {
