@@ -1,7 +1,7 @@
 {
   "version": 1,
   "kind": "signalflow-library",
-  "updated": "2026-12-28T14:31:13.441Z",
+  "updated": "2026-12-28T14:31:39.285Z",
   "library": [
     {
       "id": "symmu6koddrg",
@@ -17296,6 +17296,295 @@
           ]
         }
       }
+    },
+    {
+      "id": "symmx7v9ogj1d",
+      "rev": 1,
+      "name": "PANASONIC PT-RQ25K",
+      "category": "Display",
+      "width": 180,
+      "ports": [
+        {
+          "id": "p0",
+          "label": "HDMI IN 1",
+          "side": "left",
+          "dir": "in",
+          "signal": "video",
+          "conn": "HDMI"
+        },
+        {
+          "id": "p1",
+          "label": "HDMI IN 2",
+          "side": "left",
+          "dir": "in",
+          "signal": "video",
+          "conn": "HDMI"
+        },
+        {
+          "id": "p2",
+          "label": "DP IN",
+          "side": "left",
+          "dir": "in",
+          "signal": "video",
+          "conn": "DP"
+        },
+        {
+          "id": "p3",
+          "label": "SYNC IN",
+          "side": "left",
+          "dir": "in",
+          "signal": "control",
+          "conn": "BNC"
+        },
+        {
+          "id": "p4",
+          "label": "SYNC OUT",
+          "side": "right",
+          "dir": "out",
+          "signal": "control",
+          "conn": "BNC"
+        },
+        {
+          "id": "p5",
+          "label": "SERIAL IN",
+          "side": "left",
+          "dir": "in",
+          "signal": "control",
+          "conn": "D-SUB 9"
+        },
+        {
+          "id": "p6",
+          "label": "SERIAL OUT",
+          "side": "right",
+          "dir": "out",
+          "signal": "control",
+          "conn": "D-SUB 9"
+        },
+        {
+          "id": "p7",
+          "label": "REMOTE 1 IN",
+          "side": "left",
+          "dir": "in",
+          "signal": "control",
+          "conn": "TRS"
+        },
+        {
+          "id": "p8",
+          "label": "REMOTE 1 OUT",
+          "side": "right",
+          "dir": "out",
+          "signal": "control",
+          "conn": "TRS"
+        },
+        {
+          "id": "p9",
+          "label": "REMOTE 2 IN",
+          "side": "left",
+          "dir": "in",
+          "signal": "control",
+          "conn": "D-SUB 9"
+        },
+        {
+          "id": "p10",
+          "label": "LAN",
+          "side": "right",
+          "dir": "bi",
+          "signal": "network",
+          "conn": "RJ45"
+        },
+        {
+          "id": "p11",
+          "label": "USB",
+          "side": "right",
+          "dir": "bi",
+          "signal": "control",
+          "conn": "USB-A"
+        },
+        {
+          "id": "p12",
+          "label": "DC OUT",
+          "side": "right",
+          "dir": "out",
+          "signal": "power",
+          "conn": ""
+        },
+        {
+          "id": "p13",
+          "label": "AC IN",
+          "side": "left",
+          "dir": "in",
+          "signal": "power",
+          "conn": ""
+        }
+      ],
+      "phys": {
+        "mount": "none",
+        "mm": {
+          "w": 550,
+          "h": 220,
+          "d": 570
+        },
+        "kg": 35,
+        "watts": 1490,
+        "at": {
+          "p0": [
+            "r",
+            55.6,
+            81
+          ],
+          "p1": [
+            "r",
+            64.7,
+            81
+          ],
+          "p2": [
+            "r",
+            73.5,
+            81
+          ],
+          "p3": [
+            "r",
+            37.5,
+            17
+          ],
+          "p4": [
+            "r",
+            44.9,
+            17
+          ],
+          "p5": [
+            "r",
+            55.6,
+            15
+          ],
+          "p6": [
+            "r",
+            68.8,
+            15
+          ],
+          "p7": [
+            "r",
+            78.4,
+            14
+          ],
+          "p8": [
+            "r",
+            78.4,
+            28
+          ],
+          "p9": [
+            "r",
+            89.4,
+            15
+          ],
+          "p10": [
+            "r",
+            46.3,
+            78
+          ],
+          "p11": [
+            "r",
+            22.5,
+            78
+          ],
+          "p12": [
+            "r",
+            39,
+            77
+          ],
+          "p13": [
+            "r"
+          ]
+        },
+        "bays": {
+          "s1": [
+            "r",
+            54,
+            54,
+            54
+          ]
+        }
+      },
+      "slots": [
+        {
+          "id": "s1",
+          "label": "SLOT",
+          "accepts": "in",
+          "card": null
+        }
+      ],
+      "cards": [
+        {
+          "id": "c1",
+          "name": "TY-SB01QS",
+          "kind": "in",
+          "ports": [
+            {
+              "id": "p0",
+              "label": "SDI 1 IN",
+              "side": "left",
+              "dir": "in",
+              "signal": "video",
+              "conn": "12G SDI"
+            },
+            {
+              "id": "p1",
+              "label": "SDI 2 IN",
+              "side": "left",
+              "dir": "in",
+              "signal": "video",
+              "conn": "3G SDI"
+            },
+            {
+              "id": "p2",
+              "label": "SDI 3 IN",
+              "side": "left",
+              "dir": "in",
+              "signal": "video",
+              "conn": "3G SDI"
+            },
+            {
+              "id": "p4",
+              "label": "SDI 4 IN",
+              "side": "left",
+              "dir": "in",
+              "signal": "video",
+              "conn": "3G SDI"
+            },
+            {
+              "id": "p3",
+              "label": "SDI OUT",
+              "side": "right",
+              "dir": "out",
+              "signal": "video",
+              "conn": "12G SDI"
+            }
+          ]
+        },
+        {
+          "id": "c2",
+          "name": "TY-SB01DL",
+          "kind": "in",
+          "ports": [
+            {
+              "id": "p0",
+              "label": "DL IN/LAN",
+              "side": "left",
+              "dir": "in",
+              "signal": "network",
+              "conn": "RJ45"
+            },
+            {
+              "id": "p1",
+              "label": "DL OUT",
+              "side": "right",
+              "dir": "out",
+              "signal": "network",
+              "conn": "RJ45"
+            }
+          ]
+        }
+      ]
     }
   ],
   "catalog": {
