@@ -1,7 +1,7 @@
 {
   "version": 1,
   "kind": "signalflow-library",
-  "updated": "2026-12-28T14:29:44.848Z",
+  "updated": "2026-12-28T14:30:08.432Z",
   "library": [
     {
       "id": "symmu6koddrg",
@@ -16293,6 +16293,380 @@
       ],
       "phys": {
         "mount": "none"
+      }
+    },
+    {
+      "id": "symmy5m728l24",
+      "rev": 1,
+      "name": "YAMAHA TIO1608-D",
+      "category": "Audio",
+      "width": 180,
+      "ports": [
+        {
+          "id": "p0",
+          "label": "INPUT 1",
+          "side": "left",
+          "dir": "in",
+          "signal": "audio",
+          "conn": "XLR"
+        },
+        {
+          "id": "p1",
+          "label": "INPUT 2",
+          "side": "left",
+          "dir": "in",
+          "signal": "audio",
+          "conn": "XLR"
+        },
+        {
+          "id": "p2",
+          "label": "INPUT 3",
+          "side": "left",
+          "dir": "in",
+          "signal": "audio",
+          "conn": "XLR"
+        },
+        {
+          "id": "p3",
+          "label": "INPUT 4",
+          "side": "left",
+          "dir": "in",
+          "signal": "audio",
+          "conn": "XLR"
+        },
+        {
+          "id": "p4",
+          "label": "INPUT 5",
+          "side": "left",
+          "dir": "in",
+          "signal": "audio",
+          "conn": "XLR"
+        },
+        {
+          "id": "p5",
+          "label": "INPUT 6",
+          "side": "left",
+          "dir": "in",
+          "signal": "audio",
+          "conn": "XLR"
+        },
+        {
+          "id": "p6",
+          "label": "INPUT 7",
+          "side": "left",
+          "dir": "in",
+          "signal": "audio",
+          "conn": "XLR"
+        },
+        {
+          "id": "p7",
+          "label": "INPUT 8",
+          "side": "left",
+          "dir": "in",
+          "signal": "audio",
+          "conn": "XLR"
+        },
+        {
+          "id": "p8",
+          "label": "INPUT 9",
+          "side": "left",
+          "dir": "in",
+          "signal": "audio",
+          "conn": "XLR"
+        },
+        {
+          "id": "p9",
+          "label": "INPUT 10",
+          "side": "left",
+          "dir": "in",
+          "signal": "audio",
+          "conn": "XLR"
+        },
+        {
+          "id": "p10",
+          "label": "INPUT 11",
+          "side": "left",
+          "dir": "in",
+          "signal": "audio",
+          "conn": "XLR"
+        },
+        {
+          "id": "p11",
+          "label": "INPUT 12",
+          "side": "left",
+          "dir": "in",
+          "signal": "audio",
+          "conn": "XLR"
+        },
+        {
+          "id": "p12",
+          "label": "INPUT 13",
+          "side": "left",
+          "dir": "in",
+          "signal": "audio",
+          "conn": "XLR"
+        },
+        {
+          "id": "p13",
+          "label": "INPUT 14",
+          "side": "left",
+          "dir": "in",
+          "signal": "audio",
+          "conn": "XLR"
+        },
+        {
+          "id": "p14",
+          "label": "INPUT 15",
+          "side": "left",
+          "dir": "in",
+          "signal": "audio",
+          "conn": "XLR"
+        },
+        {
+          "id": "p15",
+          "label": "INPUT 16",
+          "side": "left",
+          "dir": "in",
+          "signal": "audio",
+          "conn": "XLR"
+        },
+        {
+          "id": "p16",
+          "label": "OUTPUT 1",
+          "side": "right",
+          "dir": "out",
+          "signal": "audio",
+          "conn": "XLR"
+        },
+        {
+          "id": "p17",
+          "label": "OUTPUT 2",
+          "side": "right",
+          "dir": "out",
+          "signal": "audio",
+          "conn": "XLR"
+        },
+        {
+          "id": "p18",
+          "label": "OUTPUT 3",
+          "side": "right",
+          "dir": "out",
+          "signal": "audio",
+          "conn": "XLR"
+        },
+        {
+          "id": "p19",
+          "label": "OUTPUT 4",
+          "side": "right",
+          "dir": "out",
+          "signal": "audio",
+          "conn": "XLR"
+        },
+        {
+          "id": "p20",
+          "label": "OUTPUT 5",
+          "side": "right",
+          "dir": "out",
+          "signal": "audio",
+          "conn": "XLR"
+        },
+        {
+          "id": "p21",
+          "label": "OUTPUT 6",
+          "side": "right",
+          "dir": "out",
+          "signal": "audio",
+          "conn": "XLR"
+        },
+        {
+          "id": "p22",
+          "label": "OUTPUT 7",
+          "side": "right",
+          "dir": "out",
+          "signal": "audio",
+          "conn": "XLR"
+        },
+        {
+          "id": "p23",
+          "label": "OUTPUT 8",
+          "side": "right",
+          "dir": "out",
+          "signal": "audio",
+          "conn": "XLR"
+        },
+        {
+          "id": "p24",
+          "label": "DANTE PRI",
+          "side": "right",
+          "dir": "bi",
+          "signal": "network",
+          "conn": "ETHERCON"
+        },
+        {
+          "id": "p25",
+          "label": "DANTE SEC",
+          "side": "right",
+          "dir": "bi",
+          "signal": "network",
+          "conn": "ETHERCON"
+        },
+        {
+          "id": "p26",
+          "label": "AC IN",
+          "side": "left",
+          "dir": "in",
+          "signal": "power",
+          "conn": "IEC C14"
+        }
+      ],
+      "phys": {
+        "mount": "rack",
+        "ru": 2,
+        "width": "full",
+        "mm": {
+          "w": 430,
+          "h": 88,
+          "d": 364
+        },
+        "kg": 5.7,
+        "watts": 50,
+        "at": {
+          "p0": [
+            "f",
+            5.2,
+            34
+          ],
+          "p1": [
+            "f",
+            11,
+            34
+          ],
+          "p2": [
+            "f",
+            16.9,
+            34
+          ],
+          "p3": [
+            "f",
+            22.7,
+            34
+          ],
+          "p4": [
+            "f",
+            28.5,
+            34
+          ],
+          "p5": [
+            "f",
+            34.3,
+            34
+          ],
+          "p6": [
+            "f",
+            40.2,
+            34
+          ],
+          "p7": [
+            "f",
+            46,
+            34
+          ],
+          "p8": [
+            "f",
+            5.2,
+            72
+          ],
+          "p9": [
+            "f",
+            11,
+            72
+          ],
+          "p10": [
+            "f",
+            16.9,
+            72
+          ],
+          "p11": [
+            "f",
+            22.7,
+            72
+          ],
+          "p12": [
+            "f",
+            28.5,
+            72
+          ],
+          "p13": [
+            "f",
+            34.3,
+            72
+          ],
+          "p14": [
+            "f",
+            40.2,
+            72
+          ],
+          "p15": [
+            "f",
+            46,
+            72
+          ],
+          "p16": [
+            "f",
+            53.9,
+            72
+          ],
+          "p17": [
+            "f",
+            59.7,
+            72
+          ],
+          "p18": [
+            "f",
+            65.5,
+            72
+          ],
+          "p19": [
+            "f",
+            71.4,
+            72
+          ],
+          "p20": [
+            "f",
+            77.2,
+            72
+          ],
+          "p21": [
+            "f",
+            83,
+            72
+          ],
+          "p22": [
+            "f",
+            88.8,
+            72
+          ],
+          "p23": [
+            "f",
+            94.7,
+            72
+          ],
+          "p24": [
+            "r",
+            71.5,
+            72
+          ],
+          "p25": [
+            "r",
+            77.2,
+            72
+          ],
+          "p26": [
+            "r",
+            4.6,
+            51
+          ]
+        }
       }
     }
   ],
