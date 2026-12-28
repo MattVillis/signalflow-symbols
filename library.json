@@ -1,7 +1,7 @@
 {
   "version": 1,
   "kind": "signalflow-library",
-  "updated": "2026-12-28T14:30:08.432Z",
+  "updated": "2026-12-28T14:30:28.986Z",
   "library": [
     {
       "id": "symmu6koddrg",
@@ -16668,6 +16668,409 @@
           ]
         }
       }
+    },
+    {
+      "id": "symmy5oi69x15",
+      "rev": 1,
+      "name": "NEXO NXAMP4X1MK2",
+      "category": "Audio",
+      "width": 190,
+      "ports": [
+        {
+          "id": "p0",
+          "label": "INPUT 1",
+          "side": "left",
+          "dir": "in",
+          "signal": "audio",
+          "conn": "XLR"
+        },
+        {
+          "id": "p1",
+          "label": "INPUT 2",
+          "side": "left",
+          "dir": "in",
+          "signal": "audio",
+          "conn": "XLR"
+        },
+        {
+          "id": "p2",
+          "label": "INPUT 3",
+          "side": "left",
+          "dir": "in",
+          "signal": "audio",
+          "conn": "XLR"
+        },
+        {
+          "id": "p3",
+          "label": "INPUT 4",
+          "side": "left",
+          "dir": "in",
+          "signal": "audio",
+          "conn": "XLR"
+        },
+        {
+          "id": "p4",
+          "label": "SPEAKER 1",
+          "side": "right",
+          "dir": "out",
+          "signal": "audio",
+          "conn": "NL4"
+        },
+        {
+          "id": "p5",
+          "label": "SPEAKER 2",
+          "side": "right",
+          "dir": "out",
+          "signal": "audio",
+          "conn": "NL4"
+        },
+        {
+          "id": "p6",
+          "label": "SPEAKER 3",
+          "side": "right",
+          "dir": "out",
+          "signal": "audio",
+          "conn": "NL4"
+        },
+        {
+          "id": "p7",
+          "label": "SPEAKER 4",
+          "side": "right",
+          "dir": "out",
+          "signal": "audio",
+          "conn": "NL4"
+        },
+        {
+          "id": "p8",
+          "label": "RS-232",
+          "side": "right",
+          "dir": "bi",
+          "signal": "control",
+          "conn": "RS-232"
+        },
+        {
+          "id": "p9",
+          "label": "GPIO",
+          "side": "right",
+          "dir": "bi",
+          "signal": "control",
+          "conn": "GPIO"
+        },
+        {
+          "id": "p10",
+          "label": "MAINS",
+          "side": "left",
+          "dir": "in",
+          "signal": "power",
+          "conn": "POWERCON"
+        }
+      ],
+      "phys": {
+        "mount": "rack",
+        "ru": 2,
+        "width": "full",
+        "mm": {
+          "w": 432.6,
+          "h": 88,
+          "d": 502
+        },
+        "kg": 15.7,
+        "watts": 2500,
+        "btu": 2616,
+        "at": {
+          "p0": [
+            "r",
+            93.6,
+            24.5
+          ],
+          "p1": [
+            "r",
+            87.8,
+            24.5
+          ],
+          "p2": [
+            "r",
+            82,
+            24.5
+          ],
+          "p3": [
+            "r",
+            76.2,
+            24.5
+          ],
+          "p4": [
+            "r",
+            29.4,
+            21
+          ],
+          "p5": [
+            "r",
+            22.5,
+            21
+          ],
+          "p6": [
+            "r",
+            15.5,
+            21
+          ],
+          "p7": [
+            "r",
+            8.5,
+            21
+          ],
+          "p8": [
+            "r",
+            88.7,
+            56.5
+          ],
+          "p9": [
+            "r",
+            88.7,
+            79.2
+          ],
+          "p10": [
+            "r",
+            8.5,
+            72.5
+          ]
+        },
+        "bays": {
+          "s1": [
+            "r",
+            50,
+            23.5,
+            28
+          ]
+        }
+      },
+      "slots": [
+        {
+          "id": "s1",
+          "label": "EXPANSION",
+          "accepts": "any",
+          "card": "c1"
+        }
+      ],
+      "cards": [
+        {
+          "id": "c1",
+          "name": "NXRM104",
+          "kind": "in",
+          "ports": [
+            {
+              "id": "p0",
+              "label": "REMOTE 1",
+              "side": "left",
+              "dir": "bi",
+              "signal": "network",
+              "conn": "RJ45"
+            },
+            {
+              "id": "p1",
+              "label": "REMOTE 2",
+              "side": "left",
+              "dir": "bi",
+              "signal": "network",
+              "conn": "RJ45"
+            }
+          ]
+        },
+        {
+          "id": "c2",
+          "name": "NXES104",
+          "kind": "in",
+          "ports": [
+            {
+              "id": "p0",
+              "label": "ES IN",
+              "side": "left",
+              "dir": "bi",
+              "signal": "network",
+              "conn": "ETHERCON"
+            },
+            {
+              "id": "p1",
+              "label": "ES OUT",
+              "side": "right",
+              "dir": "bi",
+              "signal": "network",
+              "conn": "ETHERCON"
+            },
+            {
+              "id": "p2",
+              "label": "REMOTE",
+              "side": "right",
+              "dir": "bi",
+              "signal": "network",
+              "conn": "RJ45"
+            }
+          ]
+        },
+        {
+          "id": "c3",
+          "name": "NXDT104",
+          "kind": "in",
+          "ports": [
+            {
+              "id": "p0",
+              "label": "DANTE PRI",
+              "side": "left",
+              "dir": "bi",
+              "signal": "network",
+              "conn": "ETHERCON"
+            },
+            {
+              "id": "p1",
+              "label": "DANTE SEC",
+              "side": "right",
+              "dir": "bi",
+              "signal": "network",
+              "conn": "ETHERCON"
+            },
+            {
+              "id": "p2",
+              "label": "REMOTE",
+              "side": "right",
+              "dir": "bi",
+              "signal": "network",
+              "conn": "RJ45"
+            }
+          ]
+        },
+        {
+          "id": "c4",
+          "name": "NXDT104 MK2",
+          "kind": "in",
+          "ports": [
+            {
+              "id": "p0",
+              "label": "DANTE PRI",
+              "side": "left",
+              "dir": "bi",
+              "signal": "network",
+              "conn": "ETHERCON"
+            },
+            {
+              "id": "p1",
+              "label": "DANTE SEC",
+              "side": "right",
+              "dir": "bi",
+              "signal": "network",
+              "conn": "ETHERCON"
+            },
+            {
+              "id": "p2",
+              "label": "REMOTE",
+              "side": "right",
+              "dir": "bi",
+              "signal": "network",
+              "conn": "RJ45"
+            }
+          ]
+        },
+        {
+          "id": "c5",
+          "name": "NXAE104",
+          "kind": "in",
+          "ports": [
+            {
+              "id": "p0",
+              "label": "AES IN 1",
+              "side": "left",
+              "dir": "in",
+              "signal": "audio",
+              "conn": "AES3"
+            },
+            {
+              "id": "p1",
+              "label": "AES IN 2",
+              "side": "left",
+              "dir": "in",
+              "signal": "audio",
+              "conn": "AES3"
+            },
+            {
+              "id": "p2",
+              "label": "AES OUT",
+              "side": "right",
+              "dir": "out",
+              "signal": "audio",
+              "conn": "AES3"
+            },
+            {
+              "id": "p3",
+              "label": "REMOTE 1",
+              "side": "right",
+              "dir": "bi",
+              "signal": "network",
+              "conn": "RJ45"
+            },
+            {
+              "id": "p4",
+              "label": "REMOTE 2",
+              "side": "right",
+              "dir": "bi",
+              "signal": "network",
+              "conn": "RJ45"
+            }
+          ]
+        },
+        {
+          "id": "c6",
+          "name": "NXAEDT",
+          "kind": "in",
+          "ports": [
+            {
+              "id": "p0",
+              "label": "DANTE PRI",
+              "side": "left",
+              "dir": "bi",
+              "signal": "network",
+              "conn": "RJ45"
+            },
+            {
+              "id": "p1",
+              "label": "DANTE SEC",
+              "side": "right",
+              "dir": "bi",
+              "signal": "network",
+              "conn": "RJ45"
+            },
+            {
+              "id": "p2",
+              "label": "REMOTE 1",
+              "side": "right",
+              "dir": "bi",
+              "signal": "network",
+              "conn": "RJ45"
+            },
+            {
+              "id": "p3",
+              "label": "REMOTE 2",
+              "side": "right",
+              "dir": "bi",
+              "signal": "network",
+              "conn": "RJ45"
+            },
+            {
+              "id": "p4",
+              "label": "AES IN",
+              "side": "left",
+              "dir": "in",
+              "signal": "audio",
+              "conn": "AES3"
+            },
+            {
+              "id": "p5",
+              "label": "AES OUT",
+              "side": "right",
+              "dir": "out",
+              "signal": "audio",
+              "conn": "AES3"
+            }
+          ]
+        }
+      ]
     }
   ],
   "catalog": {
