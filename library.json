@@ -1,7 +1,7 @@
 {
   "version": 1,
   "kind": "signalflow-library",
-  "updated": "2026-12-28T14:30:52.449Z",
+  "updated": "2026-12-28T14:31:13.441Z",
   "library": [
     {
       "id": "symmu6koddrg",
@@ -17113,6 +17113,185 @@
           "p1": [
             "f",
             50,
+            50
+          ]
+        }
+      }
+    },
+    {
+      "id": "symmy5p9hwg2d",
+      "rev": 1,
+      "name": "SURGEX SEQ-1213I",
+      "category": "Power",
+      "width": 180,
+      "ports": [
+        {
+          "id": "p0",
+          "label": "MAINS IN",
+          "side": "left",
+          "dir": "in",
+          "signal": "power",
+          "conn": "UK 13A"
+        },
+        {
+          "id": "p1",
+          "label": "REMOTE",
+          "side": "left",
+          "dir": "bi",
+          "signal": "control",
+          "conn": "GPIO"
+        },
+        {
+          "id": "p2",
+          "label": "SEQUENCED 1",
+          "side": "right",
+          "dir": "out",
+          "signal": "power",
+          "conn": "IEC C13"
+        },
+        {
+          "id": "p3",
+          "label": "SEQUENCED 2",
+          "side": "right",
+          "dir": "out",
+          "signal": "power",
+          "conn": "IEC C13"
+        },
+        {
+          "id": "p4",
+          "label": "SEQUENCED 3",
+          "side": "right",
+          "dir": "out",
+          "signal": "power",
+          "conn": "IEC C13"
+        },
+        {
+          "id": "p5",
+          "label": "SEQUENCED 4",
+          "side": "right",
+          "dir": "out",
+          "signal": "power",
+          "conn": "IEC C13"
+        },
+        {
+          "id": "p6",
+          "label": "SEQUENCED 5",
+          "side": "right",
+          "dir": "out",
+          "signal": "power",
+          "conn": "IEC C13"
+        },
+        {
+          "id": "p7",
+          "label": "SEQUENCED 6",
+          "side": "right",
+          "dir": "out",
+          "signal": "power",
+          "conn": "IEC C13"
+        },
+        {
+          "id": "p8",
+          "label": "SEQUENCED 7",
+          "side": "right",
+          "dir": "out",
+          "signal": "power",
+          "conn": "IEC C13"
+        },
+        {
+          "id": "p9",
+          "label": "SEQUENCED 8",
+          "side": "right",
+          "dir": "out",
+          "signal": "power",
+          "conn": "IEC C13"
+        },
+        {
+          "id": "p10",
+          "label": "ALWAYS ON 1",
+          "side": "right",
+          "dir": "out",
+          "signal": "power",
+          "conn": "IEC C13"
+        },
+        {
+          "id": "p11",
+          "label": "ALWAYS ON 2",
+          "side": "right",
+          "dir": "out",
+          "signal": "power",
+          "conn": "IEC C13"
+        }
+      ],
+      "phys": {
+        "mount": "rack",
+        "ru": 1,
+        "width": "full",
+        "mm": {
+          "w": null,
+          "h": 45,
+          "d": 267
+        },
+        "kg": 5.9,
+        "watts": 15,
+        "at": {
+          "p0": [
+            "r",
+            8.5,
+            75
+          ],
+          "p1": [
+            "r",
+            17.4,
+            52
+          ],
+          "p2": [
+            "r",
+            28,
+            50
+          ],
+          "p3": [
+            "r",
+            34.5,
+            50
+          ],
+          "p4": [
+            "r",
+            41,
+            50
+          ],
+          "p5": [
+            "r",
+            47.5,
+            50
+          ],
+          "p6": [
+            "r",
+            57.2,
+            50
+          ],
+          "p7": [
+            "r",
+            63.7,
+            50
+          ],
+          "p8": [
+            "r",
+            70.2,
+            50
+          ],
+          "p9": [
+            "r",
+            76.7,
+            50
+          ],
+          "p10": [
+            "r",
+            86.5,
+            50
+          ],
+          "p11": [
+            "r",
+            93,
             50
           ]
         }
