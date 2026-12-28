@@ -1,7 +1,7 @@
 {
   "version": 1,
   "kind": "signalflow-library",
-  "updated": "2026-12-28T14:22:57.545Z",
+  "updated": "2026-12-28T14:23:14.912Z",
   "library": [
     {
       "id": "symmu6koddrg",
@@ -12084,6 +12084,196 @@
             "r",
             68.2,
             46
+          ]
+        }
+      }
+    },
+    {
+      "id": "symmx7ut43f18",
+      "rev": 1,
+      "name": "DATAPATH FX4/H",
+      "category": "Processing",
+      "width": 180,
+      "ports": [
+        {
+          "id": "p0",
+          "label": "SYNC",
+          "side": "left",
+          "dir": "in",
+          "signal": "video",
+          "conn": "BNC"
+        },
+        {
+          "id": "p1",
+          "label": "DP IN",
+          "side": "left",
+          "dir": "in",
+          "signal": "video",
+          "conn": "DP"
+        },
+        {
+          "id": "p2",
+          "label": "HDMI IN 1",
+          "side": "left",
+          "dir": "in",
+          "signal": "video",
+          "conn": "HDMI"
+        },
+        {
+          "id": "p3",
+          "label": "HDMI IN 2",
+          "side": "left",
+          "dir": "in",
+          "signal": "video",
+          "conn": "HDMI"
+        },
+        {
+          "id": "p4",
+          "label": "DP LOOP OUT",
+          "side": "right",
+          "dir": "out",
+          "signal": "video",
+          "conn": "DP"
+        },
+        {
+          "id": "p5",
+          "label": "HDMI OUT 1",
+          "side": "right",
+          "dir": "out",
+          "signal": "video",
+          "conn": "HDMI"
+        },
+        {
+          "id": "p6",
+          "label": "HDMI OUT 2",
+          "side": "right",
+          "dir": "out",
+          "signal": "video",
+          "conn": "HDMI"
+        },
+        {
+          "id": "p7",
+          "label": "HDMI OUT 3",
+          "side": "right",
+          "dir": "out",
+          "signal": "video",
+          "conn": "HDMI"
+        },
+        {
+          "id": "p8",
+          "label": "HDMI OUT 4",
+          "side": "right",
+          "dir": "out",
+          "signal": "video",
+          "conn": "HDMI"
+        },
+        {
+          "id": "p9",
+          "label": "LAN 1",
+          "side": "right",
+          "dir": "bi",
+          "signal": "network",
+          "conn": "RJ45"
+        },
+        {
+          "id": "p10",
+          "label": "LAN 2",
+          "side": "right",
+          "dir": "bi",
+          "signal": "network",
+          "conn": "RJ45"
+        },
+        {
+          "id": "p11",
+          "label": "USB B",
+          "side": "right",
+          "dir": "bi",
+          "signal": "control",
+          "conn": "USB-B"
+        },
+        {
+          "id": "p12",
+          "label": "POWER",
+          "side": "left",
+          "dir": "in",
+          "signal": "power",
+          "conn": "IEC C14"
+        }
+      ],
+      "phys": {
+        "mount": "shelf",
+        "mm": {
+          "w": 316,
+          "h": 42,
+          "d": 172
+        },
+        "kg": 1.9,
+        "watts": 35,
+        "at": {
+          "p0": [
+            "r",
+            3,
+            61
+          ],
+          "p1": [
+            "r",
+            26,
+            64
+          ],
+          "p2": [
+            "r",
+            13,
+            64
+          ],
+          "p3": [
+            "r",
+            19,
+            64
+          ],
+          "p4": [
+            "r",
+            33,
+            64
+          ],
+          "p5": [
+            "r",
+            41,
+            64
+          ],
+          "p6": [
+            "r",
+            47.7,
+            64
+          ],
+          "p7": [
+            "r",
+            54.3,
+            64
+          ],
+          "p8": [
+            "r",
+            61,
+            64
+          ],
+          "p9": [
+            "r",
+            69,
+            20
+          ],
+          "p10": [
+            "r",
+            69,
+            64
+          ],
+          "p11": [
+            "r",
+            75,
+            61
+          ],
+          "p12": [
+            "r",
+            92,
+            41
           ]
         }
       }
